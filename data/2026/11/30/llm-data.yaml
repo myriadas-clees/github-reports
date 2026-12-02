@@ -1,0 +1,76 @@
+title: Nov 30
+subtitle: crm, repo & proforma
+overview: ""
+summaries:
+  - type: repo-summary
+    heading: Projects worked on
+    body: Activity spanned Myriad-Advisor-Solutions/myriadas-apps and Myriad-Advisor-Solutions/ohcpwm-apps.
+    chips:
+      - label: Myriad-Advisor-Solutions/myriadas-apps
+        value: 23 PRs
+      - label: Myriad-Advisor-Solutions/ohcpwm-apps
+        value: 0 PRs
+  - type: commit-summary
+    heading: Commits and line changes
+    body: 92 commits with +156,793 / −14,970 lines.
+    chips:
+      - label: Commits
+        value: "92"
+        color: green
+      - label: Additions
+        value: +156,793
+        color: green
+      - label: Deletions
+        value: −14,970
+        color: red
+  - type: review-summary
+    heading: Reviews
+    body: 7 reviews with 7 comments.
+    chips:
+      - label: Reviews
+        value: "7"
+      - label: Comments
+        value: "7"
+  - type: review-summary
+    heading: AI code reviews
+    body: "Codex/Cursor reviews done today (from GitHub PR data): Codex: 3 reviews, 3 comments, 3 PRs."
+    chips:
+      - label: Codex
+        value: 3 reviews · 3 comments · 3 PRs
+  - type: activity-pattern
+    heading: Manual effort estimate
+    body: "Estimated work delivered (manual engineering effort): a modeled estimate of the time one engineer would need to
+      deliver the same changes without AI assistance, based on PR scope, reviews, and commits. It is not actual hours
+      worked or measured time saved. Very busy days count with diminishing returns."
+    chips:
+      - label: Manual effort estimate
+        value: ~12 engineer-days
+highlights:
+  - type: pr
+    title: Simplify Hub release promotion
+    repo: Myriad-Advisor-Solutions/myriadas-apps
+    meta: integrated · +355 −1087
+    body: "- Keep nightly staging, including CRM coverage, and skip builds for commits already validated in that mode.
+      Manual staging defaults to a promotable build and links the validated tag in the run summary"
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/308
+  - type: pr
+    title: "perf(excelerate): reuse parsed workbooks during export"
+    repo: Myriad-Advisor-Solutions/myriadas-apps
+    meta: in progress · +125 −13
+    body: Still open at the end of the reporting window.
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/325
+  - type: pr
+    title: "fix(transition): color household paperwork dropdown by family and direction"
+    repo: Myriad-Advisor-Solutions/myriadas-apps
+    meta: in progress · +45 −1
+    body: Still open at the end of the reporting window.
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/323
+  - type: pr
+    title: "perf(pto): limit audit reads in Cosmos"
+    repo: Myriad-Advisor-Solutions/myriadas-apps
+    meta: in progress · +104 −1
+    body: Still open at the end of the reporting window.
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/324
+ticker:
+  - label: INTEGRATED
+    text: '@myriadas-clees completed "Simplify Hub release promotion" in Myriad-Advisor-Solutions/myriadas-apps'
