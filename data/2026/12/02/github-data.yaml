@@ -1,0 +1,3979 @@
+username: myriadas-clees
+avatarUrl: https://avatars.githubusercontent.com/u/293971366?v=4
+profile:
+  name: Carleton "CJ" Lees
+  bio: ""
+  company: null
+  location: null
+  followers: 0
+  following: 0
+  publicRepos: 1
+dateRange:
+  from: 2026-12-02
+  to: 2026-12-02
+stats:
+  totalCommits: 42
+  totalAdditions: 74039
+  totalDeletions: 2975
+  prsOpened: 4
+  prsMerged: 13
+  prsInProgress: 5
+  prsReviewed: 22
+  reviewComments: 22
+  issuesOpened: 0
+  issuesClosed: 0
+  estimatedHours: 81
+dailyCommits:
+  - date: 2026-12-02
+    count: 42
+repositories:
+  - name: Myriad-Advisor-Solutions/ohcpwm-apps
+    commits: 34
+    prsOpened: 2
+    prsMerged: 13
+    issuesOpened: 0
+    issuesClosed: 0
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps
+  - name: Myriad-Advisor-Solutions/myriadas-apps
+    commits: 8
+    prsOpened: 2
+    prsMerged: 0
+    issuesOpened: 0
+    issuesClosed: 0
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps
+pullRequests:
+  - title: "feat(northstar): read Calendly availability, event types, routing, contacts, team and recaps in Ask"
+    body: >-
+      Stacked on #183 (`feat/northstar-calendly-connector`). Draft for the release after Thursday; not for merge with
+      #183.
+
+
+      ## What changes
+
+      Ask can now use the rest of Calendly's read data when a question explicitly names Calendly (`@Calendly` or "on
+      Calendly"). Only the datasets the question's topic wor...
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/245
+    repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    state: open
+    labels: &a1 []
+    additions: 968
+    deletions: 84
+    changedFiles: 21
+    author: myriadas-clees
+    createdAt: 2026-12-02T20:45:16Z
+    updatedAt: 2026-12-02T20:45:26Z
+    closedAt: null
+    mergedAt: null
+    workCommits: &a2
+      - &a14
+        sha: 15054dd90c8adec55ae3fe020ba3b3d5f676ea92
+        message: "feat(northstar): read Calendly availability, event types, routing, contacts, team and recaps in Ask"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/15054dd90c8adec55ae3fe020ba3b3d5f676ea92
+        authoredAt: 2026-12-02T20:44:56Z
+        additions: 966
+        deletions: 82
+        filesChanged: 22
+        files:
+          - README.md
+          - hub/functions/src/northstar-calendly-intent.test.ts
+          - hub/functions/src/northstar-calendly-intent.ts
+          - hub/functions/src/northstar-calendly-tools.test.ts
+          - hub/functions/src/northstar-calendly-tools.ts
+          - hub/functions/src/northstar-calendly.test.ts
+          - hub/functions/src/northstar-calendly.ts
+          - hub/functions/src/northstar-claude-ask.test.ts
+          - hub/functions/src/northstar-claude-preferences.ts
+          - hub/functions/src/northstar-conversations.test.ts
+          - hub/functions/src/northstar-microsoft.ts
+          - northstar/components/claude-manage-dialog.tsx
+          - northstar/components/northstar-recovery.fixture.tsx
+          - northstar/components/settings-workspace.dom.test.tsx
+          - northstar/components/settings-workspace.tsx
+          - northstar/components/tools-workspace.test.tsx
+          - northstar/components/tools-workspace.tsx
+          - northstar/lib/at-commands.test.ts
+          - northstar/lib/at-commands.ts
+          - northstar/lib/settings-preferences.test.ts
+          - northstar/lib/settings-preferences.ts
+          - northstar/next-env.d.ts
+      - &a15
+        sha: 93ee2997c23fa50d9282a12cb753d024429ea83c
+        message: "chore(northstar): restore generated next-env.d.ts"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/93ee2997c23fa50d9282a12cb753d024429ea83c
+        authoredAt: 2026-12-02T20:45:13Z
+        additions: 2
+        deletions: 2
+        filesChanged: 1
+        files:
+          - northstar/next-env.d.ts
+    workTimestamps: &a3
+      - 2026-12-02T20:44:56Z
+      - 2026-12-02T20:45:13Z
+    workAdditions: 968
+    workDeletions: 84
+    workFiles: &a4
+      - README.md
+      - hub/functions/src/northstar-calendly-intent.test.ts
+      - hub/functions/src/northstar-calendly-intent.ts
+      - hub/functions/src/northstar-calendly-tools.test.ts
+      - hub/functions/src/northstar-calendly-tools.ts
+      - hub/functions/src/northstar-calendly.test.ts
+      - hub/functions/src/northstar-calendly.ts
+      - hub/functions/src/northstar-claude-ask.test.ts
+      - hub/functions/src/northstar-claude-preferences.ts
+      - hub/functions/src/northstar-conversations.test.ts
+      - hub/functions/src/northstar-microsoft.ts
+      - northstar/components/claude-manage-dialog.tsx
+      - northstar/components/northstar-recovery.fixture.tsx
+      - northstar/components/settings-workspace.dom.test.tsx
+      - northstar/components/settings-workspace.tsx
+      - northstar/components/tools-workspace.test.tsx
+      - northstar/components/tools-workspace.tsx
+      - northstar/lib/at-commands.test.ts
+      - northstar/lib/at-commands.ts
+      - northstar/lib/settings-preferences.test.ts
+      - northstar/lib/settings-preferences.ts
+      - northstar/next-env.d.ts
+  - title: "feat(northstar): Calendly connector as an admin-only preview"
+    body: >-
+      Adds the Northstar Calendly connector from #183 as the top layer of the Thursday stack, gated to the `admin` role
+      so it can be smoke-tested in production before advisors get it.
+
+
+      Stacked on #244 (`clees/news-ui-polish`). Supersedes #183 once merged; #183 stays open until then.
+
+
+      ## What it includes
+
+      -...
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/246
+    repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    state: merged
+    labels: []
+    additions: 2475
+    deletions: 77
+    changedFiles: 36
+    author: myriadas-clees
+    createdAt: 2026-12-02T21:13:46Z
+    updatedAt: 2026-12-03T04:21:38Z
+    closedAt: 2026-12-03T04:21:38Z
+    mergedAt: 2026-12-03T04:21:38Z
+    workCommits:
+      - &a18
+        sha: 38e4e5a934436d30b1bd75205587607af22d1fec
+        message: "feat(northstar): Calendly connector as an admin-only preview"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/38e4e5a934436d30b1bd75205587607af22d1fec
+        authoredAt: 2026-12-02T21:08:12Z
+        additions: 2338
+        deletions: 66
+        filesChanged: 36
+        files:
+          - .env.example
+          - README.md
+          - hub/functions/local.settings.json.example
+          - hub/functions/src/index.ts
+          - hub/functions/src/northstar-calendly.test.ts
+          - hub/functions/src/northstar-calendly.ts
+          - hub/functions/src/northstar-claude-ask.test.ts
+          - hub/functions/src/northstar-claude-brief.ts
+          - hub/functions/src/northstar-consultation.test.ts
+          - hub/functions/src/northstar-consultation.ts
+          - hub/functions/src/northstar-local-store.ts
+          - hub/functions/src/northstar-microsoft.ts
+          - hub/functions/src/roles.ts
+          - hub/staticwebapp.config.json
+          - northstar/app/globals.css
+          - northstar/bunfig.toml
+          - northstar/components/ask-northstar-workspace.dom.test.tsx
+          - northstar/components/ask-northstar-workspace.tsx
+          - northstar/components/claude-manage-dialog.tsx
+          - northstar/components/command-mark.tsx
+          - northstar/components/northstar-dashboard-calendly.dom.test.ts
+          - northstar/components/northstar-dashboard-calendly.fixture.tsx
+          - northstar/components/northstar-dashboard.tsx
+          - northstar/components/settings-workspace.dom.test.tsx
+          - northstar/components/settings-workspace.tsx
+          - northstar/components/tools-workspace.test.tsx
+          - northstar/components/tools-workspace.tsx
+          - northstar/lib/at-commands.test.ts
+          - northstar/lib/at-commands.ts
+          - northstar/lib/calendly-connection.test.ts
+          - northstar/lib/calendly-connection.ts
+          - northstar/lib/settings-deeplink.ts
+          - northstar/public/integrations/SOURCES.md
+          - northstar/public/integrations/calendly.svg
+          - northstar/public/integrations/slack.png
+          - packages/contracts/src/northstar-commands.ts
+      - &a20
+        sha: 1e10a255e1c0f6753cda015253d9f4a95ff4a0af
+        message: "fix(northstar): refresh once when Calendly rejects a cached access token"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/1e10a255e1c0f6753cda015253d9f4a95ff4a0af
+        authoredAt: 2026-12-02T23:24:45Z
+        additions: 98
+        deletions: 5
+        filesChanged: 2
+        files:
+          - hub/functions/src/northstar-calendly.test.ts
+          - hub/functions/src/northstar-calendly.ts
+      - &a22
+        sha: 76d1cbee7c639ebb930734532251f88c5ed790c8
+        message: "fix(northstar): reset the Copilot mapping when Calendly is unavailable"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/76d1cbee7c639ebb930734532251f88c5ed790c8
+        authoredAt: 2026-12-02T23:47:44Z
+        additions: 8
+        deletions: 4
+        filesChanged: 2
+        files:
+          - hub/functions/src/northstar-claude-ask.test.ts
+          - hub/functions/src/northstar-microsoft.ts
+      - &a26
+        sha: 6e373748ba585f2a8884cffe1af3735e43c41013
+        message: "fix(northstar): close the Calendly dialog with its link, and stop the deadline test hanging"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/6e373748ba585f2a8884cffe1af3735e43c41013
+        authoredAt: 2026-12-03T03:08:33Z
+        additions: 31
+        deletions: 2
+        filesChanged: 3
+        files:
+          - hub/functions/src/northstar-calendly.test.ts
+          - northstar/components/settings-workspace.dom.test.tsx
+          - northstar/components/settings-workspace.tsx
+    workTimestamps:
+      - 2026-12-02T21:08:12Z
+      - 2026-12-02T23:24:45Z
+      - 2026-12-02T23:47:44Z
+      - 2026-12-03T03:08:33Z
+    workAdditions: 2475
+    workDeletions: 77
+    workFiles:
+      - .env.example
+      - README.md
+      - hub/functions/local.settings.json.example
+      - hub/functions/src/index.ts
+      - hub/functions/src/northstar-calendly.test.ts
+      - hub/functions/src/northstar-calendly.ts
+      - hub/functions/src/northstar-claude-ask.test.ts
+      - hub/functions/src/northstar-claude-brief.ts
+      - hub/functions/src/northstar-consultation.test.ts
+      - hub/functions/src/northstar-consultation.ts
+      - hub/functions/src/northstar-local-store.ts
+      - hub/functions/src/northstar-microsoft.ts
+      - hub/functions/src/roles.ts
+      - hub/staticwebapp.config.json
+      - northstar/app/globals.css
+      - northstar/bunfig.toml
+      - northstar/components/ask-northstar-workspace.dom.test.tsx
+      - northstar/components/ask-northstar-workspace.tsx
+      - northstar/components/claude-manage-dialog.tsx
+      - northstar/components/command-mark.tsx
+      - northstar/components/northstar-dashboard-calendly.dom.test.ts
+      - northstar/components/northstar-dashboard-calendly.fixture.tsx
+      - northstar/components/northstar-dashboard.tsx
+      - northstar/components/settings-workspace.dom.test.tsx
+      - northstar/components/settings-workspace.tsx
+      - northstar/components/tools-workspace.test.tsx
+      - northstar/components/tools-workspace.tsx
+      - northstar/lib/at-commands.test.ts
+      - northstar/lib/at-commands.ts
+      - northstar/lib/calendly-connection.test.ts
+      - northstar/lib/calendly-connection.ts
+      - northstar/lib/settings-deeplink.ts
+      - northstar/public/integrations/SOURCES.md
+      - northstar/public/integrations/calendly.svg
+      - northstar/public/integrations/slack.png
+      - packages/contracts/src/northstar-commands.ts
+  - title: "test(hub): guard bundled role lookup startup"
+    body: >-
+      ## Why
+
+
+      SWA calls the Hub role source during sign-in. The handler validates claims in memory, but the release entry point
+      eagerly loads every bundled app before it can answer. A cold start is consistent with the production incident. The
+      available evidence does not establish a timeout, and Microsoft ...
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/337
+    repository: Myriad-Advisor-Solutions/myriadas-apps
+    state: open
+    labels: &a5
+      - "app: hub"
+      - platform
+    additions: 56
+    deletions: 9
+    changedFiles: 2
+    author: myriadas-clees
+    createdAt: 2026-12-02T18:59:23Z
+    updatedAt: 2026-12-02T19:23:34Z
+    closedAt: null
+    mergedAt: null
+    workCommits: &a6
+      - &a40
+        sha: dc79f515ede0851ee036038b008f94ef3c644d5f
+        message: "test(hub): guard bundled role lookup startup"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/dc79f515ede0851ee036038b008f94ef3c644d5f
+        authoredAt: 2026-12-02T18:59:08Z
+        additions: 45
+        deletions: 1
+        filesChanged: 2
+        files:
+          - scripts/build-hub-release.sh
+          - scripts/check-hub-role-source.mjs
+      - &a41
+        sha: d58214215cbdaaa8100d4a0f719c03183612641b
+        message: "test(hub): write release role check in TypeScript"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/d58214215cbdaaa8100d4a0f719c03183612641b
+        authoredAt: 2026-12-02T19:01:32Z
+        additions: 11
+        deletions: 8
+        filesChanged: 2
+        files:
+          - hub/functions/src/check-role-source.ts
+          - scripts/build-hub-release.sh
+    workTimestamps: &a7
+      - 2026-12-02T18:59:08Z
+      - 2026-12-02T19:01:32Z
+    workAdditions: 56
+    workDeletions: 9
+    workFiles: &a8
+      - hub/functions/src/check-role-source.ts
+      - scripts/build-hub-release.sh
+      - scripts/check-hub-role-source.mjs
+  - title: "fix(hub): return only app roles from the sign-in role source"
+    body: >-
+      Production incident: admins see **Access required** on apps.pathtobiz.com after signing in, and SWA returns 403.
+
+
+      #295 made `/api/auth/roles` add one `pto_group_<guid>` role per Entra group. Users in many groups get a long role
+      list that SWA rejects, so they receive no roles at all.
+
+
+      This removes th...
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/336
+    repository: Myriad-Advisor-Solutions/myriadas-apps
+    state: closed
+    labels:
+      - "app: hub"
+    additions: 6
+    deletions: 13
+    changedFiles: 2
+    author: myriadas-clees
+    createdAt: 2026-12-02T18:52:23Z
+    updatedAt: 2026-12-02T19:07:26Z
+    closedAt: 2026-12-02T18:59:40Z
+    mergedAt: null
+    workCommits:
+      - &a39
+        sha: 9d76b72f6096c5f090ccf0f1e0c7744d2b171030
+        message: "fix(hub): return only app roles from the sign-in role source"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/9d76b72f6096c5f090ccf0f1e0c7744d2b171030
+        authoredAt: 2026-12-02T18:52:20Z
+        additions: 6
+        deletions: 13
+        filesChanged: 2
+        files:
+          - hub/functions/src/roles.test.ts
+          - hub/functions/src/roles.ts
+    workTimestamps:
+      - 2026-12-02T18:52:20Z
+    workAdditions: 6
+    workDeletions: 13
+    workFiles:
+      - hub/functions/src/roles.test.ts
+      - hub/functions/src/roles.ts
+  - title: "feat(northstar): build your news station onboarding and Tune my station"
+    body: >-
+      Layer 11 of the Thursday stack (base: #241).
+
+
+      **What it does**
+
+      - First visit: "build your news station" replaces the topic picker. A headline-styled question, selectable option
+      chips under it and a composer centered on the screen. Not a chat: each step replaces the headline and focus
+      follows it.
+
+      - S...
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/242
+    repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    state: merged
+    labels: []
+    additions: 3791
+    deletions: 345
+    changedFiles: 63
+    author: myriadas-clees
+    createdAt: 2026-12-01T20:59:15Z
+    updatedAt: 2026-12-03T04:26:46Z
+    closedAt: 2026-12-03T04:23:57Z
+    mergedAt: 2026-12-03T04:23:57Z
+    workCommits:
+      - &a29
+        sha: 84428bf022525bd9e0c5f289d5425689d9131879
+        message: "feat(northstar): editorial News page and a front page that assembles as the station is built (#244)"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/84428bf022525bd9e0c5f289d5425689d9131879
+        authoredAt: 2026-12-03T04:23:52Z
+        additions: 3791
+        deletions: 345
+        filesChanged: 54
+        files:
+          - .env.example
+          - README.md
+          - hub/functions/local.settings.json.example
+          - hub/functions/src/index.ts
+          - hub/functions/src/northstar-calendly.test.ts
+          - hub/functions/src/northstar-calendly.ts
+          - hub/functions/src/northstar-claude-ask.test.ts
+          - hub/functions/src/northstar-claude-brief.ts
+          - hub/functions/src/northstar-consultation.test.ts
+          - hub/functions/src/northstar-consultation.ts
+          - hub/functions/src/northstar-local-store.ts
+          - hub/functions/src/northstar-microsoft.ts
+          - hub/functions/src/northstar-news-edition.test.ts
+          - hub/functions/src/northstar-news-edition.ts
+          - hub/functions/src/roles.ts
+          - hub/staticwebapp.config.json
+          - northstar/SPEECH-MODEL.md
+          - northstar/app/globals.css
+          - northstar/app/news.css
+          - northstar/bunfig.toml
+          - northstar/components/ask-northstar-workspace.dom.test.tsx
+          - northstar/components/ask-northstar-workspace.tsx
+          - northstar/components/claude-manage-dialog.tsx
+          - northstar/components/command-mark.tsx
+          - northstar/components/news-dashboard.dom.test.ts
+          - northstar/components/news-dashboard.fixture.tsx
+          - northstar/components/news-edition-view.tsx
+          - northstar/components/news-feedback.tsx
+          - northstar/components/news-onboarding.tsx
+          - northstar/components/news-reader.tsx
+          - northstar/components/news-station.tsx
+          - northstar/components/news-story-row.tsx
+          - northstar/components/news-workspace.tsx
+          - northstar/components/northstar-dashboard-calendly.dom.test.ts
+          - northstar/components/northstar-dashboard-calendly.fixture.tsx
+          - northstar/components/northstar-dashboard.tsx
+          - northstar/components/northstar-stability.dom.test.ts
+          - northstar/components/northstar-stability.fixture.tsx
+          - northstar/components/quick-chat.dom.test.tsx
+          - northstar/components/quick-chat.tsx
+          - northstar/components/settings-workspace.dom.test.tsx
+          - northstar/components/settings-workspace.tsx
+          - northstar/components/tools-workspace.test.tsx
+          - northstar/components/tools-workspace.tsx
+          - northstar/lib/at-commands.test.ts
+          - northstar/lib/at-commands.ts
+          - northstar/lib/calendly-connection.test.ts
+          - northstar/lib/calendly-connection.ts
+          - northstar/lib/settings-deeplink.ts
+          - northstar/public/integrations/SOURCES.md
+          - northstar/public/integrations/calendly.svg
+          - northstar/public/integrations/slack.png
+          - northstar/scripts/prepare-speech-assets.ts
+          - packages/contracts/src/northstar-commands.ts
+    workTimestamps:
+      - 2026-12-03T04:23:52Z
+    workAdditions: 3791
+    workDeletions: 345
+    workFiles:
+      - .env.example
+      - README.md
+      - hub/functions/local.settings.json.example
+      - hub/functions/src/index.ts
+      - hub/functions/src/northstar-calendly.test.ts
+      - hub/functions/src/northstar-calendly.ts
+      - hub/functions/src/northstar-claude-ask.test.ts
+      - hub/functions/src/northstar-claude-brief.ts
+      - hub/functions/src/northstar-consultation.test.ts
+      - hub/functions/src/northstar-consultation.ts
+      - hub/functions/src/northstar-local-store.ts
+      - hub/functions/src/northstar-microsoft.ts
+      - hub/functions/src/northstar-news-edition.test.ts
+      - hub/functions/src/northstar-news-edition.ts
+      - hub/functions/src/roles.ts
+      - hub/staticwebapp.config.json
+      - northstar/SPEECH-MODEL.md
+      - northstar/app/globals.css
+      - northstar/app/news.css
+      - northstar/bunfig.toml
+      - northstar/components/ask-northstar-workspace.dom.test.tsx
+      - northstar/components/ask-northstar-workspace.tsx
+      - northstar/components/claude-manage-dialog.tsx
+      - northstar/components/command-mark.tsx
+      - northstar/components/news-dashboard.dom.test.ts
+      - northstar/components/news-dashboard.fixture.tsx
+      - northstar/components/news-edition-view.tsx
+      - northstar/components/news-feedback.tsx
+      - northstar/components/news-onboarding.tsx
+      - northstar/components/news-reader.tsx
+      - northstar/components/news-station.tsx
+      - northstar/components/news-story-row.tsx
+      - northstar/components/news-workspace.tsx
+      - northstar/components/northstar-dashboard-calendly.dom.test.ts
+      - northstar/components/northstar-dashboard-calendly.fixture.tsx
+      - northstar/components/northstar-dashboard.tsx
+      - northstar/components/northstar-stability.dom.test.ts
+      - northstar/components/northstar-stability.fixture.tsx
+      - northstar/components/quick-chat.dom.test.tsx
+      - northstar/components/quick-chat.tsx
+      - northstar/components/settings-workspace.dom.test.tsx
+      - northstar/components/settings-workspace.tsx
+      - northstar/components/tools-workspace.test.tsx
+      - northstar/components/tools-workspace.tsx
+      - northstar/lib/at-commands.test.ts
+      - northstar/lib/at-commands.ts
+      - northstar/lib/calendly-connection.test.ts
+      - northstar/lib/calendly-connection.ts
+      - northstar/lib/settings-deeplink.ts
+      - northstar/public/integrations/SOURCES.md
+      - northstar/public/integrations/calendly.svg
+      - northstar/public/integrations/slack.png
+      - northstar/scripts/prepare-speech-assets.ts
+      - packages/contracts/src/northstar-commands.ts
+  - title: "feat(northstar): add browser-based voice typing"
+    body: Add browser-based speech to text to the Northstar composer using parakeet.js and an int8 Parakeet model. The
+      composer streams recognition into editable draft text, with controls to use or cancel a recording. Model assets
+      are prepared and checksum-verified during the build, cached in the browser, and...
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/243
+    repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    state: merged
+    labels: []
+    additions: 14631
+    deletions: 362
+    changedFiles: 138
+    author: myriadas-clees
+    createdAt: 2026-12-01T21:59:11Z
+    updatedAt: 2026-12-03T04:27:01Z
+    closedAt: 2026-12-03T04:24:29Z
+    mergedAt: 2026-12-03T04:24:29Z
+    workCommits:
+      - &a12
+        sha: f9665ccc63f1ed496ece74d50a3592f451b38883
+        message: "fix(northstar): smooth voice typing and send while recording"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/f9665ccc63f1ed496ece74d50a3592f451b38883
+        authoredAt: 2026-12-02T20:30:20Z
+        additions: 423
+        deletions: 99
+        filesChanged: 13
+        files:
+          - northstar/SPEECH-MODEL.md
+          - northstar/app/globals.css
+          - northstar/components/ask-northstar-workspace.dom.test.tsx
+          - northstar/components/ask-northstar-workspace.tsx
+          - northstar/components/composer-voice.tsx
+          - northstar/lib/speech-model.ts
+          - northstar/lib/speech-model.worker.ts
+          - packages/ui/src/voice-typing/dictation-engine.test.ts
+          - packages/ui/src/voice-typing/dictation-engine.ts
+          - packages/ui/src/voice-typing/dictation-text.test.ts
+          - packages/ui/src/voice-typing/dictation-text.ts
+          - packages/ui/src/voice-typing/dictation.ts
+          - packages/ui/src/voice-typing/use-voice-typing.ts
+      - &a16
+        sha: cb13bd57e4af5b31cc4cd7d9c5c982e0b840df10
+        message: "fix(northstar): align voice decode cuts with committed words; satisfy compiler lint"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/cb13bd57e4af5b31cc4cd7d9c5c982e0b840df10
+        authoredAt: 2026-12-02T20:58:35Z
+        additions: 96
+        deletions: 13
+        filesChanged: 3
+        files:
+          - northstar/components/ask-northstar-workspace.tsx
+          - packages/ui/src/voice-typing/dictation-engine.test.ts
+          - packages/ui/src/voice-typing/dictation-engine.ts
+      - &a33
+        sha: d8cf2a49331bfba5f62874716da7468629cfe012
+        message: "feat(northstar): News page with saved stories, signals and market pulse (#231)"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/d8cf2a49331bfba5f62874716da7468629cfe012
+        authoredAt: 2026-12-03T04:24:24Z
+        additions: 14112
+        deletions: 250
+        filesChanged: 122
+        files:
+          - .env.example
+          - .gitignore
+          - README.md
+          - bun.lock
+          - docs/northstar-local-model.md
+          - docs/northstar-news.md
+          - hub/functions/local.settings.json.example
+          - hub/functions/package.json
+          - hub/functions/src/fixtures/northstar-news-entities.json
+          - hub/functions/src/index.ts
+          - hub/functions/src/northstar-calendly.test.ts
+          - hub/functions/src/northstar-calendly.ts
+          - hub/functions/src/northstar-claude-ask.test.ts
+          - hub/functions/src/northstar-claude-brief.ts
+          - hub/functions/src/northstar-consultation.test.ts
+          - hub/functions/src/northstar-consultation.ts
+          - hub/functions/src/northstar-conversations.ts
+          - hub/functions/src/northstar-local-model.test.ts
+          - hub/functions/src/northstar-local-model.ts
+          - hub/functions/src/northstar-local-store.ts
+          - hub/functions/src/northstar-microsoft.test.ts
+          - hub/functions/src/northstar-microsoft.ts
+          - hub/functions/src/northstar-news-ask.ts
+          - hub/functions/src/northstar-news-catalog.test.ts
+          - hub/functions/src/northstar-news-catalog.ts
+          - hub/functions/src/northstar-news-edition.test.ts
+          - hub/functions/src/northstar-news-edition.ts
+          - hub/functions/src/northstar-news-evidence.ts
+          - hub/functions/src/northstar-news-feed.test.ts
+          - hub/functions/src/northstar-news-feed.ts
+          - hub/functions/src/northstar-news-fetch.ts
+          - hub/functions/src/northstar-news-id.ts
+          - hub/functions/src/northstar-news-profile.test.ts
+          - hub/functions/src/northstar-news-profile.ts
+          - hub/functions/src/northstar-news-pulse.test.ts
+          - hub/functions/src/northstar-news-pulse.ts
+          - hub/functions/src/northstar-news-reader-preferences.test.ts
+          - hub/functions/src/northstar-news-reader-preferences.ts
+          - hub/functions/src/northstar-news-station.test.ts
+          - hub/functions/src/northstar-news-station.ts
+          - hub/functions/src/northstar-news-store.ts
+          - hub/functions/src/northstar-news-text.test.ts
+          - hub/functions/src/northstar-news-text.ts
+          - hub/functions/src/roles.ts
+          - hub/staticwebapp.config.json
+          - northstar/SPEECH-MODEL.md
+          - northstar/app/globals.css
+          - northstar/app/layout.tsx
+          - northstar/app/news.css
+          - northstar/bunfig.toml
+          - northstar/components/answer-markdown.tsx
+          - northstar/components/ask-northstar-workspace.dom.test.tsx
+          - northstar/components/ask-northstar-workspace.test.tsx
+          - northstar/components/ask-northstar-workspace.tsx
+          - northstar/components/claude-manage-dialog.tsx
+          - northstar/components/command-mark.tsx
+          - northstar/components/news-dashboard.dom.test.ts
+          - northstar/components/news-dashboard.fixture.tsx
+          - northstar/components/news-edition-view.tsx
+          - northstar/components/news-feedback.dom.test.tsx
+          - northstar/components/news-feedback.tsx
+          - northstar/components/news-market-pulse.tsx
+          - northstar/components/news-onboarding.tsx
+          - northstar/components/news-preferences.tsx
+          - northstar/components/news-reader-appearance.tsx
+          - northstar/components/news-reader.dom.test.tsx
+          - northstar/components/news-reader.tsx
+          - northstar/components/news-station.dom.test.tsx
+          - northstar/components/news-station.tsx
+          - northstar/components/news-story-row.tsx
+          - northstar/components/news-today-widget.dom.test.tsx
+          - northstar/components/news-today-widget.tsx
+          - northstar/components/news-workspace.tsx
+          - northstar/components/northstar-dashboard-calendly.dom.test.ts
+          - northstar/components/northstar-dashboard-calendly.fixture.tsx
+          - northstar/components/northstar-dashboard.tsx
+          - northstar/components/northstar-local-model.dom.test.ts
+          - northstar/components/northstar-local-model.fixture.tsx
+          - northstar/components/northstar-stability.dom.test.ts
+          - northstar/components/northstar-stability.fixture.tsx
+          - northstar/components/quick-chat.dom.test.tsx
+          - northstar/components/quick-chat.tsx
+          - northstar/components/selection-popover.dom.test.tsx
+          - northstar/components/selection-popover.tsx
+          - northstar/components/settings-workspace.dom.test.tsx
+          - northstar/components/settings-workspace.tsx
+          - northstar/components/streaming-markdown.dom.test.tsx
+          - northstar/components/streaming-markdown.tsx
+          - northstar/components/today-widget-grid.dom.test.tsx
+          - northstar/components/today-widget-grid.tsx
+          - northstar/components/tools-workspace.test.tsx
+          - northstar/components/tools-workspace.tsx
+          - northstar/lib/ask-providers.test.ts
+          - northstar/lib/ask-providers.ts
+          - northstar/lib/at-commands.test.ts
+          - northstar/lib/at-commands.ts
+          - northstar/lib/calendly-connection.test.ts
+          - northstar/lib/calendly-connection.ts
+          - northstar/lib/chat-history.ts
+          - northstar/lib/news-api.ts
+          - northstar/lib/news-dates.test.tsx
+          - northstar/lib/news-model.test.tsx
+          - northstar/lib/news-model.ts
+          - northstar/lib/news-read-aloud.ts
+          - northstar/lib/news-reader-prefs.test.ts
+          - northstar/lib/news-reader-prefs.ts
+          - northstar/lib/northstar-location.test.ts
+          - northstar/lib/northstar-location.ts
+          - northstar/lib/quick-chat.ts
+          - northstar/lib/settings-deeplink.ts
+          - northstar/lib/today-layout.test.ts
+          - northstar/lib/today-layout.ts
+          - northstar/lib/use-reader-preferences.ts
+          - northstar/next-env.d.ts
+          - northstar/public/integrations/SOURCES.md
+          - northstar/public/integrations/calendly.svg
+          - northstar/public/integrations/slack.png
+          - northstar/scripts/prepare-speech-assets.ts
+          - packages/contracts/package.json
+          - packages/contracts/src/northstar-commands.test.ts
+          - packages/contracts/src/northstar-commands.ts
+          - packages/contracts/src/northstar-news.ts
+    workTimestamps:
+      - 2026-12-02T20:30:20Z
+      - 2026-12-02T20:58:35Z
+      - 2026-12-03T04:24:24Z
+    workAdditions: 14631
+    workDeletions: 362
+    workFiles:
+      - .env.example
+      - .gitignore
+      - README.md
+      - bun.lock
+      - docs/northstar-local-model.md
+      - docs/northstar-news.md
+      - hub/functions/local.settings.json.example
+      - hub/functions/package.json
+      - hub/functions/src/fixtures/northstar-news-entities.json
+      - hub/functions/src/index.ts
+      - hub/functions/src/northstar-calendly.test.ts
+      - hub/functions/src/northstar-calendly.ts
+      - hub/functions/src/northstar-claude-ask.test.ts
+      - hub/functions/src/northstar-claude-brief.ts
+      - hub/functions/src/northstar-consultation.test.ts
+      - hub/functions/src/northstar-consultation.ts
+      - hub/functions/src/northstar-conversations.ts
+      - hub/functions/src/northstar-local-model.test.ts
+      - hub/functions/src/northstar-local-model.ts
+      - hub/functions/src/northstar-local-store.ts
+      - hub/functions/src/northstar-microsoft.test.ts
+      - hub/functions/src/northstar-microsoft.ts
+      - hub/functions/src/northstar-news-ask.ts
+      - hub/functions/src/northstar-news-catalog.test.ts
+      - hub/functions/src/northstar-news-catalog.ts
+      - hub/functions/src/northstar-news-edition.test.ts
+      - hub/functions/src/northstar-news-edition.ts
+      - hub/functions/src/northstar-news-evidence.ts
+      - hub/functions/src/northstar-news-feed.test.ts
+      - hub/functions/src/northstar-news-feed.ts
+      - hub/functions/src/northstar-news-fetch.ts
+      - hub/functions/src/northstar-news-id.ts
+      - hub/functions/src/northstar-news-profile.test.ts
+      - hub/functions/src/northstar-news-profile.ts
+      - hub/functions/src/northstar-news-pulse.test.ts
+      - hub/functions/src/northstar-news-pulse.ts
+      - hub/functions/src/northstar-news-reader-preferences.test.ts
+      - hub/functions/src/northstar-news-reader-preferences.ts
+      - hub/functions/src/northstar-news-station.test.ts
+      - hub/functions/src/northstar-news-station.ts
+      - hub/functions/src/northstar-news-store.ts
+      - hub/functions/src/northstar-news-text.test.ts
+      - hub/functions/src/northstar-news-text.ts
+      - hub/functions/src/roles.ts
+      - hub/staticwebapp.config.json
+      - northstar/SPEECH-MODEL.md
+      - northstar/app/globals.css
+      - northstar/app/layout.tsx
+      - northstar/app/news.css
+      - northstar/bunfig.toml
+      - northstar/components/answer-markdown.tsx
+      - northstar/components/ask-northstar-workspace.dom.test.tsx
+      - northstar/components/ask-northstar-workspace.test.tsx
+      - northstar/components/ask-northstar-workspace.tsx
+      - northstar/components/claude-manage-dialog.tsx
+      - northstar/components/command-mark.tsx
+      - northstar/components/composer-voice.tsx
+      - northstar/components/news-dashboard.dom.test.ts
+      - northstar/components/news-dashboard.fixture.tsx
+      - northstar/components/news-edition-view.tsx
+      - northstar/components/news-feedback.dom.test.tsx
+      - northstar/components/news-feedback.tsx
+      - northstar/components/news-market-pulse.tsx
+      - northstar/components/news-onboarding.tsx
+      - northstar/components/news-preferences.tsx
+      - northstar/components/news-reader-appearance.tsx
+      - northstar/components/news-reader.dom.test.tsx
+      - northstar/components/news-reader.tsx
+      - northstar/components/news-station.dom.test.tsx
+      - northstar/components/news-station.tsx
+      - northstar/components/news-story-row.tsx
+      - northstar/components/news-today-widget.dom.test.tsx
+      - northstar/components/news-today-widget.tsx
+      - northstar/components/news-workspace.tsx
+      - northstar/components/northstar-dashboard-calendly.dom.test.ts
+      - northstar/components/northstar-dashboard-calendly.fixture.tsx
+      - northstar/components/northstar-dashboard.tsx
+      - northstar/components/northstar-local-model.dom.test.ts
+      - northstar/components/northstar-local-model.fixture.tsx
+      - northstar/components/northstar-stability.dom.test.ts
+      - northstar/components/northstar-stability.fixture.tsx
+      - northstar/components/quick-chat.dom.test.tsx
+      - northstar/components/quick-chat.tsx
+      - northstar/components/selection-popover.dom.test.tsx
+      - northstar/components/selection-popover.tsx
+      - northstar/components/settings-workspace.dom.test.tsx
+      - northstar/components/settings-workspace.tsx
+      - northstar/components/streaming-markdown.dom.test.tsx
+      - northstar/components/streaming-markdown.tsx
+      - northstar/components/today-widget-grid.dom.test.tsx
+      - northstar/components/today-widget-grid.tsx
+      - northstar/components/tools-workspace.test.tsx
+      - northstar/components/tools-workspace.tsx
+      - northstar/lib/ask-providers.test.ts
+      - northstar/lib/ask-providers.ts
+      - northstar/lib/at-commands.test.ts
+      - northstar/lib/at-commands.ts
+      - northstar/lib/calendly-connection.test.ts
+      - northstar/lib/calendly-connection.ts
+      - northstar/lib/chat-history.ts
+      - northstar/lib/news-api.ts
+      - northstar/lib/news-dates.test.tsx
+      - northstar/lib/news-model.test.tsx
+      - northstar/lib/news-model.ts
+      - northstar/lib/news-read-aloud.ts
+      - northstar/lib/news-reader-prefs.test.ts
+      - northstar/lib/news-reader-prefs.ts
+      - northstar/lib/northstar-location.test.ts
+      - northstar/lib/northstar-location.ts
+      - northstar/lib/quick-chat.ts
+      - northstar/lib/settings-deeplink.ts
+      - northstar/lib/speech-model.ts
+      - northstar/lib/speech-model.worker.ts
+      - northstar/lib/today-layout.test.ts
+      - northstar/lib/today-layout.ts
+      - northstar/lib/use-reader-preferences.ts
+      - northstar/next-env.d.ts
+      - northstar/public/integrations/SOURCES.md
+      - northstar/public/integrations/calendly.svg
+      - northstar/public/integrations/slack.png
+      - northstar/scripts/prepare-speech-assets.ts
+      - packages/contracts/package.json
+      - packages/contracts/src/northstar-commands.test.ts
+      - packages/contracts/src/northstar-commands.ts
+      - packages/contracts/src/northstar-news.ts
+      - packages/ui/src/voice-typing/dictation-engine.test.ts
+      - packages/ui/src/voice-typing/dictation-engine.ts
+      - packages/ui/src/voice-typing/dictation-text.test.ts
+      - packages/ui/src/voice-typing/dictation-text.ts
+      - packages/ui/src/voice-typing/dictation.ts
+      - packages/ui/src/voice-typing/use-voice-typing.ts
+  - title: 'feat(northstar): thumbs up/down on News stories with a "why?" follow-up'
+    body: >-
+      Layer 9 of the Thursday stack (base: #231).
+
+
+      **What it does**
+
+      - Each News story, in the Saved list and in the reader, has thumbs up and thumbs down.
+
+      - A thumb is recorded at once and opens a short follow-up: "What did you like?" or "Why didn't you like this?", a
+      few quick-pick reasons and an optiona...
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/240
+    repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    state: merged
+    labels: []
+    additions: 5405
+    deletions: 418
+    changedFiles: 72
+    author: myriadas-clees
+    createdAt: 2026-12-01T20:38:27Z
+    updatedAt: 2026-12-03T04:27:25Z
+    closedAt: 2026-12-03T04:24:12Z
+    mergedAt: 2026-12-03T04:24:12Z
+    workCommits:
+      - &a31
+        sha: 4f34b054c0778c5af3706079cc5d9f1e6343fdd5
+        message: "feat(northstar): agent-written News editions with station settings (Preview) (#241)"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/4f34b054c0778c5af3706079cc5d9f1e6343fdd5
+        authoredAt: 2026-12-03T04:24:07Z
+        additions: 5405
+        deletions: 418
+        filesChanged: 67
+        files:
+          - .env.example
+          - README.md
+          - docs/northstar-news.md
+          - hub/functions/local.settings.json.example
+          - hub/functions/src/index.ts
+          - hub/functions/src/northstar-calendly.test.ts
+          - hub/functions/src/northstar-calendly.ts
+          - hub/functions/src/northstar-claude-ask.test.ts
+          - hub/functions/src/northstar-claude-brief.ts
+          - hub/functions/src/northstar-consultation.test.ts
+          - hub/functions/src/northstar-consultation.ts
+          - hub/functions/src/northstar-local-model.ts
+          - hub/functions/src/northstar-local-store.ts
+          - hub/functions/src/northstar-microsoft.ts
+          - hub/functions/src/northstar-news-ask.ts
+          - hub/functions/src/northstar-news-edition.test.ts
+          - hub/functions/src/northstar-news-edition.ts
+          - hub/functions/src/northstar-news-profile.ts
+          - hub/functions/src/northstar-news-station.test.ts
+          - hub/functions/src/northstar-news-station.ts
+          - hub/functions/src/northstar-news-store.ts
+          - hub/functions/src/northstar-news-text.ts
+          - hub/functions/src/roles.ts
+          - hub/staticwebapp.config.json
+          - northstar/SPEECH-MODEL.md
+          - northstar/app/globals.css
+          - northstar/app/news.css
+          - northstar/bunfig.toml
+          - northstar/components/ask-northstar-workspace.dom.test.tsx
+          - northstar/components/ask-northstar-workspace.tsx
+          - northstar/components/claude-manage-dialog.tsx
+          - northstar/components/command-mark.tsx
+          - northstar/components/news-dashboard.dom.test.ts
+          - northstar/components/news-dashboard.fixture.tsx
+          - northstar/components/news-edition-view.tsx
+          - northstar/components/news-feedback.tsx
+          - northstar/components/news-onboarding.dom.test.tsx
+          - northstar/components/news-onboarding.tsx
+          - northstar/components/news-reader.tsx
+          - northstar/components/news-station.dom.test.tsx
+          - northstar/components/news-station.tsx
+          - northstar/components/news-story-row.tsx
+          - northstar/components/news-workspace.tsx
+          - northstar/components/northstar-dashboard-calendly.dom.test.ts
+          - northstar/components/northstar-dashboard-calendly.fixture.tsx
+          - northstar/components/northstar-dashboard.tsx
+          - northstar/components/northstar-stability.dom.test.ts
+          - northstar/components/northstar-stability.fixture.tsx
+          - northstar/components/quick-chat.dom.test.tsx
+          - northstar/components/quick-chat.tsx
+          - northstar/components/settings-workspace.dom.test.tsx
+          - northstar/components/settings-workspace.tsx
+          - northstar/components/tools-workspace.test.tsx
+          - northstar/components/tools-workspace.tsx
+          - northstar/lib/at-commands.test.ts
+          - northstar/lib/at-commands.ts
+          - northstar/lib/calendly-connection.test.ts
+          - northstar/lib/calendly-connection.ts
+          - northstar/lib/news-api.ts
+          - northstar/lib/news-model.ts
+          - northstar/lib/settings-deeplink.ts
+          - northstar/public/integrations/SOURCES.md
+          - northstar/public/integrations/calendly.svg
+          - northstar/public/integrations/slack.png
+          - northstar/scripts/prepare-speech-assets.ts
+          - packages/contracts/src/northstar-commands.ts
+          - packages/contracts/src/northstar-news.ts
+    workTimestamps:
+      - 2026-12-03T04:24:07Z
+    workAdditions: 5405
+    workDeletions: 418
+    workFiles:
+      - .env.example
+      - README.md
+      - docs/northstar-news.md
+      - hub/functions/local.settings.json.example
+      - hub/functions/src/index.ts
+      - hub/functions/src/northstar-calendly.test.ts
+      - hub/functions/src/northstar-calendly.ts
+      - hub/functions/src/northstar-claude-ask.test.ts
+      - hub/functions/src/northstar-claude-brief.ts
+      - hub/functions/src/northstar-consultation.test.ts
+      - hub/functions/src/northstar-consultation.ts
+      - hub/functions/src/northstar-local-model.ts
+      - hub/functions/src/northstar-local-store.ts
+      - hub/functions/src/northstar-microsoft.ts
+      - hub/functions/src/northstar-news-ask.ts
+      - hub/functions/src/northstar-news-edition.test.ts
+      - hub/functions/src/northstar-news-edition.ts
+      - hub/functions/src/northstar-news-profile.ts
+      - hub/functions/src/northstar-news-station.test.ts
+      - hub/functions/src/northstar-news-station.ts
+      - hub/functions/src/northstar-news-store.ts
+      - hub/functions/src/northstar-news-text.ts
+      - hub/functions/src/roles.ts
+      - hub/staticwebapp.config.json
+      - northstar/SPEECH-MODEL.md
+      - northstar/app/globals.css
+      - northstar/app/news.css
+      - northstar/bunfig.toml
+      - northstar/components/ask-northstar-workspace.dom.test.tsx
+      - northstar/components/ask-northstar-workspace.tsx
+      - northstar/components/claude-manage-dialog.tsx
+      - northstar/components/command-mark.tsx
+      - northstar/components/news-dashboard.dom.test.ts
+      - northstar/components/news-dashboard.fixture.tsx
+      - northstar/components/news-edition-view.tsx
+      - northstar/components/news-feedback.tsx
+      - northstar/components/news-onboarding.dom.test.tsx
+      - northstar/components/news-onboarding.tsx
+      - northstar/components/news-reader.tsx
+      - northstar/components/news-station.dom.test.tsx
+      - northstar/components/news-station.tsx
+      - northstar/components/news-story-row.tsx
+      - northstar/components/news-workspace.tsx
+      - northstar/components/northstar-dashboard-calendly.dom.test.ts
+      - northstar/components/northstar-dashboard-calendly.fixture.tsx
+      - northstar/components/northstar-dashboard.tsx
+      - northstar/components/northstar-stability.dom.test.ts
+      - northstar/components/northstar-stability.fixture.tsx
+      - northstar/components/quick-chat.dom.test.tsx
+      - northstar/components/quick-chat.tsx
+      - northstar/components/settings-workspace.dom.test.tsx
+      - northstar/components/settings-workspace.tsx
+      - northstar/components/tools-workspace.test.tsx
+      - northstar/components/tools-workspace.tsx
+      - northstar/lib/at-commands.test.ts
+      - northstar/lib/at-commands.ts
+      - northstar/lib/calendly-connection.test.ts
+      - northstar/lib/calendly-connection.ts
+      - northstar/lib/news-api.ts
+      - northstar/lib/news-model.ts
+      - northstar/lib/settings-deeplink.ts
+      - northstar/public/integrations/SOURCES.md
+      - northstar/public/integrations/calendly.svg
+      - northstar/public/integrations/slack.png
+      - northstar/scripts/prepare-speech-assets.ts
+      - packages/contracts/src/northstar-commands.ts
+      - packages/contracts/src/northstar-news.ts
+  - title: "feat(northstar): agent-written News editions with station settings (Preview)"
+    body: >-
+      Layer 10 of the Thursday stack (base: #240).
+
+
+      **What it does**
+
+      - A server run of the advisor's chosen Ask provider (Claude, or Copilot as Ask falls back) researches the web for
+      the advisor's station and writes short original articles: synthesis across sources, why each item matters to this
+      advisor, ...
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/241
+    repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    state: merged
+    labels: []
+    additions: 4372
+    deletions: 394
+    changedFiles: 67
+    author: myriadas-clees
+    createdAt: 2026-12-01T20:50:27Z
+    updatedAt: 2026-12-03T04:27:00Z
+    closedAt: 2026-12-03T04:24:08Z
+    mergedAt: 2026-12-03T04:24:08Z
+    workCommits:
+      - &a30
+        sha: 11a07f7d620bcaaf698cda33fa8f31a5c352cf69
+        message: "feat(northstar): build your news station onboarding and Tune my station (#242)"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/11a07f7d620bcaaf698cda33fa8f31a5c352cf69
+        authoredAt: 2026-12-03T04:23:57Z
+        additions: 4372
+        deletions: 394
+        filesChanged: 63
+        files:
+          - .env.example
+          - README.md
+          - docs/northstar-news.md
+          - hub/functions/local.settings.json.example
+          - hub/functions/src/index.ts
+          - hub/functions/src/northstar-calendly.test.ts
+          - hub/functions/src/northstar-calendly.ts
+          - hub/functions/src/northstar-claude-ask.test.ts
+          - hub/functions/src/northstar-claude-brief.ts
+          - hub/functions/src/northstar-consultation.test.ts
+          - hub/functions/src/northstar-consultation.ts
+          - hub/functions/src/northstar-local-store.ts
+          - hub/functions/src/northstar-microsoft.ts
+          - hub/functions/src/northstar-news-edition.test.ts
+          - hub/functions/src/northstar-news-edition.ts
+          - hub/functions/src/northstar-news-station.test.ts
+          - hub/functions/src/northstar-news-station.ts
+          - hub/functions/src/northstar-news-store.ts
+          - hub/functions/src/roles.ts
+          - hub/staticwebapp.config.json
+          - northstar/SPEECH-MODEL.md
+          - northstar/app/globals.css
+          - northstar/app/news.css
+          - northstar/bunfig.toml
+          - northstar/components/ask-northstar-workspace.dom.test.tsx
+          - northstar/components/ask-northstar-workspace.tsx
+          - northstar/components/claude-manage-dialog.tsx
+          - northstar/components/command-mark.tsx
+          - northstar/components/news-dashboard.dom.test.ts
+          - northstar/components/news-dashboard.fixture.tsx
+          - northstar/components/news-edition-view.tsx
+          - northstar/components/news-feedback.tsx
+          - northstar/components/news-onboarding.dom.test.tsx
+          - northstar/components/news-onboarding.tsx
+          - northstar/components/news-reader.tsx
+          - northstar/components/news-station.dom.test.tsx
+          - northstar/components/news-station.tsx
+          - northstar/components/news-story-row.tsx
+          - northstar/components/news-workspace.tsx
+          - northstar/components/northstar-dashboard-calendly.dom.test.ts
+          - northstar/components/northstar-dashboard-calendly.fixture.tsx
+          - northstar/components/northstar-dashboard.tsx
+          - northstar/components/northstar-stability.dom.test.ts
+          - northstar/components/northstar-stability.fixture.tsx
+          - northstar/components/quick-chat.dom.test.tsx
+          - northstar/components/quick-chat.tsx
+          - northstar/components/settings-workspace.dom.test.tsx
+          - northstar/components/settings-workspace.tsx
+          - northstar/components/tools-workspace.test.tsx
+          - northstar/components/tools-workspace.tsx
+          - northstar/lib/at-commands.test.ts
+          - northstar/lib/at-commands.ts
+          - northstar/lib/calendly-connection.test.ts
+          - northstar/lib/calendly-connection.ts
+          - northstar/lib/news-api.ts
+          - northstar/lib/news-model.ts
+          - northstar/lib/settings-deeplink.ts
+          - northstar/public/integrations/SOURCES.md
+          - northstar/public/integrations/calendly.svg
+          - northstar/public/integrations/slack.png
+          - northstar/scripts/prepare-speech-assets.ts
+          - packages/contracts/src/northstar-commands.ts
+          - packages/contracts/src/northstar-news.ts
+    workTimestamps:
+      - 2026-12-03T04:23:57Z
+    workAdditions: 4372
+    workDeletions: 394
+    workFiles:
+      - .env.example
+      - README.md
+      - docs/northstar-news.md
+      - hub/functions/local.settings.json.example
+      - hub/functions/src/index.ts
+      - hub/functions/src/northstar-calendly.test.ts
+      - hub/functions/src/northstar-calendly.ts
+      - hub/functions/src/northstar-claude-ask.test.ts
+      - hub/functions/src/northstar-claude-brief.ts
+      - hub/functions/src/northstar-consultation.test.ts
+      - hub/functions/src/northstar-consultation.ts
+      - hub/functions/src/northstar-local-store.ts
+      - hub/functions/src/northstar-microsoft.ts
+      - hub/functions/src/northstar-news-edition.test.ts
+      - hub/functions/src/northstar-news-edition.ts
+      - hub/functions/src/northstar-news-station.test.ts
+      - hub/functions/src/northstar-news-station.ts
+      - hub/functions/src/northstar-news-store.ts
+      - hub/functions/src/roles.ts
+      - hub/staticwebapp.config.json
+      - northstar/SPEECH-MODEL.md
+      - northstar/app/globals.css
+      - northstar/app/news.css
+      - northstar/bunfig.toml
+      - northstar/components/ask-northstar-workspace.dom.test.tsx
+      - northstar/components/ask-northstar-workspace.tsx
+      - northstar/components/claude-manage-dialog.tsx
+      - northstar/components/command-mark.tsx
+      - northstar/components/news-dashboard.dom.test.ts
+      - northstar/components/news-dashboard.fixture.tsx
+      - northstar/components/news-edition-view.tsx
+      - northstar/components/news-feedback.tsx
+      - northstar/components/news-onboarding.dom.test.tsx
+      - northstar/components/news-onboarding.tsx
+      - northstar/components/news-reader.tsx
+      - northstar/components/news-station.dom.test.tsx
+      - northstar/components/news-station.tsx
+      - northstar/components/news-story-row.tsx
+      - northstar/components/news-workspace.tsx
+      - northstar/components/northstar-dashboard-calendly.dom.test.ts
+      - northstar/components/northstar-dashboard-calendly.fixture.tsx
+      - northstar/components/northstar-dashboard.tsx
+      - northstar/components/northstar-stability.dom.test.ts
+      - northstar/components/northstar-stability.fixture.tsx
+      - northstar/components/quick-chat.dom.test.tsx
+      - northstar/components/quick-chat.tsx
+      - northstar/components/settings-workspace.dom.test.tsx
+      - northstar/components/settings-workspace.tsx
+      - northstar/components/tools-workspace.test.tsx
+      - northstar/components/tools-workspace.tsx
+      - northstar/lib/at-commands.test.ts
+      - northstar/lib/at-commands.ts
+      - northstar/lib/calendly-connection.test.ts
+      - northstar/lib/calendly-connection.ts
+      - northstar/lib/news-api.ts
+      - northstar/lib/news-model.ts
+      - northstar/lib/settings-deeplink.ts
+      - northstar/public/integrations/SOURCES.md
+      - northstar/public/integrations/calendly.svg
+      - northstar/public/integrations/slack.png
+      - northstar/scripts/prepare-speech-assets.ts
+      - packages/contracts/src/northstar-commands.ts
+      - packages/contracts/src/northstar-news.ts
+  - title: "fix(northstar): show briefs as status rows with recovery actions"
+    body: |-
+      Layer 7 of 7 in the Thursday release stack, on top of #238. Merge bottom-up.
+
+      Ports Myriad-Advisor-Solutions/myriadas-apps#321 (Compass) to the Northstar Today page.
+
+      ## Change
+
+      Each brief is a row: title, status text, and an action only when there is one. Every action has an icon.
+
+      Rows sit side by...
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/239
+    repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    state: merged
+    labels: []
+    additions: 16719
+    deletions: 297
+    changedFiles: 142
+    author: myriadas-clees
+    createdAt: 2026-12-01T17:41:50Z
+    updatedAt: 2026-12-03T04:30:19Z
+    closedAt: 2026-12-03T04:27:08Z
+    mergedAt: 2026-12-03T04:27:08Z
+    workCommits:
+      - &a34
+        sha: cd987160f5788e775d4a311168aa1aeb9d9fae99
+        message: "feat(northstar): add browser-based voice typing (#243)"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/cd987160f5788e775d4a311168aa1aeb9d9fae99
+        authoredAt: 2026-12-03T04:24:29Z
+        additions: 16719
+        deletions: 297
+        filesChanged: 138
+        files:
+          - .env.example
+          - .gitignore
+          - README.md
+          - bun.lock
+          - docs/northstar-local-model.md
+          - docs/northstar-news.md
+          - hub/functions/local.settings.json.example
+          - hub/functions/package.json
+          - hub/functions/src/fixtures/northstar-news-entities.json
+          - hub/functions/src/index.ts
+          - hub/functions/src/northstar-calendly.test.ts
+          - hub/functions/src/northstar-calendly.ts
+          - hub/functions/src/northstar-claude-ask.test.ts
+          - hub/functions/src/northstar-claude-brief.ts
+          - hub/functions/src/northstar-consultation.test.ts
+          - hub/functions/src/northstar-consultation.ts
+          - hub/functions/src/northstar-conversations.ts
+          - hub/functions/src/northstar-local-model.test.ts
+          - hub/functions/src/northstar-local-model.ts
+          - hub/functions/src/northstar-local-store.ts
+          - hub/functions/src/northstar-microsoft.test.ts
+          - hub/functions/src/northstar-microsoft.ts
+          - hub/functions/src/northstar-news-ask.ts
+          - hub/functions/src/northstar-news-catalog.test.ts
+          - hub/functions/src/northstar-news-catalog.ts
+          - hub/functions/src/northstar-news-edition.test.ts
+          - hub/functions/src/northstar-news-edition.ts
+          - hub/functions/src/northstar-news-evidence.ts
+          - hub/functions/src/northstar-news-feed.test.ts
+          - hub/functions/src/northstar-news-feed.ts
+          - hub/functions/src/northstar-news-fetch.ts
+          - hub/functions/src/northstar-news-id.ts
+          - hub/functions/src/northstar-news-profile.test.ts
+          - hub/functions/src/northstar-news-profile.ts
+          - hub/functions/src/northstar-news-pulse.test.ts
+          - hub/functions/src/northstar-news-pulse.ts
+          - hub/functions/src/northstar-news-reader-preferences.test.ts
+          - hub/functions/src/northstar-news-reader-preferences.ts
+          - hub/functions/src/northstar-news-station.test.ts
+          - hub/functions/src/northstar-news-station.ts
+          - hub/functions/src/northstar-news-store.ts
+          - hub/functions/src/northstar-news-text.test.ts
+          - hub/functions/src/northstar-news-text.ts
+          - hub/functions/src/roles.ts
+          - hub/staticwebapp.config.json
+          - northstar/.gitignore
+          - northstar/SPEECH-MODEL.md
+          - northstar/app/globals.css
+          - northstar/app/layout.tsx
+          - northstar/app/news.css
+          - northstar/bunfig.toml
+          - northstar/components/answer-markdown.tsx
+          - northstar/components/ask-northstar-workspace.dom.test.tsx
+          - northstar/components/ask-northstar-workspace.test.tsx
+          - northstar/components/ask-northstar-workspace.tsx
+          - northstar/components/claude-manage-dialog.tsx
+          - northstar/components/command-mark.tsx
+          - northstar/components/composer-voice.tsx
+          - northstar/components/news-dashboard.dom.test.ts
+          - northstar/components/news-dashboard.fixture.tsx
+          - northstar/components/news-edition-view.tsx
+          - northstar/components/news-feedback.dom.test.tsx
+          - northstar/components/news-feedback.tsx
+          - northstar/components/news-market-pulse.tsx
+          - northstar/components/news-onboarding.tsx
+          - northstar/components/news-preferences.tsx
+          - northstar/components/news-reader-appearance.tsx
+          - northstar/components/news-reader.dom.test.tsx
+          - northstar/components/news-reader.tsx
+          - northstar/components/news-station.dom.test.tsx
+          - northstar/components/news-station.tsx
+          - northstar/components/news-story-row.tsx
+          - northstar/components/news-today-widget.dom.test.tsx
+          - northstar/components/news-today-widget.tsx
+          - northstar/components/news-workspace.tsx
+          - northstar/components/northstar-dashboard-calendly.dom.test.ts
+          - northstar/components/northstar-dashboard-calendly.fixture.tsx
+          - northstar/components/northstar-dashboard.tsx
+          - northstar/components/northstar-local-model.dom.test.ts
+          - northstar/components/northstar-local-model.fixture.tsx
+          - northstar/components/northstar-stability.dom.test.ts
+          - northstar/components/northstar-stability.fixture.tsx
+          - northstar/components/quick-chat.dom.test.tsx
+          - northstar/components/quick-chat.tsx
+          - northstar/components/selection-popover.dom.test.tsx
+          - northstar/components/selection-popover.tsx
+          - northstar/components/settings-workspace.dom.test.tsx
+          - northstar/components/settings-workspace.tsx
+          - northstar/components/streaming-markdown.dom.test.tsx
+          - northstar/components/streaming-markdown.tsx
+          - northstar/components/today-widget-grid.dom.test.tsx
+          - northstar/components/today-widget-grid.tsx
+          - northstar/components/tools-workspace.test.tsx
+          - northstar/components/tools-workspace.tsx
+          - northstar/lib/ask-providers.test.ts
+          - northstar/lib/ask-providers.ts
+          - northstar/lib/at-commands.test.ts
+          - northstar/lib/at-commands.ts
+          - northstar/lib/calendly-connection.test.ts
+          - northstar/lib/calendly-connection.ts
+          - northstar/lib/chat-history.ts
+          - northstar/lib/news-api.ts
+          - northstar/lib/news-dates.test.tsx
+          - northstar/lib/news-model.test.tsx
+          - northstar/lib/news-model.ts
+          - northstar/lib/news-read-aloud.ts
+          - northstar/lib/news-reader-prefs.test.ts
+          - northstar/lib/news-reader-prefs.ts
+          - northstar/lib/northstar-location.test.ts
+          - northstar/lib/northstar-location.ts
+          - northstar/lib/quick-chat.ts
+          - northstar/lib/settings-deeplink.ts
+          - northstar/lib/speech-model.test.ts
+          - northstar/lib/speech-model.ts
+          - northstar/lib/speech-model.worker.ts
+          - northstar/lib/today-layout.test.ts
+          - northstar/lib/today-layout.ts
+          - northstar/lib/use-reader-preferences.ts
+          - northstar/next-env.d.ts
+          - northstar/next.config.ts
+          - northstar/package.json
+          - northstar/public/integrations/SOURCES.md
+          - northstar/public/integrations/calendly.svg
+          - northstar/public/integrations/slack.png
+          - northstar/scripts/prepare-speech-assets.ts
+          - packages/contracts/package.json
+          - packages/contracts/src/northstar-commands.test.ts
+          - packages/contracts/src/northstar-commands.ts
+          - packages/contracts/src/northstar-news.ts
+          - packages/ui/package.json
+          - packages/ui/src/voice-typing/dictation-engine.test.ts
+          - packages/ui/src/voice-typing/dictation-engine.ts
+          - packages/ui/src/voice-typing/dictation-text.test.ts
+          - packages/ui/src/voice-typing/dictation-text.ts
+          - packages/ui/src/voice-typing/dictation.test.ts
+          - packages/ui/src/voice-typing/dictation.ts
+          - packages/ui/src/voice-typing/index.ts
+          - packages/ui/src/voice-typing/use-voice-typing.ts
+    workTimestamps:
+      - 2026-12-03T04:24:29Z
+    workAdditions: 16719
+    workDeletions: 297
+    workFiles:
+      - .env.example
+      - .gitignore
+      - README.md
+      - bun.lock
+      - docs/northstar-local-model.md
+      - docs/northstar-news.md
+      - hub/functions/local.settings.json.example
+      - hub/functions/package.json
+      - hub/functions/src/fixtures/northstar-news-entities.json
+      - hub/functions/src/index.ts
+      - hub/functions/src/northstar-calendly.test.ts
+      - hub/functions/src/northstar-calendly.ts
+      - hub/functions/src/northstar-claude-ask.test.ts
+      - hub/functions/src/northstar-claude-brief.ts
+      - hub/functions/src/northstar-consultation.test.ts
+      - hub/functions/src/northstar-consultation.ts
+      - hub/functions/src/northstar-conversations.ts
+      - hub/functions/src/northstar-local-model.test.ts
+      - hub/functions/src/northstar-local-model.ts
+      - hub/functions/src/northstar-local-store.ts
+      - hub/functions/src/northstar-microsoft.test.ts
+      - hub/functions/src/northstar-microsoft.ts
+      - hub/functions/src/northstar-news-ask.ts
+      - hub/functions/src/northstar-news-catalog.test.ts
+      - hub/functions/src/northstar-news-catalog.ts
+      - hub/functions/src/northstar-news-edition.test.ts
+      - hub/functions/src/northstar-news-edition.ts
+      - hub/functions/src/northstar-news-evidence.ts
+      - hub/functions/src/northstar-news-feed.test.ts
+      - hub/functions/src/northstar-news-feed.ts
+      - hub/functions/src/northstar-news-fetch.ts
+      - hub/functions/src/northstar-news-id.ts
+      - hub/functions/src/northstar-news-profile.test.ts
+      - hub/functions/src/northstar-news-profile.ts
+      - hub/functions/src/northstar-news-pulse.test.ts
+      - hub/functions/src/northstar-news-pulse.ts
+      - hub/functions/src/northstar-news-reader-preferences.test.ts
+      - hub/functions/src/northstar-news-reader-preferences.ts
+      - hub/functions/src/northstar-news-station.test.ts
+      - hub/functions/src/northstar-news-station.ts
+      - hub/functions/src/northstar-news-store.ts
+      - hub/functions/src/northstar-news-text.test.ts
+      - hub/functions/src/northstar-news-text.ts
+      - hub/functions/src/roles.ts
+      - hub/staticwebapp.config.json
+      - northstar/.gitignore
+      - northstar/SPEECH-MODEL.md
+      - northstar/app/globals.css
+      - northstar/app/layout.tsx
+      - northstar/app/news.css
+      - northstar/bunfig.toml
+      - northstar/components/answer-markdown.tsx
+      - northstar/components/ask-northstar-workspace.dom.test.tsx
+      - northstar/components/ask-northstar-workspace.test.tsx
+      - northstar/components/ask-northstar-workspace.tsx
+      - northstar/components/claude-manage-dialog.tsx
+      - northstar/components/command-mark.tsx
+      - northstar/components/composer-voice.tsx
+      - northstar/components/news-dashboard.dom.test.ts
+      - northstar/components/news-dashboard.fixture.tsx
+      - northstar/components/news-edition-view.tsx
+      - northstar/components/news-feedback.dom.test.tsx
+      - northstar/components/news-feedback.tsx
+      - northstar/components/news-market-pulse.tsx
+      - northstar/components/news-onboarding.tsx
+      - northstar/components/news-preferences.tsx
+      - northstar/components/news-reader-appearance.tsx
+      - northstar/components/news-reader.dom.test.tsx
+      - northstar/components/news-reader.tsx
+      - northstar/components/news-station.dom.test.tsx
+      - northstar/components/news-station.tsx
+      - northstar/components/news-story-row.tsx
+      - northstar/components/news-today-widget.dom.test.tsx
+      - northstar/components/news-today-widget.tsx
+      - northstar/components/news-workspace.tsx
+      - northstar/components/northstar-dashboard-calendly.dom.test.ts
+      - northstar/components/northstar-dashboard-calendly.fixture.tsx
+      - northstar/components/northstar-dashboard.tsx
+      - northstar/components/northstar-local-model.dom.test.ts
+      - northstar/components/northstar-local-model.fixture.tsx
+      - northstar/components/northstar-stability.dom.test.ts
+      - northstar/components/northstar-stability.fixture.tsx
+      - northstar/components/quick-chat.dom.test.tsx
+      - northstar/components/quick-chat.tsx
+      - northstar/components/selection-popover.dom.test.tsx
+      - northstar/components/selection-popover.tsx
+      - northstar/components/settings-workspace.dom.test.tsx
+      - northstar/components/settings-workspace.tsx
+      - northstar/components/streaming-markdown.dom.test.tsx
+      - northstar/components/streaming-markdown.tsx
+      - northstar/components/today-widget-grid.dom.test.tsx
+      - northstar/components/today-widget-grid.tsx
+      - northstar/components/tools-workspace.test.tsx
+      - northstar/components/tools-workspace.tsx
+      - northstar/lib/ask-providers.test.ts
+      - northstar/lib/ask-providers.ts
+      - northstar/lib/at-commands.test.ts
+      - northstar/lib/at-commands.ts
+      - northstar/lib/calendly-connection.test.ts
+      - northstar/lib/calendly-connection.ts
+      - northstar/lib/chat-history.ts
+      - northstar/lib/news-api.ts
+      - northstar/lib/news-dates.test.tsx
+      - northstar/lib/news-model.test.tsx
+      - northstar/lib/news-model.ts
+      - northstar/lib/news-read-aloud.ts
+      - northstar/lib/news-reader-prefs.test.ts
+      - northstar/lib/news-reader-prefs.ts
+      - northstar/lib/northstar-location.test.ts
+      - northstar/lib/northstar-location.ts
+      - northstar/lib/quick-chat.ts
+      - northstar/lib/settings-deeplink.ts
+      - northstar/lib/speech-model.test.ts
+      - northstar/lib/speech-model.ts
+      - northstar/lib/speech-model.worker.ts
+      - northstar/lib/today-layout.test.ts
+      - northstar/lib/today-layout.ts
+      - northstar/lib/use-reader-preferences.ts
+      - northstar/next-env.d.ts
+      - northstar/next.config.ts
+      - northstar/package.json
+      - northstar/public/integrations/SOURCES.md
+      - northstar/public/integrations/calendly.svg
+      - northstar/public/integrations/slack.png
+      - northstar/scripts/prepare-speech-assets.ts
+      - packages/contracts/package.json
+      - packages/contracts/src/northstar-commands.test.ts
+      - packages/contracts/src/northstar-commands.ts
+      - packages/contracts/src/northstar-news.ts
+      - packages/ui/package.json
+      - packages/ui/src/voice-typing/dictation-engine.test.ts
+      - packages/ui/src/voice-typing/dictation-engine.ts
+      - packages/ui/src/voice-typing/dictation-text.test.ts
+      - packages/ui/src/voice-typing/dictation-text.ts
+      - packages/ui/src/voice-typing/dictation.test.ts
+      - packages/ui/src/voice-typing/dictation.ts
+      - packages/ui/src/voice-typing/index.ts
+      - packages/ui/src/voice-typing/use-voice-typing.ts
+  - title: "chore(deps): apply the weekly bun workspace updates without zod 4"
+    body: >-
+      Layer 2 of 7 in the Thursday release stack, on top of #235. Merge bottom-up.
+
+
+      Supersedes #234.
+
+
+      ## Applied
+
+
+      The #234 updates, including ESLint 10, Vitest 5, TanStack Table 9, Next 16.4.6, Tiptap 3.35.1,
+      `@openuidev/react-lang` 1.2.0, `@anthropic-ai/sdk` 1.14.0, `pdfjs-dist` 6.5.438 and `react-pdf` 1...
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/236
+    repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    state: merged
+    labels: []
+    additions: 0
+    deletions: 0
+    changedFiles: 18
+    author: myriadas-clees
+    createdAt: 2026-12-01T17:23:22Z
+    updatedAt: 2026-12-03T03:37:59Z
+    closedAt: 2026-12-03T03:37:59Z
+    mergedAt: 2026-12-03T03:37:59Z
+    workCommits: []
+    workTimestamps: []
+    workAdditions: 0
+    workDeletions: 0
+    workFiles: []
+  - title: "ci: add pinned workflow, secret and dependency checks"
+    body: >-
+      Layer 6 of 7 in the Thursday release stack, on top of #237. Merge bottom-up.
+
+
+      Ports the CI tooling from Myriad-Advisor-Solutions/myriadas-apps#316. Its SheetJS, upload guard and Valuation
+      parts are not included.
+
+
+      ## Checks
+
+
+      A new `tooling` job:
+
+
+      Downloads are verified against SHA-256 digests that ma...
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/238
+    repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    state: merged
+    labels: []
+    additions: 16870
+    deletions: 377
+    changedFiles: 145
+    author: myriadas-clees
+    createdAt: 2026-12-01T17:30:00Z
+    updatedAt: 2026-12-03T04:30:55Z
+    closedAt: 2026-12-03T04:27:13Z
+    mergedAt: 2026-12-03T04:27:13Z
+    workCommits:
+      - &a35
+        sha: 9774e5bd7c603a164b7ae7721e4aa2815ef00ff2
+        message: "fix(northstar): show briefs as status rows with recovery actions (#239)"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/9774e5bd7c603a164b7ae7721e4aa2815ef00ff2
+        authoredAt: 2026-12-03T04:27:07Z
+        additions: 16870
+        deletions: 377
+        filesChanged: 142
+        files:
+          - .env.example
+          - .gitignore
+          - README.md
+          - bun.lock
+          - docs/northstar-local-model.md
+          - docs/northstar-news.md
+          - hub/functions/local.settings.json.example
+          - hub/functions/package.json
+          - hub/functions/src/fixtures/northstar-news-entities.json
+          - hub/functions/src/index.ts
+          - hub/functions/src/northstar-calendly.test.ts
+          - hub/functions/src/northstar-calendly.ts
+          - hub/functions/src/northstar-claude-ask.test.ts
+          - hub/functions/src/northstar-claude-brief.ts
+          - hub/functions/src/northstar-consultation.test.ts
+          - hub/functions/src/northstar-consultation.ts
+          - hub/functions/src/northstar-conversations.ts
+          - hub/functions/src/northstar-local-model.test.ts
+          - hub/functions/src/northstar-local-model.ts
+          - hub/functions/src/northstar-local-store.ts
+          - hub/functions/src/northstar-microsoft.test.ts
+          - hub/functions/src/northstar-microsoft.ts
+          - hub/functions/src/northstar-news-ask.ts
+          - hub/functions/src/northstar-news-catalog.test.ts
+          - hub/functions/src/northstar-news-catalog.ts
+          - hub/functions/src/northstar-news-edition.test.ts
+          - hub/functions/src/northstar-news-edition.ts
+          - hub/functions/src/northstar-news-evidence.ts
+          - hub/functions/src/northstar-news-feed.test.ts
+          - hub/functions/src/northstar-news-feed.ts
+          - hub/functions/src/northstar-news-fetch.ts
+          - hub/functions/src/northstar-news-id.ts
+          - hub/functions/src/northstar-news-profile.test.ts
+          - hub/functions/src/northstar-news-profile.ts
+          - hub/functions/src/northstar-news-pulse.test.ts
+          - hub/functions/src/northstar-news-pulse.ts
+          - hub/functions/src/northstar-news-reader-preferences.test.ts
+          - hub/functions/src/northstar-news-reader-preferences.ts
+          - hub/functions/src/northstar-news-station.test.ts
+          - hub/functions/src/northstar-news-station.ts
+          - hub/functions/src/northstar-news-store.ts
+          - hub/functions/src/northstar-news-text.test.ts
+          - hub/functions/src/northstar-news-text.ts
+          - hub/functions/src/roles.ts
+          - hub/staticwebapp.config.json
+          - northstar/.gitignore
+          - northstar/SPEECH-MODEL.md
+          - northstar/app/globals.css
+          - northstar/app/layout.tsx
+          - northstar/app/news.css
+          - northstar/bunfig.toml
+          - northstar/components/answer-markdown.tsx
+          - northstar/components/ask-northstar-workspace.dom.test.tsx
+          - northstar/components/ask-northstar-workspace.test.tsx
+          - northstar/components/ask-northstar-workspace.tsx
+          - northstar/components/claude-manage-dialog.tsx
+          - northstar/components/command-mark.tsx
+          - northstar/components/composer-voice.tsx
+          - northstar/components/news-dashboard.dom.test.ts
+          - northstar/components/news-dashboard.fixture.tsx
+          - northstar/components/news-edition-view.tsx
+          - northstar/components/news-feedback.dom.test.tsx
+          - northstar/components/news-feedback.tsx
+          - northstar/components/news-market-pulse.tsx
+          - northstar/components/news-onboarding.tsx
+          - northstar/components/news-preferences.tsx
+          - northstar/components/news-reader-appearance.tsx
+          - northstar/components/news-reader.dom.test.tsx
+          - northstar/components/news-reader.tsx
+          - northstar/components/news-station.dom.test.tsx
+          - northstar/components/news-station.tsx
+          - northstar/components/news-story-row.tsx
+          - northstar/components/news-today-widget.dom.test.tsx
+          - northstar/components/news-today-widget.tsx
+          - northstar/components/news-workspace.tsx
+          - northstar/components/northstar-dashboard-calendly.dom.test.ts
+          - northstar/components/northstar-dashboard-calendly.fixture.tsx
+          - northstar/components/northstar-dashboard-instructions.fixture.tsx
+          - northstar/components/northstar-dashboard.tsx
+          - northstar/components/northstar-local-model.dom.test.ts
+          - northstar/components/northstar-local-model.fixture.tsx
+          - northstar/components/northstar-recovery.dom.test.ts
+          - northstar/components/northstar-recovery.fixture.tsx
+          - northstar/components/northstar-stability.dom.test.ts
+          - northstar/components/northstar-stability.fixture.tsx
+          - northstar/components/quick-chat.dom.test.tsx
+          - northstar/components/quick-chat.tsx
+          - northstar/components/selection-popover.dom.test.tsx
+          - northstar/components/selection-popover.tsx
+          - northstar/components/settings-workspace.dom.test.tsx
+          - northstar/components/settings-workspace.tsx
+          - northstar/components/streaming-markdown.dom.test.tsx
+          - northstar/components/streaming-markdown.tsx
+          - northstar/components/today-widget-grid.dom.test.tsx
+          - northstar/components/today-widget-grid.tsx
+          - northstar/components/tools-workspace.test.tsx
+          - northstar/components/tools-workspace.tsx
+          - northstar/lib/ask-providers.test.ts
+          - northstar/lib/ask-providers.ts
+          - northstar/lib/at-commands.test.ts
+          - northstar/lib/at-commands.ts
+          - northstar/lib/background-briefs.ts
+          - northstar/lib/calendly-connection.test.ts
+          - northstar/lib/calendly-connection.ts
+          - northstar/lib/chat-history.ts
+          - northstar/lib/news-api.ts
+          - northstar/lib/news-dates.test.tsx
+          - northstar/lib/news-model.test.tsx
+          - northstar/lib/news-model.ts
+          - northstar/lib/news-read-aloud.ts
+          - northstar/lib/news-reader-prefs.test.ts
+          - northstar/lib/news-reader-prefs.ts
+          - northstar/lib/northstar-location.test.ts
+          - northstar/lib/northstar-location.ts
+          - northstar/lib/quick-chat.ts
+          - northstar/lib/settings-deeplink.ts
+          - northstar/lib/speech-model.test.ts
+          - northstar/lib/speech-model.ts
+          - northstar/lib/speech-model.worker.ts
+          - northstar/lib/today-layout.test.ts
+          - northstar/lib/today-layout.ts
+          - northstar/lib/use-reader-preferences.ts
+          - northstar/next-env.d.ts
+          - northstar/next.config.ts
+          - northstar/package.json
+          - northstar/public/integrations/SOURCES.md
+          - northstar/public/integrations/calendly.svg
+          - northstar/public/integrations/slack.png
+          - northstar/scripts/prepare-speech-assets.ts
+          - packages/contracts/package.json
+          - packages/contracts/src/northstar-commands.test.ts
+          - packages/contracts/src/northstar-commands.ts
+          - packages/contracts/src/northstar-news.ts
+          - packages/ui/package.json
+          - packages/ui/src/voice-typing/dictation-engine.test.ts
+          - packages/ui/src/voice-typing/dictation-engine.ts
+          - packages/ui/src/voice-typing/dictation-text.test.ts
+          - packages/ui/src/voice-typing/dictation-text.ts
+          - packages/ui/src/voice-typing/dictation.test.ts
+          - packages/ui/src/voice-typing/dictation.ts
+          - packages/ui/src/voice-typing/index.ts
+          - packages/ui/src/voice-typing/use-voice-typing.ts
+    workTimestamps:
+      - 2026-12-03T04:27:07Z
+    workAdditions: 16870
+    workDeletions: 377
+    workFiles:
+      - .env.example
+      - .gitignore
+      - README.md
+      - bun.lock
+      - docs/northstar-local-model.md
+      - docs/northstar-news.md
+      - hub/functions/local.settings.json.example
+      - hub/functions/package.json
+      - hub/functions/src/fixtures/northstar-news-entities.json
+      - hub/functions/src/index.ts
+      - hub/functions/src/northstar-calendly.test.ts
+      - hub/functions/src/northstar-calendly.ts
+      - hub/functions/src/northstar-claude-ask.test.ts
+      - hub/functions/src/northstar-claude-brief.ts
+      - hub/functions/src/northstar-consultation.test.ts
+      - hub/functions/src/northstar-consultation.ts
+      - hub/functions/src/northstar-conversations.ts
+      - hub/functions/src/northstar-local-model.test.ts
+      - hub/functions/src/northstar-local-model.ts
+      - hub/functions/src/northstar-local-store.ts
+      - hub/functions/src/northstar-microsoft.test.ts
+      - hub/functions/src/northstar-microsoft.ts
+      - hub/functions/src/northstar-news-ask.ts
+      - hub/functions/src/northstar-news-catalog.test.ts
+      - hub/functions/src/northstar-news-catalog.ts
+      - hub/functions/src/northstar-news-edition.test.ts
+      - hub/functions/src/northstar-news-edition.ts
+      - hub/functions/src/northstar-news-evidence.ts
+      - hub/functions/src/northstar-news-feed.test.ts
+      - hub/functions/src/northstar-news-feed.ts
+      - hub/functions/src/northstar-news-fetch.ts
+      - hub/functions/src/northstar-news-id.ts
+      - hub/functions/src/northstar-news-profile.test.ts
+      - hub/functions/src/northstar-news-profile.ts
+      - hub/functions/src/northstar-news-pulse.test.ts
+      - hub/functions/src/northstar-news-pulse.ts
+      - hub/functions/src/northstar-news-reader-preferences.test.ts
+      - hub/functions/src/northstar-news-reader-preferences.ts
+      - hub/functions/src/northstar-news-station.test.ts
+      - hub/functions/src/northstar-news-station.ts
+      - hub/functions/src/northstar-news-store.ts
+      - hub/functions/src/northstar-news-text.test.ts
+      - hub/functions/src/northstar-news-text.ts
+      - hub/functions/src/roles.ts
+      - hub/staticwebapp.config.json
+      - northstar/.gitignore
+      - northstar/SPEECH-MODEL.md
+      - northstar/app/globals.css
+      - northstar/app/layout.tsx
+      - northstar/app/news.css
+      - northstar/bunfig.toml
+      - northstar/components/answer-markdown.tsx
+      - northstar/components/ask-northstar-workspace.dom.test.tsx
+      - northstar/components/ask-northstar-workspace.test.tsx
+      - northstar/components/ask-northstar-workspace.tsx
+      - northstar/components/claude-manage-dialog.tsx
+      - northstar/components/command-mark.tsx
+      - northstar/components/composer-voice.tsx
+      - northstar/components/news-dashboard.dom.test.ts
+      - northstar/components/news-dashboard.fixture.tsx
+      - northstar/components/news-edition-view.tsx
+      - northstar/components/news-feedback.dom.test.tsx
+      - northstar/components/news-feedback.tsx
+      - northstar/components/news-market-pulse.tsx
+      - northstar/components/news-onboarding.tsx
+      - northstar/components/news-preferences.tsx
+      - northstar/components/news-reader-appearance.tsx
+      - northstar/components/news-reader.dom.test.tsx
+      - northstar/components/news-reader.tsx
+      - northstar/components/news-station.dom.test.tsx
+      - northstar/components/news-station.tsx
+      - northstar/components/news-story-row.tsx
+      - northstar/components/news-today-widget.dom.test.tsx
+      - northstar/components/news-today-widget.tsx
+      - northstar/components/news-workspace.tsx
+      - northstar/components/northstar-dashboard-calendly.dom.test.ts
+      - northstar/components/northstar-dashboard-calendly.fixture.tsx
+      - northstar/components/northstar-dashboard-instructions.fixture.tsx
+      - northstar/components/northstar-dashboard.tsx
+      - northstar/components/northstar-local-model.dom.test.ts
+      - northstar/components/northstar-local-model.fixture.tsx
+      - northstar/components/northstar-recovery.dom.test.ts
+      - northstar/components/northstar-recovery.fixture.tsx
+      - northstar/components/northstar-stability.dom.test.ts
+      - northstar/components/northstar-stability.fixture.tsx
+      - northstar/components/quick-chat.dom.test.tsx
+      - northstar/components/quick-chat.tsx
+      - northstar/components/selection-popover.dom.test.tsx
+      - northstar/components/selection-popover.tsx
+      - northstar/components/settings-workspace.dom.test.tsx
+      - northstar/components/settings-workspace.tsx
+      - northstar/components/streaming-markdown.dom.test.tsx
+      - northstar/components/streaming-markdown.tsx
+      - northstar/components/today-widget-grid.dom.test.tsx
+      - northstar/components/today-widget-grid.tsx
+      - northstar/components/tools-workspace.test.tsx
+      - northstar/components/tools-workspace.tsx
+      - northstar/lib/ask-providers.test.ts
+      - northstar/lib/ask-providers.ts
+      - northstar/lib/at-commands.test.ts
+      - northstar/lib/at-commands.ts
+      - northstar/lib/background-briefs.ts
+      - northstar/lib/calendly-connection.test.ts
+      - northstar/lib/calendly-connection.ts
+      - northstar/lib/chat-history.ts
+      - northstar/lib/news-api.ts
+      - northstar/lib/news-dates.test.tsx
+      - northstar/lib/news-model.test.tsx
+      - northstar/lib/news-model.ts
+      - northstar/lib/news-read-aloud.ts
+      - northstar/lib/news-reader-prefs.test.ts
+      - northstar/lib/news-reader-prefs.ts
+      - northstar/lib/northstar-location.test.ts
+      - northstar/lib/northstar-location.ts
+      - northstar/lib/quick-chat.ts
+      - northstar/lib/settings-deeplink.ts
+      - northstar/lib/speech-model.test.ts
+      - northstar/lib/speech-model.ts
+      - northstar/lib/speech-model.worker.ts
+      - northstar/lib/today-layout.test.ts
+      - northstar/lib/today-layout.ts
+      - northstar/lib/use-reader-preferences.ts
+      - northstar/next-env.d.ts
+      - northstar/next.config.ts
+      - northstar/package.json
+      - northstar/public/integrations/SOURCES.md
+      - northstar/public/integrations/calendly.svg
+      - northstar/public/integrations/slack.png
+      - northstar/scripts/prepare-speech-assets.ts
+      - packages/contracts/package.json
+      - packages/contracts/src/northstar-commands.test.ts
+      - packages/contracts/src/northstar-commands.ts
+      - packages/contracts/src/northstar-news.ts
+      - packages/ui/package.json
+      - packages/ui/src/voice-typing/dictation-engine.test.ts
+      - packages/ui/src/voice-typing/dictation-engine.ts
+      - packages/ui/src/voice-typing/dictation-text.test.ts
+      - packages/ui/src/voice-typing/dictation-text.ts
+      - packages/ui/src/voice-typing/dictation.test.ts
+      - packages/ui/src/voice-typing/dictation.ts
+      - packages/ui/src/voice-typing/index.ts
+      - packages/ui/src/voice-typing/use-voice-typing.ts
+  - title: "feat(northstar): editorial News page and a front page that assembles as the station is built"
+    body: >-
+      Stacked on #242 (`clees/news-station`). UI only: no backend, contract or behavior changes, and no test changes
+      were needed.
+
+
+      ## Build your news station
+
+      The agreed concept stays: one question as a single headline, options under it, a centered composer, and each step
+      replaces the headline (not a trans...
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/244
+    repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    state: merged
+    labels: []
+    additions: 2968
+    deletions: 148
+    changedFiles: 54
+    author: myriadas-clees
+    createdAt: 2026-12-01T22:45:02Z
+    updatedAt: 2026-12-03T04:24:13Z
+    closedAt: 2026-12-03T04:23:53Z
+    mergedAt: 2026-12-03T04:23:53Z
+    workCommits:
+      - &a13
+        sha: f071987e67a752adaadfcc2b8bffb21d9121cea2
+        message: "fix(northstar): restore deep links without flashing Today, style @News, suggest research commands"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/f071987e67a752adaadfcc2b8bffb21d9121cea2
+        authoredAt: 2026-12-02T20:32:28Z
+        additions: 227
+        deletions: 16
+        filesChanged: 6
+        files:
+          - northstar/app/globals.css
+          - northstar/components/ask-northstar-workspace.dom.test.tsx
+          - northstar/components/ask-northstar-workspace.tsx
+          - northstar/components/northstar-dashboard.tsx
+          - northstar/lib/at-commands.test.ts
+          - northstar/lib/at-commands.ts
+      - &a17
+        sha: 1aa05b023a74bf0c780179808f108b3dd70977c3
+        message: "fix(northstar): keep quick-chat story, ordered rating saves, retryable edition completion"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/1aa05b023a74bf0c780179808f108b3dd70977c3
+        authoredAt: 2026-12-02T20:58:45Z
+        additions: 124
+        deletions: 16
+        filesChanged: 6
+        files:
+          - hub/functions/src/northstar-news-edition.test.ts
+          - hub/functions/src/northstar-news-edition.ts
+          - northstar/components/news-dashboard.dom.test.ts
+          - northstar/components/news-dashboard.fixture.tsx
+          - northstar/components/news-workspace.tsx
+          - northstar/components/northstar-dashboard.tsx
+      - &a21
+        sha: 3301411395c5e24579cdb5405e46b34614f345d4
+        message: "fix(northstar): keep quick-chat scroll, @news follow-up grounding, dev address restore"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/3301411395c5e24579cdb5405e46b34614f345d4
+        authoredAt: 2026-12-02T23:37:58Z
+        additions: 65
+        deletions: 10
+        filesChanged: 6
+        files:
+          - northstar/components/news-dashboard.fixture.tsx
+          - northstar/components/northstar-dashboard.tsx
+          - northstar/components/northstar-stability.dom.test.ts
+          - northstar/components/northstar-stability.fixture.tsx
+          - northstar/components/quick-chat.dom.test.tsx
+          - northstar/components/quick-chat.tsx
+      - &a19
+        sha: b98868d43b08f0cc30e71a61e552d537a068eb6b
+        message: "fix(northstar): SPEECH_ASSETS=skip removes previously generated speech assets"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/b98868d43b08f0cc30e71a61e552d537a068eb6b
+        authoredAt: 2026-12-02T23:24:41Z
+        additions: 10
+        deletions: 4
+        filesChanged: 2
+        files:
+          - northstar/SPEECH-MODEL.md
+          - northstar/scripts/prepare-speech-assets.ts
+      - &a23
+        sha: d25a1f9096dc29fd12e16d12c4997a5ad5cd4b53
+        message: "fix(northstar): selected station topics use the action color"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/d25a1f9096dc29fd12e16d12c4997a5ad5cd4b53
+        authoredAt: 2026-12-03T02:50:47Z
+        additions: 3
+        deletions: 2
+        filesChanged: 1
+        files:
+          - northstar/app/news.css
+      - &a24
+        sha: 3d42ffd0c360ce53da001237692879f2a82ef979
+        message: "test(northstar): name new Ask auto-command tests by app and feature; don't pin the web-unavailable copy"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/3d42ffd0c360ce53da001237692879f2a82ef979
+        authoredAt: 2026-12-03T02:55:44Z
+        additions: 5
+        deletions: 5
+        filesChanged: 2
+        files:
+          - northstar/components/ask-northstar-workspace.dom.test.tsx
+          - northstar/lib/at-commands.test.ts
+      - &a25
+        sha: d4b98c70b9ae62ac2fae804d49512b078c8bfc07
+        message: "fix(northstar): drop queued News rating saves after an account switch; name the Quick Chat scroll test"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/d4b98c70b9ae62ac2fae804d49512b078c8bfc07
+        authoredAt: 2026-12-03T03:00:49Z
+        additions: 20
+        deletions: 5
+        filesChanged: 4
+        files:
+          - northstar/components/news-dashboard.dom.test.ts
+          - northstar/components/news-dashboard.fixture.tsx
+          - northstar/components/news-workspace.tsx
+          - northstar/components/quick-chat.dom.test.tsx
+      - &a27
+        sha: 6883dd07013056efc84e98c5b627e306aef57d8e
+        message: "fix(northstar): only the latest rating click rolls back; name News tests by app and don't pin copy"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/6883dd07013056efc84e98c5b627e306aef57d8e
+        authoredAt: 2026-12-03T03:09:30Z
+        additions: 50
+        deletions: 24
+        filesChanged: 5
+        files:
+          - hub/functions/src/northstar-news-edition.test.ts
+          - northstar/components/ask-northstar-workspace.dom.test.tsx
+          - northstar/components/news-dashboard.dom.test.ts
+          - northstar/components/news-dashboard.fixture.tsx
+          - northstar/components/news-workspace.tsx
+      - &a28
+        sha: ab9488e5aae005af8c25424f624b89b135f996d6
+        message: "feat(northstar): Calendly connector as an admin-only preview (#246)"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/ab9488e5aae005af8c25424f624b89b135f996d6
+        authoredAt: 2026-12-03T04:21:38Z
+        additions: 2464
+        deletions: 66
+        filesChanged: 36
+        files:
+          - .env.example
+          - README.md
+          - hub/functions/local.settings.json.example
+          - hub/functions/src/index.ts
+          - hub/functions/src/northstar-calendly.test.ts
+          - hub/functions/src/northstar-calendly.ts
+          - hub/functions/src/northstar-claude-ask.test.ts
+          - hub/functions/src/northstar-claude-brief.ts
+          - hub/functions/src/northstar-consultation.test.ts
+          - hub/functions/src/northstar-consultation.ts
+          - hub/functions/src/northstar-local-store.ts
+          - hub/functions/src/northstar-microsoft.ts
+          - hub/functions/src/roles.ts
+          - hub/staticwebapp.config.json
+          - northstar/app/globals.css
+          - northstar/bunfig.toml
+          - northstar/components/ask-northstar-workspace.dom.test.tsx
+          - northstar/components/ask-northstar-workspace.tsx
+          - northstar/components/claude-manage-dialog.tsx
+          - northstar/components/command-mark.tsx
+          - northstar/components/northstar-dashboard-calendly.dom.test.ts
+          - northstar/components/northstar-dashboard-calendly.fixture.tsx
+          - northstar/components/northstar-dashboard.tsx
+          - northstar/components/settings-workspace.dom.test.tsx
+          - northstar/components/settings-workspace.tsx
+          - northstar/components/tools-workspace.test.tsx
+          - northstar/components/tools-workspace.tsx
+          - northstar/lib/at-commands.test.ts
+          - northstar/lib/at-commands.ts
+          - northstar/lib/calendly-connection.test.ts
+          - northstar/lib/calendly-connection.ts
+          - northstar/lib/settings-deeplink.ts
+          - northstar/public/integrations/SOURCES.md
+          - northstar/public/integrations/calendly.svg
+          - northstar/public/integrations/slack.png
+          - packages/contracts/src/northstar-commands.ts
+    workTimestamps:
+      - 2026-12-02T20:32:28Z
+      - 2026-12-02T20:58:45Z
+      - 2026-12-02T23:37:58Z
+      - 2026-12-02T23:24:41Z
+      - 2026-12-03T02:50:47Z
+      - 2026-12-03T02:55:44Z
+      - 2026-12-03T03:00:49Z
+      - 2026-12-03T03:09:30Z
+      - 2026-12-03T04:21:38Z
+    workAdditions: 2968
+    workDeletions: 148
+    workFiles:
+      - .env.example
+      - README.md
+      - hub/functions/local.settings.json.example
+      - hub/functions/src/index.ts
+      - hub/functions/src/northstar-calendly.test.ts
+      - hub/functions/src/northstar-calendly.ts
+      - hub/functions/src/northstar-claude-ask.test.ts
+      - hub/functions/src/northstar-claude-brief.ts
+      - hub/functions/src/northstar-consultation.test.ts
+      - hub/functions/src/northstar-consultation.ts
+      - hub/functions/src/northstar-local-store.ts
+      - hub/functions/src/northstar-microsoft.ts
+      - hub/functions/src/northstar-news-edition.test.ts
+      - hub/functions/src/northstar-news-edition.ts
+      - hub/functions/src/roles.ts
+      - hub/staticwebapp.config.json
+      - northstar/SPEECH-MODEL.md
+      - northstar/app/globals.css
+      - northstar/app/news.css
+      - northstar/bunfig.toml
+      - northstar/components/ask-northstar-workspace.dom.test.tsx
+      - northstar/components/ask-northstar-workspace.tsx
+      - northstar/components/claude-manage-dialog.tsx
+      - northstar/components/command-mark.tsx
+      - northstar/components/news-dashboard.dom.test.ts
+      - northstar/components/news-dashboard.fixture.tsx
+      - northstar/components/news-workspace.tsx
+      - northstar/components/northstar-dashboard-calendly.dom.test.ts
+      - northstar/components/northstar-dashboard-calendly.fixture.tsx
+      - northstar/components/northstar-dashboard.tsx
+      - northstar/components/northstar-stability.dom.test.ts
+      - northstar/components/northstar-stability.fixture.tsx
+      - northstar/components/quick-chat.dom.test.tsx
+      - northstar/components/quick-chat.tsx
+      - northstar/components/settings-workspace.dom.test.tsx
+      - northstar/components/settings-workspace.tsx
+      - northstar/components/tools-workspace.test.tsx
+      - northstar/components/tools-workspace.tsx
+      - northstar/lib/at-commands.test.ts
+      - northstar/lib/at-commands.ts
+      - northstar/lib/calendly-connection.test.ts
+      - northstar/lib/calendly-connection.ts
+      - northstar/lib/settings-deeplink.ts
+      - northstar/public/integrations/SOURCES.md
+      - northstar/public/integrations/calendly.svg
+      - northstar/public/integrations/slack.png
+      - northstar/scripts/prepare-speech-assets.ts
+      - packages/contracts/src/northstar-commands.ts
+  - title: "test(northstar): fix the date-dependent lifecycle fixture failure"
+    body: >-
+      Layer 1 of 7 in the Thursday release stack. Merge bottom-up.
+
+
+      ## Cause
+
+
+      `foreground revalidation preserves data and preferences…` and the three `connection-change` scenarios read the
+      real clock. When today is close enough to a month end that the 42-day month grid no longer covers the next 14
+      days, t...
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/235
+    repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    state: merged
+    labels: []
+    additions: 0
+    deletions: 0
+    changedFiles: 1
+    author: myriadas-clees
+    createdAt: 2026-12-01T17:10:55Z
+    updatedAt: 2026-12-03T03:18:38Z
+    closedAt: 2026-12-03T03:18:38Z
+    mergedAt: 2026-12-03T03:18:38Z
+    workCommits: []
+    workTimestamps: []
+    workAdditions: 0
+    workDeletions: 0
+    workFiles: []
+  - title: "feat(pricing): configure report sections and custom expenses"
+    body: >-
+      - Add configurable PDF sections, including separate default and custom local expenses, with the client proposal as
+      the default layout.
+
+      - For FiNet scenarios, the default Client proposal PDF includes Current FiNet pricing, Current FiNet Net Payout,
+      and Net Difference.
+
+      - Add custom FiNet local expense...
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/230
+    repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    state: merged
+    labels: []
+    additions: 0
+    deletions: 0
+    changedFiles: 23
+    author: myriadas-clees
+    createdAt: 2026-11-23T16:46:33Z
+    updatedAt: 2026-12-03T04:12:57Z
+    closedAt: 2026-12-03T04:12:57Z
+    mergedAt: 2026-12-03T04:12:57Z
+    workCommits: []
+    workTimestamps: []
+    workAdditions: 0
+    workDeletions: 0
+    workFiles: []
+  - title: "docs: streamline repository agent guidance"
+    body: |-
+      - Add a shared Working Agreement to the root `AGENTS.md`.
+      - Remove the redundant responsibility bullet and the Delegation and Escalation and Takeover sections.
+      - Simplify repository guidance while preserving delegated handoff and validation sections.
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/229
+    repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    state: merged
+    labels: []
+    additions: 0
+    deletions: 0
+    changedFiles: 3
+    author: myriadas-clees
+    createdAt: 2026-11-19T17:30:32Z
+    updatedAt: 2026-12-03T03:57:59Z
+    closedAt: 2026-12-03T03:57:58Z
+    mergedAt: 2026-12-03T03:57:58Z
+    workCommits: []
+    workTimestamps: []
+    workAdditions: 0
+    workDeletions: 0
+    workFiles: []
+  - title: "feat(northstar): News page with saved stories, signals and market pulse"
+    body: >-
+      Layer 8 of the Thursday stack (base: #239).
+
+
+      **What this is.** The Northstar News page and its backend, without any content ingestion:
+
+      - Briefing tab: FRED market pulse and a plain "Your edition isn't ready yet" state. Agent-written editions arrive
+      in a later layer.
+
+      - Saved tab: the advisor's saved ...
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/231
+    repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    state: merged
+    labels: []
+    additions: 5778
+    deletions: 451
+    changedFiles: 122
+    author: myriadas-clees
+    createdAt: 2026-11-23T16:46:33Z
+    updatedAt: 2026-12-03T04:27:58Z
+    closedAt: 2026-12-03T04:24:24Z
+    mergedAt: 2026-12-03T04:24:24Z
+    workCommits:
+      - &a32
+        sha: e79825944ca0bbe6631b28baecb558b8c502d4b8
+        message: 'feat(northstar): thumbs up/down on News stories with a "why?" follow-up (#240)'
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/e79825944ca0bbe6631b28baecb558b8c502d4b8
+        authoredAt: 2026-12-03T04:24:12Z
+        additions: 5778
+        deletions: 451
+        filesChanged: 72
+        files:
+          - .env.example
+          - README.md
+          - docs/northstar-news.md
+          - hub/functions/local.settings.json.example
+          - hub/functions/src/index.ts
+          - hub/functions/src/northstar-calendly.test.ts
+          - hub/functions/src/northstar-calendly.ts
+          - hub/functions/src/northstar-claude-ask.test.ts
+          - hub/functions/src/northstar-claude-brief.ts
+          - hub/functions/src/northstar-consultation.test.ts
+          - hub/functions/src/northstar-consultation.ts
+          - hub/functions/src/northstar-local-model.ts
+          - hub/functions/src/northstar-local-store.ts
+          - hub/functions/src/northstar-microsoft.ts
+          - hub/functions/src/northstar-news-ask.ts
+          - hub/functions/src/northstar-news-edition.test.ts
+          - hub/functions/src/northstar-news-edition.ts
+          - hub/functions/src/northstar-news-feed.test.ts
+          - hub/functions/src/northstar-news-feed.ts
+          - hub/functions/src/northstar-news-profile.ts
+          - hub/functions/src/northstar-news-station.test.ts
+          - hub/functions/src/northstar-news-station.ts
+          - hub/functions/src/northstar-news-store.ts
+          - hub/functions/src/northstar-news-text.ts
+          - hub/functions/src/roles.ts
+          - hub/staticwebapp.config.json
+          - northstar/SPEECH-MODEL.md
+          - northstar/app/globals.css
+          - northstar/app/news.css
+          - northstar/bunfig.toml
+          - northstar/components/ask-northstar-workspace.dom.test.tsx
+          - northstar/components/ask-northstar-workspace.tsx
+          - northstar/components/claude-manage-dialog.tsx
+          - northstar/components/command-mark.tsx
+          - northstar/components/news-dashboard.dom.test.ts
+          - northstar/components/news-dashboard.fixture.tsx
+          - northstar/components/news-edition-view.tsx
+          - northstar/components/news-feedback.dom.test.tsx
+          - northstar/components/news-feedback.tsx
+          - northstar/components/news-onboarding.dom.test.tsx
+          - northstar/components/news-onboarding.tsx
+          - northstar/components/news-reader.dom.test.tsx
+          - northstar/components/news-reader.tsx
+          - northstar/components/news-station.dom.test.tsx
+          - northstar/components/news-station.tsx
+          - northstar/components/news-story-row.tsx
+          - northstar/components/news-workspace.tsx
+          - northstar/components/northstar-dashboard-calendly.dom.test.ts
+          - northstar/components/northstar-dashboard-calendly.fixture.tsx
+          - northstar/components/northstar-dashboard.tsx
+          - northstar/components/northstar-stability.dom.test.ts
+          - northstar/components/northstar-stability.fixture.tsx
+          - northstar/components/quick-chat.dom.test.tsx
+          - northstar/components/quick-chat.tsx
+          - northstar/components/settings-workspace.dom.test.tsx
+          - northstar/components/settings-workspace.tsx
+          - northstar/components/tools-workspace.test.tsx
+          - northstar/components/tools-workspace.tsx
+          - northstar/lib/at-commands.test.ts
+          - northstar/lib/at-commands.ts
+          - northstar/lib/calendly-connection.test.ts
+          - northstar/lib/calendly-connection.ts
+          - northstar/lib/news-api.ts
+          - northstar/lib/news-model.ts
+          - northstar/lib/settings-deeplink.ts
+          - northstar/next-env.d.ts
+          - northstar/public/integrations/SOURCES.md
+          - northstar/public/integrations/calendly.svg
+          - northstar/public/integrations/slack.png
+          - northstar/scripts/prepare-speech-assets.ts
+          - packages/contracts/src/northstar-commands.ts
+          - packages/contracts/src/northstar-news.ts
+    workTimestamps:
+      - 2026-12-03T04:24:12Z
+    workAdditions: 5778
+    workDeletions: 451
+    workFiles:
+      - .env.example
+      - README.md
+      - docs/northstar-news.md
+      - hub/functions/local.settings.json.example
+      - hub/functions/src/index.ts
+      - hub/functions/src/northstar-calendly.test.ts
+      - hub/functions/src/northstar-calendly.ts
+      - hub/functions/src/northstar-claude-ask.test.ts
+      - hub/functions/src/northstar-claude-brief.ts
+      - hub/functions/src/northstar-consultation.test.ts
+      - hub/functions/src/northstar-consultation.ts
+      - hub/functions/src/northstar-local-model.ts
+      - hub/functions/src/northstar-local-store.ts
+      - hub/functions/src/northstar-microsoft.ts
+      - hub/functions/src/northstar-news-ask.ts
+      - hub/functions/src/northstar-news-edition.test.ts
+      - hub/functions/src/northstar-news-edition.ts
+      - hub/functions/src/northstar-news-feed.test.ts
+      - hub/functions/src/northstar-news-feed.ts
+      - hub/functions/src/northstar-news-profile.ts
+      - hub/functions/src/northstar-news-station.test.ts
+      - hub/functions/src/northstar-news-station.ts
+      - hub/functions/src/northstar-news-store.ts
+      - hub/functions/src/northstar-news-text.ts
+      - hub/functions/src/roles.ts
+      - hub/staticwebapp.config.json
+      - northstar/SPEECH-MODEL.md
+      - northstar/app/globals.css
+      - northstar/app/news.css
+      - northstar/bunfig.toml
+      - northstar/components/ask-northstar-workspace.dom.test.tsx
+      - northstar/components/ask-northstar-workspace.tsx
+      - northstar/components/claude-manage-dialog.tsx
+      - northstar/components/command-mark.tsx
+      - northstar/components/news-dashboard.dom.test.ts
+      - northstar/components/news-dashboard.fixture.tsx
+      - northstar/components/news-edition-view.tsx
+      - northstar/components/news-feedback.dom.test.tsx
+      - northstar/components/news-feedback.tsx
+      - northstar/components/news-onboarding.dom.test.tsx
+      - northstar/components/news-onboarding.tsx
+      - northstar/components/news-reader.dom.test.tsx
+      - northstar/components/news-reader.tsx
+      - northstar/components/news-station.dom.test.tsx
+      - northstar/components/news-station.tsx
+      - northstar/components/news-story-row.tsx
+      - northstar/components/news-workspace.tsx
+      - northstar/components/northstar-dashboard-calendly.dom.test.ts
+      - northstar/components/northstar-dashboard-calendly.fixture.tsx
+      - northstar/components/northstar-dashboard.tsx
+      - northstar/components/northstar-stability.dom.test.ts
+      - northstar/components/northstar-stability.fixture.tsx
+      - northstar/components/quick-chat.dom.test.tsx
+      - northstar/components/quick-chat.tsx
+      - northstar/components/settings-workspace.dom.test.tsx
+      - northstar/components/settings-workspace.tsx
+      - northstar/components/tools-workspace.test.tsx
+      - northstar/components/tools-workspace.tsx
+      - northstar/lib/at-commands.test.ts
+      - northstar/lib/at-commands.ts
+      - northstar/lib/calendly-connection.test.ts
+      - northstar/lib/calendly-connection.ts
+      - northstar/lib/news-api.ts
+      - northstar/lib/news-model.ts
+      - northstar/lib/settings-deeplink.ts
+      - northstar/next-env.d.ts
+      - northstar/public/integrations/SOURCES.md
+      - northstar/public/integrations/calendly.svg
+      - northstar/public/integrations/slack.png
+      - northstar/scripts/prepare-speech-assets.ts
+      - packages/contracts/src/northstar-commands.ts
+      - packages/contracts/src/northstar-news.ts
+prsInProgress:
+  - title: "feat(northstar): read Calendly availability, event types, routing, contacts, team and recaps in Ask"
+    body: >-
+      Stacked on #183 (`feat/northstar-calendly-connector`). Draft for the release after Thursday; not for merge with
+      #183.
+
+
+      ## What changes
+
+      Ask can now use the rest of Calendly's read data when a question explicitly names Calendly (`@Calendly` or "on
+      Calendly"). Only the datasets the question's topic wor...
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/245
+    repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    state: open
+    labels: *a1
+    additions: 964
+    deletions: 80
+    changedFiles: 21
+    author: myriadas-clees
+    createdAt: 2026-12-02T20:45:16Z
+    updatedAt: 2026-12-02T20:45:26Z
+    closedAt: null
+    mergedAt: null
+    workCommits: *a2
+    workTimestamps: *a3
+    workAdditions: 968
+    workDeletions: 84
+    workFiles: *a4
+  - title: "test(hub): guard bundled role lookup startup"
+    body: >-
+      ## Why
+
+
+      SWA calls the Hub role source during sign-in. The handler validates claims in memory, but the release entry point
+      eagerly loads every bundled app before it can answer. A cold start is consistent with the production incident. The
+      available evidence does not establish a timeout, and Microsoft ...
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/337
+    repository: Myriad-Advisor-Solutions/myriadas-apps
+    state: open
+    labels: *a5
+    additions: 48
+    deletions: 1
+    changedFiles: 2
+    author: myriadas-clees
+    createdAt: 2026-12-02T18:59:23Z
+    updatedAt: 2026-12-02T19:23:34Z
+    closedAt: null
+    mergedAt: null
+    workCommits: *a6
+    workTimestamps: *a7
+    workAdditions: 56
+    workDeletions: 9
+    workFiles: *a8
+  - title: "feat(pricing): let Pricing users save through the wizard and keep read_only users read-only"
+    body: |-
+      Layer 5 of 7 in the Thursday release stack, on top of #230. Merge bottom-up.
+
+      Ports Myriad-Advisor-Solutions/myriadas-apps#319 and changes Pricing authorization to match it.
+
+      ## Authorization
+
+      - Server: the wizard Function requires the Pricing role instead of admin. Any Pricing request other than `G...
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/237
+    repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    state: merged
+    labels: []
+    additions: 17444
+    deletions: 431
+    changedFiles: 163
+    author: myriadas-clees
+    createdAt: 2026-12-01T17:26:18Z
+    updatedAt: 2026-12-03T05:41:03Z
+    closedAt: 2026-12-03T05:38:47Z
+    mergedAt: 2026-12-03T05:38:47Z
+    workCommits:
+      - &a36
+        sha: 780534cf3b7f55e4c264d751f2e2378d9aac14b8
+        message: "ci: add pinned workflow, secret and dependency checks (#238)"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/780534cf3b7f55e4c264d751f2e2378d9aac14b8
+        authoredAt: 2026-12-03T04:27:12Z
+        additions: 17083
+        deletions: 379
+        filesChanged: 145
+        files:
+          - .env.example
+          - .github/.betterleaksignore
+          - .github/workflows/verify.yml
+          - .gitignore
+          - README.md
+          - bun.lock
+          - docs/northstar-local-model.md
+          - docs/northstar-news.md
+          - hub/functions/local.settings.json.example
+          - hub/functions/package.json
+          - hub/functions/src/fixtures/northstar-news-entities.json
+          - hub/functions/src/index.ts
+          - hub/functions/src/northstar-calendly.test.ts
+          - hub/functions/src/northstar-calendly.ts
+          - hub/functions/src/northstar-claude-ask.test.ts
+          - hub/functions/src/northstar-claude-brief.ts
+          - hub/functions/src/northstar-consultation.test.ts
+          - hub/functions/src/northstar-consultation.ts
+          - hub/functions/src/northstar-conversations.ts
+          - hub/functions/src/northstar-local-model.test.ts
+          - hub/functions/src/northstar-local-model.ts
+          - hub/functions/src/northstar-local-store.ts
+          - hub/functions/src/northstar-microsoft.test.ts
+          - hub/functions/src/northstar-microsoft.ts
+          - hub/functions/src/northstar-news-ask.ts
+          - hub/functions/src/northstar-news-catalog.test.ts
+          - hub/functions/src/northstar-news-catalog.ts
+          - hub/functions/src/northstar-news-edition.test.ts
+          - hub/functions/src/northstar-news-edition.ts
+          - hub/functions/src/northstar-news-evidence.ts
+          - hub/functions/src/northstar-news-feed.test.ts
+          - hub/functions/src/northstar-news-feed.ts
+          - hub/functions/src/northstar-news-fetch.ts
+          - hub/functions/src/northstar-news-id.ts
+          - hub/functions/src/northstar-news-profile.test.ts
+          - hub/functions/src/northstar-news-profile.ts
+          - hub/functions/src/northstar-news-pulse.test.ts
+          - hub/functions/src/northstar-news-pulse.ts
+          - hub/functions/src/northstar-news-reader-preferences.test.ts
+          - hub/functions/src/northstar-news-reader-preferences.ts
+          - hub/functions/src/northstar-news-station.test.ts
+          - hub/functions/src/northstar-news-station.ts
+          - hub/functions/src/northstar-news-store.ts
+          - hub/functions/src/northstar-news-text.test.ts
+          - hub/functions/src/northstar-news-text.ts
+          - hub/functions/src/roles.ts
+          - hub/staticwebapp.config.json
+          - northstar/.gitignore
+          - northstar/SPEECH-MODEL.md
+          - northstar/app/globals.css
+          - northstar/app/layout.tsx
+          - northstar/app/news.css
+          - northstar/bunfig.toml
+          - northstar/components/answer-markdown.tsx
+          - northstar/components/ask-northstar-workspace.dom.test.tsx
+          - northstar/components/ask-northstar-workspace.test.tsx
+          - northstar/components/ask-northstar-workspace.tsx
+          - northstar/components/claude-manage-dialog.tsx
+          - northstar/components/command-mark.tsx
+          - northstar/components/composer-voice.tsx
+          - northstar/components/news-dashboard.dom.test.ts
+          - northstar/components/news-dashboard.fixture.tsx
+          - northstar/components/news-edition-view.tsx
+          - northstar/components/news-feedback.dom.test.tsx
+          - northstar/components/news-feedback.tsx
+          - northstar/components/news-market-pulse.tsx
+          - northstar/components/news-onboarding.tsx
+          - northstar/components/news-preferences.tsx
+          - northstar/components/news-reader-appearance.tsx
+          - northstar/components/news-reader.dom.test.tsx
+          - northstar/components/news-reader.tsx
+          - northstar/components/news-station.dom.test.tsx
+          - northstar/components/news-station.tsx
+          - northstar/components/news-story-row.tsx
+          - northstar/components/news-today-widget.dom.test.tsx
+          - northstar/components/news-today-widget.tsx
+          - northstar/components/news-workspace.tsx
+          - northstar/components/northstar-dashboard-calendly.dom.test.ts
+          - northstar/components/northstar-dashboard-calendly.fixture.tsx
+          - northstar/components/northstar-dashboard-instructions.fixture.tsx
+          - northstar/components/northstar-dashboard.tsx
+          - northstar/components/northstar-local-model.dom.test.ts
+          - northstar/components/northstar-local-model.fixture.tsx
+          - northstar/components/northstar-recovery.dom.test.ts
+          - northstar/components/northstar-recovery.fixture.tsx
+          - northstar/components/northstar-stability.dom.test.ts
+          - northstar/components/northstar-stability.fixture.tsx
+          - northstar/components/quick-chat.dom.test.tsx
+          - northstar/components/quick-chat.tsx
+          - northstar/components/selection-popover.dom.test.tsx
+          - northstar/components/selection-popover.tsx
+          - northstar/components/settings-workspace.dom.test.tsx
+          - northstar/components/settings-workspace.tsx
+          - northstar/components/streaming-markdown.dom.test.tsx
+          - northstar/components/streaming-markdown.tsx
+          - northstar/components/today-widget-grid.dom.test.tsx
+          - northstar/components/today-widget-grid.tsx
+          - northstar/components/tools-workspace.test.tsx
+          - northstar/components/tools-workspace.tsx
+          - northstar/lib/ask-providers.test.ts
+          - northstar/lib/ask-providers.ts
+          - northstar/lib/at-commands.test.ts
+          - northstar/lib/at-commands.ts
+          - northstar/lib/background-briefs.ts
+          - northstar/lib/calendly-connection.test.ts
+          - northstar/lib/calendly-connection.ts
+          - northstar/lib/chat-history.ts
+          - northstar/lib/news-api.ts
+          - northstar/lib/news-dates.test.tsx
+          - northstar/lib/news-model.test.tsx
+          - northstar/lib/news-model.ts
+          - northstar/lib/news-read-aloud.ts
+          - northstar/lib/news-reader-prefs.test.ts
+          - northstar/lib/news-reader-prefs.ts
+          - northstar/lib/northstar-location.test.ts
+          - northstar/lib/northstar-location.ts
+          - northstar/lib/quick-chat.ts
+          - northstar/lib/settings-deeplink.ts
+          - northstar/lib/speech-model.test.ts
+          - northstar/lib/speech-model.ts
+          - northstar/lib/speech-model.worker.ts
+          - northstar/lib/today-layout.test.ts
+          - northstar/lib/today-layout.ts
+          - northstar/lib/use-reader-preferences.ts
+          - northstar/next-env.d.ts
+          - northstar/next.config.ts
+          - northstar/package.json
+          - northstar/public/integrations/SOURCES.md
+          - northstar/public/integrations/calendly.svg
+          - northstar/public/integrations/slack.png
+          - northstar/scripts/prepare-speech-assets.ts
+          - packages/contracts/package.json
+          - packages/contracts/src/northstar-commands.test.ts
+          - packages/contracts/src/northstar-commands.ts
+          - packages/contracts/src/northstar-news.ts
+          - packages/ui/package.json
+          - packages/ui/src/voice-typing/dictation-engine.test.ts
+          - packages/ui/src/voice-typing/dictation-engine.ts
+          - packages/ui/src/voice-typing/dictation-text.test.ts
+          - packages/ui/src/voice-typing/dictation-text.ts
+          - packages/ui/src/voice-typing/dictation.test.ts
+          - packages/ui/src/voice-typing/dictation.ts
+          - packages/ui/src/voice-typing/index.ts
+          - packages/ui/src/voice-typing/use-voice-typing.ts
+          - scripts/ci-tooling.test.ts
+      - &a37
+        sha: fbb9942c43f951a8ef23f2dbe053b96f0de7f93f
+        message: "fix(northstar): keep News context when a running answer is collected after a reload"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/fbb9942c43f951a8ef23f2dbe053b96f0de7f93f
+        authoredAt: 2026-12-03T04:45:34Z
+        additions: 56
+        deletions: 11
+        filesChanged: 4
+        files:
+          - northstar/components/northstar-dashboard.tsx
+          - northstar/components/northstar-recovery.dom.test.ts
+          - northstar/components/northstar-recovery.fixture.tsx
+          - northstar/lib/ask-turns.ts
+      - &a38
+        sha: 32ab9e0c2ca97eea8d3c8f337fa016967f20cf2d
+        message: "fix(northstar): apply News save and unsave clicks in order"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/32ab9e0c2ca97eea8d3c8f337fa016967f20cf2d
+        authoredAt: 2026-12-03T04:59:21Z
+        additions: 45
+        deletions: 9
+        filesChanged: 3
+        files:
+          - northstar/components/news-dashboard.dom.test.ts
+          - northstar/components/news-dashboard.fixture.tsx
+          - northstar/components/news-workspace.tsx
+    workTimestamps:
+      - 2026-12-03T04:27:12Z
+      - 2026-12-03T04:45:34Z
+      - 2026-12-03T04:59:21Z
+    workAdditions: 17184
+    workDeletions: 399
+    workFiles:
+      - .env.example
+      - .github/.betterleaksignore
+      - .github/workflows/verify.yml
+      - .gitignore
+      - README.md
+      - bun.lock
+      - docs/northstar-local-model.md
+      - docs/northstar-news.md
+      - hub/functions/local.settings.json.example
+      - hub/functions/package.json
+      - hub/functions/src/fixtures/northstar-news-entities.json
+      - hub/functions/src/index.ts
+      - hub/functions/src/northstar-calendly.test.ts
+      - hub/functions/src/northstar-calendly.ts
+      - hub/functions/src/northstar-claude-ask.test.ts
+      - hub/functions/src/northstar-claude-brief.ts
+      - hub/functions/src/northstar-consultation.test.ts
+      - hub/functions/src/northstar-consultation.ts
+      - hub/functions/src/northstar-conversations.ts
+      - hub/functions/src/northstar-local-model.test.ts
+      - hub/functions/src/northstar-local-model.ts
+      - hub/functions/src/northstar-local-store.ts
+      - hub/functions/src/northstar-microsoft.test.ts
+      - hub/functions/src/northstar-microsoft.ts
+      - hub/functions/src/northstar-news-ask.ts
+      - hub/functions/src/northstar-news-catalog.test.ts
+      - hub/functions/src/northstar-news-catalog.ts
+      - hub/functions/src/northstar-news-edition.test.ts
+      - hub/functions/src/northstar-news-edition.ts
+      - hub/functions/src/northstar-news-evidence.ts
+      - hub/functions/src/northstar-news-feed.test.ts
+      - hub/functions/src/northstar-news-feed.ts
+      - hub/functions/src/northstar-news-fetch.ts
+      - hub/functions/src/northstar-news-id.ts
+      - hub/functions/src/northstar-news-profile.test.ts
+      - hub/functions/src/northstar-news-profile.ts
+      - hub/functions/src/northstar-news-pulse.test.ts
+      - hub/functions/src/northstar-news-pulse.ts
+      - hub/functions/src/northstar-news-reader-preferences.test.ts
+      - hub/functions/src/northstar-news-reader-preferences.ts
+      - hub/functions/src/northstar-news-station.test.ts
+      - hub/functions/src/northstar-news-station.ts
+      - hub/functions/src/northstar-news-store.ts
+      - hub/functions/src/northstar-news-text.test.ts
+      - hub/functions/src/northstar-news-text.ts
+      - hub/functions/src/roles.ts
+      - hub/staticwebapp.config.json
+      - northstar/.gitignore
+      - northstar/SPEECH-MODEL.md
+      - northstar/app/globals.css
+      - northstar/app/layout.tsx
+      - northstar/app/news.css
+      - northstar/bunfig.toml
+      - northstar/components/answer-markdown.tsx
+      - northstar/components/ask-northstar-workspace.dom.test.tsx
+      - northstar/components/ask-northstar-workspace.test.tsx
+      - northstar/components/ask-northstar-workspace.tsx
+      - northstar/components/claude-manage-dialog.tsx
+      - northstar/components/command-mark.tsx
+      - northstar/components/composer-voice.tsx
+      - northstar/components/news-dashboard.dom.test.ts
+      - northstar/components/news-dashboard.fixture.tsx
+      - northstar/components/news-edition-view.tsx
+      - northstar/components/news-feedback.dom.test.tsx
+      - northstar/components/news-feedback.tsx
+      - northstar/components/news-market-pulse.tsx
+      - northstar/components/news-onboarding.tsx
+      - northstar/components/news-preferences.tsx
+      - northstar/components/news-reader-appearance.tsx
+      - northstar/components/news-reader.dom.test.tsx
+      - northstar/components/news-reader.tsx
+      - northstar/components/news-station.dom.test.tsx
+      - northstar/components/news-station.tsx
+      - northstar/components/news-story-row.tsx
+      - northstar/components/news-today-widget.dom.test.tsx
+      - northstar/components/news-today-widget.tsx
+      - northstar/components/news-workspace.tsx
+      - northstar/components/northstar-dashboard-calendly.dom.test.ts
+      - northstar/components/northstar-dashboard-calendly.fixture.tsx
+      - northstar/components/northstar-dashboard-instructions.fixture.tsx
+      - northstar/components/northstar-dashboard.tsx
+      - northstar/components/northstar-local-model.dom.test.ts
+      - northstar/components/northstar-local-model.fixture.tsx
+      - northstar/components/northstar-recovery.dom.test.ts
+      - northstar/components/northstar-recovery.fixture.tsx
+      - northstar/components/northstar-stability.dom.test.ts
+      - northstar/components/northstar-stability.fixture.tsx
+      - northstar/components/quick-chat.dom.test.tsx
+      - northstar/components/quick-chat.tsx
+      - northstar/components/selection-popover.dom.test.tsx
+      - northstar/components/selection-popover.tsx
+      - northstar/components/settings-workspace.dom.test.tsx
+      - northstar/components/settings-workspace.tsx
+      - northstar/components/streaming-markdown.dom.test.tsx
+      - northstar/components/streaming-markdown.tsx
+      - northstar/components/today-widget-grid.dom.test.tsx
+      - northstar/components/today-widget-grid.tsx
+      - northstar/components/tools-workspace.test.tsx
+      - northstar/components/tools-workspace.tsx
+      - northstar/lib/ask-providers.test.ts
+      - northstar/lib/ask-providers.ts
+      - northstar/lib/ask-turns.ts
+      - northstar/lib/at-commands.test.ts
+      - northstar/lib/at-commands.ts
+      - northstar/lib/background-briefs.ts
+      - northstar/lib/calendly-connection.test.ts
+      - northstar/lib/calendly-connection.ts
+      - northstar/lib/chat-history.ts
+      - northstar/lib/news-api.ts
+      - northstar/lib/news-dates.test.tsx
+      - northstar/lib/news-model.test.tsx
+      - northstar/lib/news-model.ts
+      - northstar/lib/news-read-aloud.ts
+      - northstar/lib/news-reader-prefs.test.ts
+      - northstar/lib/news-reader-prefs.ts
+      - northstar/lib/northstar-location.test.ts
+      - northstar/lib/northstar-location.ts
+      - northstar/lib/quick-chat.ts
+      - northstar/lib/settings-deeplink.ts
+      - northstar/lib/speech-model.test.ts
+      - northstar/lib/speech-model.ts
+      - northstar/lib/speech-model.worker.ts
+      - northstar/lib/today-layout.test.ts
+      - northstar/lib/today-layout.ts
+      - northstar/lib/use-reader-preferences.ts
+      - northstar/next-env.d.ts
+      - northstar/next.config.ts
+      - northstar/package.json
+      - northstar/public/integrations/SOURCES.md
+      - northstar/public/integrations/calendly.svg
+      - northstar/public/integrations/slack.png
+      - northstar/scripts/prepare-speech-assets.ts
+      - packages/contracts/package.json
+      - packages/contracts/src/northstar-commands.test.ts
+      - packages/contracts/src/northstar-commands.ts
+      - packages/contracts/src/northstar-news.ts
+      - packages/ui/package.json
+      - packages/ui/src/voice-typing/dictation-engine.test.ts
+      - packages/ui/src/voice-typing/dictation-engine.ts
+      - packages/ui/src/voice-typing/dictation-text.test.ts
+      - packages/ui/src/voice-typing/dictation-text.ts
+      - packages/ui/src/voice-typing/dictation.test.ts
+      - packages/ui/src/voice-typing/dictation.ts
+      - packages/ui/src/voice-typing/index.ts
+      - packages/ui/src/voice-typing/use-voice-typing.ts
+      - scripts/ci-tooling.test.ts
+  - title: "feat(northstar): add Calendly scheduling connector"
+    body: |-
+      - Add a read-only Calendly connection flow and show connection status and controls in Northstar settings.
+      - Include upcoming Calendly bookings in Ask context, with bounded reads and short-lived caching.
+      - Store Calendly credentials separately and document the required OAuth settings.
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/183
+    repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    state: open
+    labels: []
+    additions: 29602
+    deletions: 4143
+    changedFiles: 331
+    author: myriadas-clees
+    createdAt: 2026-10-22T15:41:43Z
+    updatedAt: 2026-12-02T19:58:39Z
+    closedAt: null
+    mergedAt: null
+    workCommits:
+      - &a9
+        sha: 326d42a74c19bb5707138bd7e5de043822092d4f
+        message: "feat(northstar): add Tools and connect Calendly to Ask"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/326d42a74c19bb5707138bd7e5de043822092d4f
+        authoredAt: 2026-12-02T19:51:46Z
+        additions: 1870
+        deletions: 54
+        filesChanged: 32
+        files:
+          - .env.example
+          - README.md
+          - hub/functions/local.settings.json.example
+          - hub/functions/src/index.ts
+          - hub/functions/src/northstar-calendly.test.ts
+          - hub/functions/src/northstar-calendly.ts
+          - hub/functions/src/northstar-claude-ask.test.ts
+          - hub/functions/src/northstar-claude-brief.ts
+          - hub/functions/src/northstar-consultation.test.ts
+          - hub/functions/src/northstar-consultation.ts
+          - hub/functions/src/northstar-local-store.ts
+          - hub/functions/src/northstar-microsoft.ts
+          - hub/staticwebapp.config.json
+          - northstar/app/globals.css
+          - northstar/bunfig.toml
+          - northstar/components/ask-northstar-workspace.dom.test.tsx
+          - northstar/components/ask-northstar-workspace.tsx
+          - northstar/components/claude-manage-dialog.tsx
+          - northstar/components/command-mark.tsx
+          - northstar/components/northstar-dashboard.tsx
+          - northstar/components/settings-workspace.dom.test.tsx
+          - northstar/components/settings-workspace.tsx
+          - northstar/components/tools-workspace.test.tsx
+          - northstar/components/tools-workspace.tsx
+          - northstar/lib/at-commands.test.ts
+          - northstar/lib/at-commands.ts
+          - northstar/lib/calendly-connection.test.ts
+          - northstar/lib/calendly-connection.ts
+          - northstar/lib/settings-deeplink.ts
+          - northstar/public/integrations/SOURCES.md
+          - northstar/public/integrations/calendly.svg
+          - northstar/public/integrations/slack.png
+      - &a10
+        sha: e8127bf9d31d4b555464f9243dd26de4fc09ebea
+        message: Merge PR 183 history with the validated Calendly update
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/e8127bf9d31d4b555464f9243dd26de4fc09ebea
+        authoredAt: 2026-12-02T19:51:55Z
+        additions: 0
+        deletions: 0
+        filesChanged: 0
+        files: []
+      - &a11
+        sha: faa90244d0e74d80710af2e1ac47a4643928fe41
+        message: "fix(northstar): disclose incomplete Calendly booking lists"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/faa90244d0e74d80710af2e1ac47a4643928fe41
+        authoredAt: 2026-12-02T19:56:41Z
+        additions: 37
+        deletions: 6
+        filesChanged: 2
+        files:
+          - hub/functions/src/northstar-calendly.test.ts
+          - hub/functions/src/northstar-calendly.ts
+    workTimestamps:
+      - 2026-12-02T19:51:46Z
+      - 2026-12-02T19:51:55Z
+      - 2026-12-02T19:56:41Z
+    workAdditions: 1907
+    workDeletions: 60
+    workFiles:
+      - .env.example
+      - README.md
+      - hub/functions/local.settings.json.example
+      - hub/functions/src/index.ts
+      - hub/functions/src/northstar-calendly.test.ts
+      - hub/functions/src/northstar-calendly.ts
+      - hub/functions/src/northstar-claude-ask.test.ts
+      - hub/functions/src/northstar-claude-brief.ts
+      - hub/functions/src/northstar-consultation.test.ts
+      - hub/functions/src/northstar-consultation.ts
+      - hub/functions/src/northstar-local-store.ts
+      - hub/functions/src/northstar-microsoft.ts
+      - hub/staticwebapp.config.json
+      - northstar/app/globals.css
+      - northstar/bunfig.toml
+      - northstar/components/ask-northstar-workspace.dom.test.tsx
+      - northstar/components/ask-northstar-workspace.tsx
+      - northstar/components/claude-manage-dialog.tsx
+      - northstar/components/command-mark.tsx
+      - northstar/components/northstar-dashboard.tsx
+      - northstar/components/settings-workspace.dom.test.tsx
+      - northstar/components/settings-workspace.tsx
+      - northstar/components/tools-workspace.test.tsx
+      - northstar/components/tools-workspace.tsx
+      - northstar/lib/at-commands.test.ts
+      - northstar/lib/at-commands.ts
+      - northstar/lib/calendly-connection.test.ts
+      - northstar/lib/calendly-connection.ts
+      - northstar/lib/settings-deeplink.ts
+      - northstar/public/integrations/SOURCES.md
+      - northstar/public/integrations/calendly.svg
+      - northstar/public/integrations/slack.png
+  - title: "feat(hub): centralize suite sign-in and session recovery"
+    body: >-
+      ## Why
+
+
+      App-specific sign-in and recovery could interrupt navigation and lose the intended destination. Returning users
+      with a stale session also landed on the marketing page instead of their app. PTO carried a standalone Microsoft
+      login and deployment path that nobody uses.
+
+
+      ## What changed
+
+
+      - Myri...
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/299
+    repository: Myriad-Advisor-Solutions/myriadas-apps
+    state: open
+    labels:
+      - documentation
+      - github-automation
+      - "app: hub"
+      - "app: onboarding"
+      - "app: pto-tracker"
+      - "app: proforma"
+      - "app: valuation"
+      - platform
+      - "app: transition"
+      - "app: compass"
+    additions: 2080
+    deletions: 1653
+    changedFiles: 103
+    author: myriadas-clees
+    createdAt: 2026-11-25T16:29:29Z
+    updatedAt: 2026-12-02T21:57:53Z
+    closedAt: null
+    mergedAt: null
+    workCommits:
+      - &a42
+        sha: 75d3da11c2f52060f5babe7ea0dda3b3585c49ae
+        message: Gate Hub entry on sign-in history
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/75d3da11c2f52060f5babe7ea0dda3b3585c49ae
+        authoredAt: 2026-12-02T21:05:22Z
+        additions: 264
+        deletions: 142
+        filesChanged: 17
+        files:
+          - e2e/tests/regression.spec.ts
+          - hub/README.md
+          - hub/app/landing/page.tsx
+          - hub/app/page.tsx
+          - hub/components/HomeClient.tsx
+          - hub/components/HubAuthProvider.test.tsx
+          - hub/components/HubAuthProvider.tsx
+          - hub/components/SignInRouting.test.tsx
+          - hub/components/SiteHeader.tsx
+          - hub/lib/app-entry.test.ts
+          - hub/lib/app-entry.ts
+          - hub/lib/auth.ts
+          - hub/staticwebapp.config.json
+          - packages/ui/src/browser/swa-session.test.ts
+          - packages/ui/src/browser/swa-session.ts
+          - scripts/build-static-export.ts
+          - scripts/tooling.test.ts
+      - &a43
+        sha: 372e0818099de3a8627001aff6ffb68cdf780d63
+        message: Preserve Hub destinations through sign-in and sign-out
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/372e0818099de3a8627001aff6ffb68cdf780d63
+        authoredAt: 2026-12-02T21:31:26Z
+        additions: 345
+        deletions: 140
+        filesChanged: 31
+        files:
+          - docs/deploy-asap.md
+          - e2e/README.md
+          - e2e/tests/api.spec.ts
+          - e2e/tests/regression.spec.ts
+          - hub/README.md
+          - hub/app/403/page.tsx
+          - hub/app/globals.css
+          - hub/app/hub/loading.tsx
+          - hub/app/landing/page.tsx
+          - hub/app/login/page.tsx
+          - hub/app/not-found.tsx
+          - hub/app/page.tsx
+          - hub/components/HomeClient.tsx
+          - hub/components/HubAuthNotice.tsx
+          - hub/components/LandingSession.tsx
+          - hub/components/SignInRouting.test.tsx
+          - hub/lib/app-entry.test.ts
+          - hub/lib/app-entry.ts
+          - hub/lib/entry-app.test.ts
+          - hub/lib/site.ts
+          - hub/staticwebapp.config.json
+          - packages/ui/src/browser/swa-session.test.ts
+          - packages/ui/src/browser/swa-session.ts
+          - proforma/src/lib/__tests__/proforma-auth-routes.test.ts
+          - proforma/src/lib/proforma-auth-routes.ts
+          - scripts/build-static-export.ts
+          - scripts/smoke-hub.sh
+          - scripts/smoke-swa.sh
+          - scripts/swa-environment-config.test.ts
+          - scripts/swa-environment-config.ts
+          - scripts/tooling.test.ts
+      - &a44
+        sha: 64dd83dd8fd471be13deddc8bfcb99abd604a072
+        message: Recover Hub and app destinations after sign-in
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/64dd83dd8fd471be13deddc8bfcb99abd604a072
+        authoredAt: 2026-12-02T21:42:41Z
+        additions: 82
+        deletions: 20
+        filesChanged: 8
+        files:
+          - hub/app/403/page.tsx
+          - hub/app/not-found.tsx
+          - hub/components/LandingSession.tsx
+          - hub/components/SignInRouting.test.tsx
+          - hub/lib/app-entry.test.ts
+          - hub/lib/app-entry.ts
+          - hub/lib/entry-app.test.ts
+          - hub/lib/entry-app.ts
+      - &a45
+        sha: d7eb156eb35ad75105b99459fb03e9e868f4a02d
+        message: Map exact product API bases to their app on sign-in and account switch
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/d7eb156eb35ad75105b99459fb03e9e868f4a02d
+        authoredAt: 2026-12-02T21:44:14Z
+        additions: 16
+        deletions: 7
+        filesChanged: 2
+        files:
+          - hub/lib/app-entry.test.ts
+          - hub/lib/app-entry.ts
+      - &a46
+        sha: 6792beac06f9bf2eaf11539480981ce938ceef04
+        message: Merge remote-tracking branch 'origin/main' into feat/suite-sso-routing
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/6792beac06f9bf2eaf11539480981ce938ceef04
+        authoredAt: 2026-12-02T21:45:14Z
+        additions: 215
+        deletions: 59
+        filesChanged: 29
+        files:
+          - .agents/skills/pr-delivery/SKILL.md
+          - .agents/skills/pr-format/SKILL.md
+          - .github/workflows/staging.yml
+          - AGENTS.md
+          - compass/AGENTS.md
+          - compass/functions/compliance-preload.ts
+          - compass/functions/src/compass-microsoft.test.ts
+          - compass/functions/src/compass-microsoft.ts
+          - compass/functions/src/index.ts
+          - crm/AGENTS.md
+          - docker/cosmos-init.ts
+          - docs/AGENTS.md
+          - docs/platform-cosmos-operations.md
+          - e2e/tests/api.spec.ts
+          - excelerate/AGENTS.md
+          - hub/AGENTS.md
+          - infra/AGENTS.md
+          - onboarding/AGENTS.md
+          - packages/AGENTS.md
+          - packages/db/src/company-directory-source.test.ts
+          - packages/db/src/company-registry.ts
+          - packages/db/src/compliance-cosmos.test.ts
+          - packages/db/src/compliance.ts
+          - proforma/AGENTS.md
+          - pto-tracker/AGENTS.md
+          - scripts/AGENTS.md
+          - scripts/smoke-hub.sh
+          - transition/AGENTS.md
+          - valuation/AGENTS.md
+    workTimestamps:
+      - 2026-12-02T21:05:22Z
+      - 2026-12-02T21:31:26Z
+      - 2026-12-02T21:42:41Z
+      - 2026-12-02T21:44:14Z
+      - 2026-12-02T21:45:14Z
+    workAdditions: 922
+    workDeletions: 368
+    workFiles:
+      - .agents/skills/pr-delivery/SKILL.md
+      - .agents/skills/pr-format/SKILL.md
+      - .github/workflows/staging.yml
+      - AGENTS.md
+      - compass/AGENTS.md
+      - compass/functions/compliance-preload.ts
+      - compass/functions/src/compass-microsoft.test.ts
+      - compass/functions/src/compass-microsoft.ts
+      - compass/functions/src/index.ts
+      - crm/AGENTS.md
+      - docker/cosmos-init.ts
+      - docs/AGENTS.md
+      - docs/deploy-asap.md
+      - docs/platform-cosmos-operations.md
+      - e2e/README.md
+      - e2e/tests/api.spec.ts
+      - e2e/tests/regression.spec.ts
+      - excelerate/AGENTS.md
+      - hub/AGENTS.md
+      - hub/README.md
+      - hub/app/403/page.tsx
+      - hub/app/globals.css
+      - hub/app/hub/loading.tsx
+      - hub/app/landing/page.tsx
+      - hub/app/login/page.tsx
+      - hub/app/not-found.tsx
+      - hub/app/page.tsx
+      - hub/components/HomeClient.tsx
+      - hub/components/HubAuthNotice.tsx
+      - hub/components/HubAuthProvider.test.tsx
+      - hub/components/HubAuthProvider.tsx
+      - hub/components/LandingSession.tsx
+      - hub/components/SignInRouting.test.tsx
+      - hub/components/SiteHeader.tsx
+      - hub/lib/app-entry.test.ts
+      - hub/lib/app-entry.ts
+      - hub/lib/auth.ts
+      - hub/lib/entry-app.test.ts
+      - hub/lib/entry-app.ts
+      - hub/lib/site.ts
+      - hub/staticwebapp.config.json
+      - infra/AGENTS.md
+      - onboarding/AGENTS.md
+      - packages/AGENTS.md
+      - packages/db/src/company-directory-source.test.ts
+      - packages/db/src/company-registry.ts
+      - packages/db/src/compliance-cosmos.test.ts
+      - packages/db/src/compliance.ts
+      - packages/ui/src/browser/swa-session.test.ts
+      - packages/ui/src/browser/swa-session.ts
+      - proforma/AGENTS.md
+      - proforma/src/lib/__tests__/proforma-auth-routes.test.ts
+      - proforma/src/lib/proforma-auth-routes.ts
+      - pto-tracker/AGENTS.md
+      - scripts/AGENTS.md
+      - scripts/build-static-export.ts
+      - scripts/smoke-hub.sh
+      - scripts/smoke-swa.sh
+      - scripts/swa-environment-config.test.ts
+      - scripts/swa-environment-config.ts
+      - scripts/tooling.test.ts
+      - transition/AGENTS.md
+      - valuation/AGENTS.md
+issues: []
+events: []
+commitMessages:
+  - repo: Myriad-Advisor-Solutions/ohcpwm-apps
+    messages:
+      - "feat(northstar): add Tools and connect Calendly to Ask"
+      - Merge PR 183 history with the validated Calendly update
+      - "fix(northstar): disclose incomplete Calendly booking lists"
+      - "fix(northstar): smooth voice typing and send while recording"
+      - "fix(northstar): restore deep links without flashing Today, style @News, suggest research commands"
+      - "feat(northstar): read Calendly availability, event types, routing, contacts, team and recaps in Ask"
+      - "chore(northstar): restore generated next-env.d.ts"
+      - "fix(northstar): align voice decode cuts with committed words; satisfy compiler lint"
+      - "fix(northstar): keep quick-chat story, ordered rating saves, retryable edition completion"
+      - "feat(northstar): Calendly connector as an admin-only preview"
+      - "fix(northstar): SPEECH_ASSETS=skip removes previously generated speech assets"
+      - "fix(northstar): refresh once when Calendly rejects a cached access token"
+      - "fix(northstar): keep quick-chat scroll, @news follow-up grounding, dev address restore"
+      - "fix(northstar): reset the Copilot mapping when Calendly is unavailable"
+      - "fix(northstar): selected station topics use the action color"
+      - "test(northstar): name new Ask auto-command tests by app and feature; don't pin the web-unavailable copy"
+      - "fix(northstar): drop queued News rating saves after an account switch; name the Quick Chat scroll test"
+      - "fix(northstar): close the Calendly dialog with its link, and stop the deadline test hanging"
+      - "fix(northstar): only the latest rating click rolls back; name News tests by app and don't pin copy"
+      - "test(northstar): pin the lifecycle fixture clock and wait for quiescence (#235)"
+      - "chore(deps): apply the 2026-11-30 bun workspace updates without zod 4 (#236)"
+      - "docs: streamline repository agent guidance (#229)"
+      - "feat(pricing): configure report sections and custom expenses (#230)"
+      - "feat(northstar): Calendly connector as an admin-only preview (#246)"
+      - "feat(northstar): editorial News page and a front page that assembles as the station is built (#244)"
+      - "feat(northstar): build your news station onboarding and Tune my station (#242)"
+      - "feat(northstar): agent-written News editions with station settings (Preview) (#241)"
+      - 'feat(northstar): thumbs up/down on News stories with a "why?" follow-up (#240)'
+      - "feat(northstar): News page with saved stories, signals and market pulse (#231)"
+      - "feat(northstar): add browser-based voice typing (#243)"
+      - "fix(northstar): show briefs as status rows with recovery actions (#239)"
+      - "ci: add pinned workflow, secret and dependency checks (#238)"
+      - "fix(northstar): keep News context when a running answer is collected after a reload"
+      - "fix(northstar): apply News save and unsave clicks in order"
+    commits:
+      - *a9
+      - *a10
+      - *a11
+      - *a12
+      - *a13
+      - *a14
+      - *a15
+      - *a16
+      - *a17
+      - *a18
+      - *a19
+      - *a20
+      - *a21
+      - *a22
+      - *a23
+      - *a24
+      - *a25
+      - *a26
+      - *a27
+      - sha: c2ebc33cead8ec7f5ff6ae0293fa83f060224fe3
+        message: "test(northstar): pin the lifecycle fixture clock and wait for quiescence (#235)"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/c2ebc33cead8ec7f5ff6ae0293fa83f060224fe3
+        authoredAt: 2026-12-03T03:18:37Z
+        additions: 14
+        deletions: 13
+        filesChanged: 1
+        files:
+          - northstar/components/northstar-dashboard-lifecycle.fixture.ts
+      - sha: 159a2fe3e19d4d1ab29cec6d52d8434fa4238f89
+        message: "chore(deps): apply the 2026-11-30 bun workspace updates without zod 4 (#236)"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/159a2fe3e19d4d1ab29cec6d52d8434fa4238f89
+        authoredAt: 2026-12-03T03:37:58Z
+        additions: 321
+        deletions: 375
+        filesChanged: 18
+        files:
+          - bun.lock
+          - hub/functions/package.json
+          - hub/package.json
+          - northstar/package.json
+          - ofac/functions/package.json
+          - ofac/package.json
+          - package.json
+          - packages/audit/package.json
+          - packages/auth/package.json
+          - packages/auth/src/iframe-login-lifecycle.test.tsx
+          - packages/brand/package.json
+          - packages/contracts/package.json
+          - packages/db/package.json
+          - packages/ui/package.json
+          - pricing/functions/package.json
+          - pricing/package.json
+          - pricing/src/components/__tests__/dataframe-table.test.tsx
+          - pricing/src/components/dataframe-table.tsx
+      - sha: 6e02bfb8d244815e1db27a417450289f91955e19
+        message: "docs: streamline repository agent guidance (#229)"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/6e02bfb8d244815e1db27a417450289f91955e19
+        authoredAt: 2026-12-03T03:57:57Z
+        additions: 21
+        deletions: 20
+        filesChanged: 3
+        files:
+          - AGENTS.md
+          - hub/AGENTS.md
+          - packages/AGENTS.md
+      - sha: 79cf1f4459ced71a1793858394107895e4dfc3ed
+        message: "feat(pricing): configure report sections and custom expenses (#230)"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/79cf1f4459ced71a1793858394107895e4dfc3ed
+        authoredAt: 2026-12-03T04:12:56Z
+        additions: 753
+        deletions: 385
+        filesChanged: 23
+        files:
+          - docs/advisor-pricing-architecture.md
+          - packages/contracts/src/pricing.test.ts
+          - packages/contracts/src/pricing.ts
+          - pricing/AGENTS.md
+          - pricing/functions/src/index.ts
+          - pricing/src/components/__tests__/assumptions-tab.test.tsx
+          - pricing/src/components/__tests__/recruit-report-readiness.test.tsx
+          - pricing/src/components/__tests__/report-preview.test.tsx
+          - pricing/src/components/assumptions-tab.tsx
+          - pricing/src/components/report-preview.tsx
+          - pricing/src/lib/__tests__/calculation.test.ts
+          - pricing/src/lib/__tests__/pricing-backend-routes.test.ts
+          - pricing/src/lib/__tests__/report-storage.test.ts
+          - pricing/src/lib/__tests__/report.test.ts
+          - pricing/src/lib/calculation.ts
+          - pricing/src/lib/pricing-api-client.ts
+          - pricing/src/lib/report-storage.ts
+          - pricing/src/lib/report.ts
+          - pricing/src/lib/report/excel.ts
+          - pricing/src/lib/report/model.ts
+          - pricing/src/lib/report/pdf.tsx
+          - pricing/src/lib/workbook-output.ts
+          - scripts/dev-pricing-api.ts
+      - *a28
+      - *a29
+      - *a30
+      - *a31
+      - *a32
+      - *a33
+      - *a34
+      - *a35
+      - *a36
+      - *a37
+      - *a38
+  - repo: Myriad-Advisor-Solutions/myriadas-apps
+    messages:
+      - "fix(hub): return only app roles from the sign-in role source"
+      - "test(hub): guard bundled role lookup startup"
+      - "test(hub): write release role check in TypeScript"
+      - Gate Hub entry on sign-in history
+      - Preserve Hub destinations through sign-in and sign-out
+      - Recover Hub and app destinations after sign-in
+      - Map exact product API bases to their app on sign-in and account switch
+      - Merge remote-tracking branch 'origin/main' into feat/suite-sso-routing
+    commits:
+      - *a39
+      - *a40
+      - *a41
+      - *a42
+      - *a43
+      - *a44
+      - *a45
+      - *a46
+releases: []
+externalContributions: []
+codeReviews:
+  - repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    prNumber: 246
+    prTitle: "feat(northstar): Calendly connector as an admin-only preview"
+    prUrl: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/246
+    state: commented
+    submittedAt: 2026-12-02T23:41:40Z
+    body: null
+  - repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    prNumber: 246
+    prTitle: "feat(northstar): Calendly connector as an admin-only preview"
+    prUrl: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/246
+    state: commented
+    submittedAt: 2026-12-02T23:47:57Z
+    body: null
+  - repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    prNumber: 246
+    prTitle: "feat(northstar): Calendly connector as an admin-only preview"
+    prUrl: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/246
+    state: commented
+    submittedAt: 2026-12-03T03:10:50Z
+    body: null
+  - repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    prNumber: 246
+    prTitle: "feat(northstar): Calendly connector as an admin-only preview"
+    prUrl: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/246
+    state: commented
+    submittedAt: 2026-12-03T03:10:53Z
+    body: null
+  - repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    prNumber: 244
+    prTitle: "feat(northstar): editorial News page and a front page that assembles as the station is built"
+    prUrl: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/244
+    state: commented
+    submittedAt: 2026-12-02T23:41:38Z
+    body: null
+  - repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    prNumber: 244
+    prTitle: "feat(northstar): editorial News page and a front page that assembles as the station is built"
+    prUrl: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/244
+    state: commented
+    submittedAt: 2026-12-03T02:51:02Z
+    body: null
+  - repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    prNumber: 244
+    prTitle: "feat(northstar): editorial News page and a front page that assembles as the station is built"
+    prUrl: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/244
+    state: commented
+    submittedAt: 2026-12-03T02:55:53Z
+    body: null
+  - repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    prNumber: 244
+    prTitle: "feat(northstar): editorial News page and a front page that assembles as the station is built"
+    prUrl: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/244
+    state: commented
+    submittedAt: 2026-12-03T02:55:55Z
+    body: null
+  - repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    prNumber: 244
+    prTitle: "feat(northstar): editorial News page and a front page that assembles as the station is built"
+    prUrl: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/244
+    state: commented
+    submittedAt: 2026-12-03T03:00:56Z
+    body: null
+  - repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    prNumber: 244
+    prTitle: "feat(northstar): editorial News page and a front page that assembles as the station is built"
+    prUrl: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/244
+    state: commented
+    submittedAt: 2026-12-03T03:00:58Z
+    body: null
+  - repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    prNumber: 244
+    prTitle: "feat(northstar): editorial News page and a front page that assembles as the station is built"
+    prUrl: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/244
+    state: commented
+    submittedAt: 2026-12-03T03:10:44Z
+    body: null
+  - repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    prNumber: 244
+    prTitle: "feat(northstar): editorial News page and a front page that assembles as the station is built"
+    prUrl: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/244
+    state: commented
+    submittedAt: 2026-12-03T03:10:46Z
+    body: null
+  - repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    prNumber: 244
+    prTitle: "feat(northstar): editorial News page and a front page that assembles as the station is built"
+    prUrl: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/244
+    state: commented
+    submittedAt: 2026-12-03T03:10:48Z
+    body: null
+  - repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    prNumber: 243
+    prTitle: "feat(northstar): add browser-based voice typing"
+    prUrl: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/243
+    state: commented
+    submittedAt: 2026-12-02T21:04:43Z
+    body: null
+  - repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    prNumber: 243
+    prTitle: "feat(northstar): add browser-based voice typing"
+    prUrl: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/243
+    state: commented
+    submittedAt: 2026-12-02T23:41:32Z
+    body: null
+  - repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    prNumber: 241
+    prTitle: "feat(northstar): agent-written News editions with station settings (Preview)"
+    prUrl: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/241
+    state: commented
+    submittedAt: 2026-12-02T21:04:57Z
+    body: null
+  - repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    prNumber: 240
+    prTitle: 'feat(northstar): thumbs up/down on News stories with a "why?" follow-up'
+    prUrl: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/240
+    state: commented
+    submittedAt: 2026-12-02T21:04:53Z
+    body: null
+  - repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    prNumber: 237
+    prTitle: "feat(pricing): let Pricing users save through the wizard and keep read_only users read-only"
+    prUrl: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/237
+    state: commented
+    submittedAt: 2026-12-03T04:45:52Z
+    body: null
+  - repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    prNumber: 237
+    prTitle: "feat(pricing): let Pricing users save through the wizard and keep read_only users read-only"
+    prUrl: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/237
+    state: commented
+    submittedAt: 2026-12-03T04:59:27Z
+    body: null
+  - repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    prNumber: 231
+    prTitle: "feat(northstar): News page with saved stories, signals and market pulse"
+    prUrl: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/231
+    state: commented
+    submittedAt: 2026-12-02T21:04:48Z
+    body: null
+  - repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    prNumber: 231
+    prTitle: "feat(northstar): News page with saved stories, signals and market pulse"
+    prUrl: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/231
+    state: commented
+    submittedAt: 2026-12-02T23:41:34Z
+    body: null
+  - repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    prNumber: 231
+    prTitle: "feat(northstar): News page with saved stories, signals and market pulse"
+    prUrl: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/231
+    state: commented
+    submittedAt: 2026-12-02T23:41:36Z
+    body: null
+reviewComments:
+  - repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    prNumber: 246
+    prUrl: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/246
+    prTitle: "feat(northstar): Calendly connector as an admin-only preview"
+    prLabels: []
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/246#discussion_r4777733009
+    body: "[from Codex]: On a 401 with a cached token, the token is invalidated and one refresh plus one retry runs through
+      the existing single-flight path; a rejected refresh (or a 401 on a fresh token) marks the connection
+      reauth-required so Settings shows Reconnect, and later reads short-circuit. Three regr..."
+    path: hub/functions/src/northstar-calendly.ts
+    createdAt: 2026-12-02T23:41:40Z
+  - repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    prNumber: 246
+    prUrl: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/246
+    prTitle: "feat(northstar): Calendly connector as an admin-only preview"
+    prLabels: []
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/246#discussion_r4777791811
+    body: "[from Codex]: The Copilot reset now uses calendlyContext !== undefined (matching isolation) in both
+      askWithCopilot and the streaming askNorthstar path, so an unavailable Calendly turn resets the mapping and the
+      next follow-up starts fresh with the visible transcript. Regression assertions updated fo..."
+    path: hub/functions/src/northstar-microsoft.ts
+    createdAt: 2026-12-02T23:47:57Z
+  - repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    prNumber: 246
+    prUrl: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/246
+    prTitle: "feat(northstar): Calendly connector as an admin-only preview"
+    prLabels: []
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/246#discussion_r4779390481
+    body: "[from Codex]: The mocked booking request now rejects immediately on an already-aborted signal, and the test
+      aborts its own controller once the booking request is in flight instead of relying on a 20 ms timer. Fixed in
+      30c799e3 (now 6e373748 after restack)."
+    path: hub/functions/src/northstar-calendly.test.ts
+    createdAt: 2026-12-03T03:10:50Z
+  - repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    prNumber: 246
+    prUrl: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/246
+    prTitle: "feat(northstar): Calendly connector as an admin-only preview"
+    prLabels: []
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/246#discussion_r4779390781
+    body: '[from Codex]: The deep-link effect now closes Calendly when the link is cleared or changes to Copilot/Claude. New
+      test "Northstar Calendly: the connection dialog closes when its settings link is cleared or changes" fails before
+      the fix. Fixed in 30c799e3 (now 6e373748 after restack).'
+    path: northstar/components/settings-workspace.tsx
+    createdAt: 2026-12-03T03:10:52Z
+  - repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    prNumber: 244
+    prUrl: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/244
+    prTitle: "feat(northstar): editorial News page and a front page that assembles as the station is built"
+    prLabels: []
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/244#discussion_r4777732708
+    body: "[from Codex]: In development, the address restore now also runs once the session check finishes with no advisor,
+      clearing restoringAddress; production still holds Today until restore. New plain-development-address stability
+      scenario. Fixed in 33014113."
+    path: northstar/components/northstar-dashboard.tsx
+    createdAt: 2026-12-02T23:41:38Z
+  - repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    prNumber: 244
+    prUrl: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/244
+    prTitle: "feat(northstar): editorial News page and a front page that assembles as the station is built"
+    prLabels: []
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/244#discussion_r4779252385
+    body: "[from Codex]: Selected desk-picker topics now use --action / --action-foreground (icon and description included),
+      matching the Preferences chips; gold removed. Screenshot-approved. Fixed in d25a1f90."
+    path: northstar/app/news.css
+    createdAt: 2026-12-03T02:51:02Z
+  - repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    prNumber: 244
+    prUrl: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/244
+    prTitle: "feat(northstar): editorial News page and a front page that assembles as the station is built"
+    prLabels: []
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/244#discussion_r4779286575
+    body: '[from Codex]: The new Ask tests and the research-suggestion suite are now prefixed with the app and feature
+      ("northstar Ask auto-commands: …", "northstar Ask composer: …"). Fixed in 3d42ffd0.'
+    path: northstar/components/ask-northstar-workspace.dom.test.tsx
+    createdAt: 2026-12-03T02:55:53Z
+  - repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    prNumber: 244
+    prUrl: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/244
+    prTitle: "feat(northstar): editorial News page and a front page that assembles as the station is built"
+    prLabels: []
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/244#discussion_r4779286878
+    body: "[from Codex]: The unavailable-web test now asserts that an explanatory status is shown (non-empty) rather than
+      the exact sentence; the no-suggestion and unchanged-submission assertions are kept. Fixed in 3d42ffd0."
+    path: northstar/components/ask-northstar-workspace.dom.test.tsx
+    createdAt: 2026-12-03T02:55:55Z
+  - repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    prNumber: 244
+    prUrl: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/244
+    prTitle: "feat(northstar): editorial News page and a front page that assembles as the station is built"
+    prLabels: []
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/244#discussion_r4779320972
+    body: "[from Codex]: Each queued rating/feedback save now checks currentPrincipal() against storageUserId when it comes
+      due and is dropped (no send, no toast) if another advisor has signed in. New rating-account-switch scenario holds
+      A's first thumb, queues a second, switches to advisor B, and asserts only..."
+    path: northstar/components/news-workspace.tsx
+    createdAt: 2026-12-03T03:00:56Z
+  - repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    prNumber: 244
+    prUrl: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/244
+    prTitle: "feat(northstar): editorial News page and a front page that assembles as the station is built"
+    prLabels: []
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/244#discussion_r4779321213
+    body: '[from Codex]: Renamed to "northstar Quick Chat: a streaming answer keeps the transcript where the advisor
+      scrolled; …". Fixed in d4b98c70.'
+    path: northstar/components/quick-chat.dom.test.tsx
+    createdAt: 2026-12-03T03:00:58Z
+  - repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    prNumber: 244
+    prUrl: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/244
+    prTitle: "feat(northstar): editorial News page and a front page that assembles as the station is built"
+    prLabels: []
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/244#discussion_r4779389698
+    body: '[from Codex]: Renamed to "Northstar news editions: a failed completion run stays retryable …". Fixed in 6883dd07.'
+    path: hub/functions/src/northstar-news-edition.test.ts
+    createdAt: 2026-12-03T03:10:44Z
+  - repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    prNumber: 244
+    prUrl: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/244
+    prTitle: "feat(northstar): editorial News page and a front page that assembles as the station is built"
+    prLabels: []
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/244#discussion_r4779389895
+    body: "[from Codex]: The attachment indicator is now asserted present, not hidden and non-empty; story-id and
+      conversation assertions kept. Other copy pins added in this layer (rating-race toast, auto-command labels) were
+      removed too. Fixed in 6883dd07."
+    path: northstar/components/news-dashboard.fixture.tsx
+    createdAt: 2026-12-03T03:10:45Z
+  - repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    prNumber: 244
+    prUrl: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/244
+    prTitle: "feat(northstar): editorial News page and a front page that assembles as the station is built"
+    prLabels: []
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/244#discussion_r4779390119
+    body: "[from Codex]: Each story's rating clicks now carry a sequence number and only the latest click can roll back the
+      screen. New rating-superseded scenario (up, down, up with the first save failing) failed before the fix. Fixed in
+      6883dd07."
+    path: northstar/components/news-workspace.tsx
+    createdAt: 2026-12-03T03:10:48Z
+  - repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    prNumber: 243
+    prUrl: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/243
+    prTitle: "feat(northstar): add browser-based voice typing"
+    prLabels: []
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/243#discussion_r4776030577
+    body: Fixed in cb13bd57. Committed words now follow the gap actually chosen (word midpoint vs. gap midpoint), so
+      committed text and dropped audio always end at the same place. Regression tests cover this repro (exact and ±0.05
+      s word times), the forward case after a comma, and repeated cuts with short wor...
+    path: packages/ui/src/voice-typing/dictation-engine.ts
+    createdAt: 2026-12-02T21:04:43Z
+  - repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    prNumber: 243
+    prUrl: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/243
+    prTitle: "feat(northstar): add browser-based voice typing"
+    prLabels: []
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/243#discussion_r4777731796
+    body: "[from Codex]: SPEECH_ASSETS=skip now removes the generated public/speech/ output (all versions) before exiting,
+      keeping .speech-cache/ so normal builds don't re-download; SPEECH-MODEL.md updated. Landed at the stack top in
+      b98868d4 (#244)."
+    path: northstar/scripts/prepare-speech-assets.ts
+    createdAt: 2026-12-02T23:41:32Z
+  - repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    prNumber: 241
+    prUrl: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/241
+    prTitle: "feat(northstar): agent-written News editions with station settings (Preview)"
+    prLabels: []
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/241#discussion_r4776033426
+    body: "Fixed in 1aa05b02 (top of the stack, #244). The completion slot is now recorded only in the success update, so a
+      failed run stays retryable; a successful but still-short run still uses the day's attempt. Covered by the new
+      'failed completion run stays retryable' test."
+    path: hub/functions/src/northstar-news-edition.ts
+    createdAt: 2026-12-02T21:04:57Z
+  - repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    prNumber: 240
+    prUrl: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/240
+    prTitle: 'feat(northstar): thumbs up/down on News stories with a "why?" follow-up'
+    prLabels: []
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/240#discussion_r4776032598
+    body: "Fixed in 1aa05b02 (top of the stack, #244). Rating saves for a story now run in click order through a per-story
+      chain, and the why? follow-up waits on the same chain; a failed save rolls back to the last stored rating unless a
+      newer click replaced it. The new rating-race scenario holds the up save a..."
+    path: northstar/components/news-workspace.tsx
+    createdAt: 2026-12-02T21:04:53Z
+  - repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    prNumber: 237
+    prUrl: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/237
+    prTitle: "feat(pricing): let Pricing users save through the wizard and keep read_only users read-only"
+    prLabels: []
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/237#discussion_r4780026884
+    body: '[from Codex]: PendingTurn now persists an optional newsContext (older records still load; malformed ones are
+      rejected) and both recovery paths restore it, so a News answer collected after a reload keeps its internal-use
+      label, inert links and follow-up attachment. Regression test "Northstar Ask reco...'
+    path: northstar/components/northstar-dashboard.tsx
+    createdAt: 2026-12-03T04:45:52Z
+  - repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    prNumber: 237
+    prUrl: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/237
+    prTitle: "feat(pricing): let Pricing users save through the wizard and keep read_only users read-only"
+    prLabels: []
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/237#discussion_r4780118262
+    body: "[from Codex]: Save and unsave writes for each story now go through the same per-story queue as ratings, so they
+      reach the server in click order. A failed write rolls back only if it was the latest click, and it restores the
+      last value the server stored. Added the `save-race` regression test: save, r..."
+    path: northstar/components/news-workspace.tsx
+    createdAt: 2026-12-03T04:59:27Z
+  - repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    prNumber: 231
+    prUrl: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/231
+    prTitle: "feat(northstar): News page with saved stories, signals and market pulse"
+    prLabels: []
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/231#discussion_r4776031465
+    body: "Fixed in 1aa05b02 (top of the stack, #244). Asking about a reader selection now sets the visible story chip to
+      that story and starts a fresh quick chat when it differs, matching the normal story flow. The new
+      selection-other-story fixture scenario checks that the follow-up carries the new story."
+    path: northstar/components/northstar-dashboard.tsx
+    createdAt: 2026-12-02T21:04:47Z
+  - repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    prNumber: 231
+    prUrl: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/231
+    prTitle: "feat(northstar): News page with saved stories, signals and market pulse"
+    prLabels: []
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/231#discussion_r4777732034
+    body: "[from Codex]: Quick chat now auto-scrolls only for a newly submitted turn or while the reader is within 64px of
+      the bottom (tracked via onScroll), so streaming no longer overrides a manual scroll-up. Regression test in
+      quick-chat.dom.test.tsx. Landed at the stack top in 33014113 (#244)."
+    path: northstar/components/quick-chat.tsx
+    createdAt: 2026-12-02T23:41:33Z
+  - repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    prNumber: 231
+    prUrl: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/231
+    prTitle: "feat(northstar): News page with saved stories, signals and market pulse"
+    prLabels: []
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/231#discussion_r4777732374
+    body: "[from Codex]: carriedNewsContext now also carries the feed-only @news context ({ storyIds: [], includeFeed: true
+      }) to follow-ups; the at-news fixture asserts the follow-up payload. Landed at the stack top in 33014113 (#244)."
+    path: northstar/components/northstar-dashboard.tsx
+    createdAt: 2026-12-02T23:41:36Z
+aiReviews:
+  codex:
+    prsReviewed: 11
+    comments: 33
+    reviews: 25
+    fixed: 4
+  cursor:
+    prsReviewed: 0
+    comments: 0
+    reviews: 0
+    fixed: 0
+  prsReviewed: 11
+  comments: 33
+  reviews: 25
+  fixed: 4
+hoursInputs:
+  timestamps:
+    - 2026-12-02T19:51:46Z
+    - 2026-12-02T19:51:55Z
+    - 2026-12-02T19:56:41Z
+    - 2026-12-02T20:30:20Z
+    - 2026-12-02T20:32:28Z
+    - 2026-12-02T20:44:56Z
+    - 2026-12-02T20:45:13Z
+    - 2026-12-02T20:58:35Z
+    - 2026-12-02T20:58:45Z
+    - 2026-12-02T21:08:12Z
+    - 2026-12-02T23:24:41Z
+    - 2026-12-02T23:24:45Z
+    - 2026-12-02T23:37:58Z
+    - 2026-12-02T23:47:44Z
+    - 2026-12-03T02:50:47Z
+    - 2026-12-03T02:55:44Z
+    - 2026-12-03T03:00:49Z
+    - 2026-12-03T03:08:33Z
+    - 2026-12-03T03:09:30Z
+    - 2026-12-03T03:18:37Z
+    - 2026-12-03T03:37:58Z
+    - 2026-12-03T03:57:57Z
+    - 2026-12-03T04:12:56Z
+    - 2026-12-03T04:21:38Z
+    - 2026-12-03T04:23:52Z
+    - 2026-12-03T04:23:57Z
+    - 2026-12-03T04:24:07Z
+    - 2026-12-03T04:24:12Z
+    - 2026-12-03T04:24:24Z
+    - 2026-12-03T04:24:29Z
+    - 2026-12-03T04:27:07Z
+    - 2026-12-03T04:27:12Z
+    - 2026-12-03T04:45:34Z
+    - 2026-12-03T04:59:21Z
+    - 2026-12-02T18:52:20Z
+    - 2026-12-02T18:59:08Z
+    - 2026-12-02T19:01:32Z
+    - 2026-12-02T21:05:22Z
+    - 2026-12-02T21:31:26Z
+    - 2026-12-02T21:42:41Z
+    - 2026-12-02T21:44:14Z
+    - 2026-12-02T21:45:14Z
+    - 2026-12-02T20:45:16Z
+    - 2026-12-02T20:44:56Z
+    - 2026-12-02T20:45:13Z
+    - 2026-12-02T21:13:46Z
+    - 2026-12-03T04:21:38Z
+    - 2026-12-02T21:08:12Z
+    - 2026-12-02T23:24:45Z
+    - 2026-12-02T23:47:44Z
+    - 2026-12-03T03:08:33Z
+    - 2026-12-02T18:59:23Z
+    - 2026-12-02T18:59:08Z
+    - 2026-12-02T19:01:32Z
+    - 2026-12-02T18:52:23Z
+    - 2026-12-02T18:52:20Z
+    - 2026-12-03T04:23:57Z
+    - 2026-12-03T04:23:52Z
+    - 2026-12-03T04:24:29Z
+    - 2026-12-02T20:30:20Z
+    - 2026-12-02T20:58:35Z
+    - 2026-12-03T04:24:24Z
+    - 2026-12-03T04:24:12Z
+    - 2026-12-03T04:24:07Z
+    - 2026-12-03T04:24:08Z
+    - 2026-12-03T04:23:57Z
+    - 2026-12-03T04:27:08Z
+    - 2026-12-03T04:24:29Z
+    - 2026-12-03T03:37:59Z
+    - 2026-12-03T04:27:13Z
+    - 2026-12-03T04:27:07Z
+    - 2026-12-03T04:23:53Z
+    - 2026-12-02T20:32:28Z
+    - 2026-12-02T20:58:45Z
+    - 2026-12-02T23:37:58Z
+    - 2026-12-02T23:24:41Z
+    - 2026-12-03T02:50:47Z
+    - 2026-12-03T02:55:44Z
+    - 2026-12-03T03:00:49Z
+    - 2026-12-03T03:09:30Z
+    - 2026-12-03T04:21:38Z
+    - 2026-12-03T03:18:38Z
+    - 2026-12-03T04:12:57Z
+    - 2026-12-03T03:57:58Z
+    - 2026-12-03T04:24:24Z
+    - 2026-12-03T04:24:12Z
+    - 2026-12-02T23:41:40Z
+    - 2026-12-02T23:47:57Z
+    - 2026-12-03T03:10:50Z
+    - 2026-12-03T03:10:53Z
+    - 2026-12-02T23:41:38Z
+    - 2026-12-03T02:51:02Z
+    - 2026-12-03T02:55:53Z
+    - 2026-12-03T02:55:55Z
+    - 2026-12-03T03:00:56Z
+    - 2026-12-03T03:00:58Z
+    - 2026-12-03T03:10:44Z
+    - 2026-12-03T03:10:46Z
+    - 2026-12-03T03:10:48Z
+    - 2026-12-02T21:04:43Z
+    - 2026-12-02T23:41:32Z
+    - 2026-12-02T21:04:57Z
+    - 2026-12-02T21:04:53Z
+    - 2026-12-03T04:45:52Z
+    - 2026-12-03T04:59:27Z
+    - 2026-12-02T21:04:48Z
+    - 2026-12-02T23:41:34Z
+    - 2026-12-02T23:41:36Z
+    - 2026-12-02T23:41:40Z
+    - 2026-12-02T23:47:57Z
+    - 2026-12-03T03:10:50Z
+    - 2026-12-03T03:10:52Z
+    - 2026-12-02T23:41:38Z
+    - 2026-12-03T02:51:02Z
+    - 2026-12-03T02:55:53Z
+    - 2026-12-03T02:55:55Z
+    - 2026-12-03T03:00:56Z
+    - 2026-12-03T03:00:58Z
+    - 2026-12-03T03:10:44Z
+    - 2026-12-03T03:10:45Z
+    - 2026-12-03T03:10:48Z
+    - 2026-12-02T21:04:43Z
+    - 2026-12-02T23:41:32Z
+    - 2026-12-02T21:04:57Z
+    - 2026-12-02T21:04:53Z
+    - 2026-12-03T04:45:52Z
+    - 2026-12-03T04:59:27Z
+    - 2026-12-02T21:04:47Z
+    - 2026-12-02T23:41:33Z
+    - 2026-12-02T23:41:36Z
+  volume:
+    pullRequests:
+      - additions: 3791
+        deletions: 345
+        state: merged
+        dailyWork: true
+        filesChanged: 54
+        testFilesChanged: 13
+        commitCount: 1
+      - additions: 968
+        deletions: 84
+        state: open
+        dailyWork: true
+        filesChanged: 22
+        testFilesChanged: 9
+        commitCount: 2
+      - additions: 14631
+        deletions: 362
+        state: merged
+        dailyWork: true
+        filesChanged: 131
+        testFilesChanged: 40
+        commitCount: 3
+      - additions: 2475
+        deletions: 77
+        state: merged
+        dailyWork: true
+        filesChanged: 36
+        testFilesChanged: 9
+        commitCount: 4
+      - additions: 5405
+        deletions: 418
+        state: merged
+        dailyWork: true
+        filesChanged: 67
+        testFilesChanged: 16
+        commitCount: 1
+      - additions: 4372
+        deletions: 394
+        state: merged
+        dailyWork: true
+        filesChanged: 63
+        testFilesChanged: 16
+        commitCount: 1
+      - additions: 16719
+        deletions: 297
+        state: merged
+        dailyWork: true
+        filesChanged: 138
+        testFilesChanged: 42
+        commitCount: 1
+      - additions: 16870
+        deletions: 377
+        state: merged
+        dailyWork: true
+        filesChanged: 142
+        testFilesChanged: 43
+        commitCount: 1
+      - additions: 2968
+        deletions: 148
+        state: merged
+        dailyWork: true
+        filesChanged: 48
+        testFilesChanged: 13
+        commitCount: 9
+      - additions: 17184
+        deletions: 399
+        state: merged
+        dailyWork: true
+        filesChanged: 146
+        testFilesChanged: 44
+        commitCount: 3
+      - additions: 5778
+        deletions: 451
+        state: merged
+        dailyWork: true
+        filesChanged: 72
+        testFilesChanged: 19
+        commitCount: 1
+      - additions: 1907
+        deletions: 60
+        state: open
+        dailyWork: true
+        filesChanged: 32
+        testFilesChanged: 8
+        commitCount: 3
+      - additions: 56
+        deletions: 9
+        state: open
+        dailyWork: true
+        filesChanged: 3
+        testFilesChanged: 0
+        commitCount: 2
+      - additions: 6
+        deletions: 13
+        state: closed
+        dailyWork: true
+        filesChanged: 2
+        testFilesChanged: 1
+        commitCount: 1
+      - additions: 922
+        deletions: 368
+        state: open
+        dailyWork: true
+        filesChanged: 63
+        testFilesChanged: 13
+        commitCount: 5
+      - additions: 0
+        deletions: 0
+        state: merged
+      - additions: 0
+        deletions: 0
+        state: merged
+      - additions: 0
+        deletions: 0
+        state: merged
+      - additions: 0
+        deletions: 0
+        state: merged
+    reviewCount: 22
+    reviewCommentCount: 22
+    commitCount: 4
+    commitAdditions: 1109
+    commitDeletions: 793
+    commitStatsCount: 4
+    commitUnits:
+      - additions: 14
+        deletions: 13
+        commitCount: 1
+        hasStats: true
+        filesChanged: 1
+      - additions: 321
+        deletions: 375
+        commitCount: 1
+        hasStats: true
+        filesChanged: 18
+      - additions: 21
+        deletions: 20
+        commitCount: 1
+        hasStats: true
+        filesChanged: 3
+      - additions: 753
+        deletions: 385
+        commitCount: 1
+        hasStats: true
+        filesChanged: 23
+  options:
+    gapMinutes: 90
+    maxSessionHours: 6
+    minimumHours: 8
+hoursEstimate:
+  version: "2.3"
+  hours: 81
+  sessions: 3
+  sessionHours: 5.5
+  volumeHours: 252
+  compressedVolumeHours: 81
+  gapMinutes: 90
+  maxSessionHours: 6
+  note: "Estimated work delivered (manual engineering effort): a modeled estimate of the time one engineer would need to
+    deliver the same changes without AI assistance, based on PR scope, reviews, and commits. It is not actual hours
+    worked or measured time saved. Very busy days count with diminishing returns."
+stakeholderSummary: ""

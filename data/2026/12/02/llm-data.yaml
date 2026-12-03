@@ -1,0 +1,119 @@
+title: Dec 2
+subtitle: northstar, hub & pricing
+overview: ""
+summaries:
+  - type: repo-summary
+    heading: Projects worked on
+    body: Activity spanned Myriad-Advisor-Solutions/ohcpwm-apps and Myriad-Advisor-Solutions/myriadas-apps.
+    chips:
+      - label: Myriad-Advisor-Solutions/ohcpwm-apps
+        value: 2 PRs
+      - label: Myriad-Advisor-Solutions/myriadas-apps
+        value: 2 PRs
+  - type: commit-summary
+    heading: Commits and line changes
+    body: 42 commits with +74,039 / −2,975 lines.
+    chips:
+      - label: Commits
+        value: "42"
+        color: green
+      - label: Additions
+        value: +74,039
+        color: green
+      - label: Deletions
+        value: −2,975
+        color: red
+  - type: review-summary
+    heading: Reviews
+    body: 22 reviews with 22 comments.
+    chips:
+      - label: Reviews
+        value: "22"
+      - label: Comments
+        value: "22"
+  - type: review-summary
+    heading: AI code reviews
+    body: "Codex/Cursor reviews done today (from GitHub PR data): Codex: 25 reviews, 33 comments, 11 PRs."
+    chips:
+      - label: Codex
+        value: 25 reviews · 33 comments · 11 PRs
+  - type: activity-pattern
+    heading: Manual effort estimate
+    body: "Estimated work delivered (manual engineering effort): a modeled estimate of the time one engineer would need to
+      deliver the same changes without AI assistance, based on PR scope, reviews, and commits. It is not actual hours
+      worked or measured time saved. Very busy days count with diminishing returns."
+    chips:
+      - label: Manual effort estimate
+        value: ~10 engineer-days
+highlights:
+  - type: pr
+    title: "feat(northstar): Calendly connector as an admin-only preview"
+    repo: Myriad-Advisor-Solutions/ohcpwm-apps
+    meta: integrated · +2475 −77
+    body: >-
+      Adds the Northstar Calendly connector from #183 as the top layer of the Thursday stack, gated to the `admin` role
+      so it can be smoke-tested in production before advisors get it.
+
+
+      Stacked on #244 (`cle
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/246
+  - type: pr
+    title: "feat(northstar): build your news station onboarding and Tune my station"
+    repo: Myriad-Advisor-Solutions/ohcpwm-apps
+    meta: integrated · +3791 −345
+    body: >-
+      Layer 11 of the Thursday stack (base: #241).
+
+
+      **What it does**
+
+      - First visit: "build your news station" replaces the topic picker. A headline-styled question, selectable option
+      chips under it and a co
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/242
+  - type: pr
+    title: "feat(northstar): add browser-based voice typing"
+    repo: Myriad-Advisor-Solutions/ohcpwm-apps
+    meta: integrated · +14631 −362
+    body: Add browser-based speech to text to the Northstar composer using parakeet.js and an int8 Parakeet model. The
+      composer streams recognition into editable draft text, with controls to use or cancel a rec
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/243
+  - type: pr
+    title: 'feat(northstar): thumbs up/down on News stories with a "why?" follow-up'
+    repo: Myriad-Advisor-Solutions/ohcpwm-apps
+    meta: integrated · +5405 −418
+    body: |-
+      Layer 9 of the Thursday stack (base: #231).
+
+      **What it does**
+      - Each News story, in the Saved list and in the reader, has thumbs up and thumbs down.
+      - A thumb is recorded at once and opens a short fol
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/240
+  - type: pr
+    title: "feat(northstar): agent-written News editions with station settings (Preview)"
+    repo: Myriad-Advisor-Solutions/ohcpwm-apps
+    meta: integrated · +4372 −394
+    body: >-
+      Layer 10 of the Thursday stack (base: #240).
+
+
+      **What it does**
+
+      - A server run of the advisor's chosen Ask provider (Claude, or Copilot as Ask falls back) researches the web for
+      the advisor's station a
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/241
+ticker:
+  - label: INTEGRATED
+    text: '@myriadas-clees completed "feat(northstar): Calendly connector as an admin-only preview" in
+      Myriad-Advisor-Solutions/ohcpwm-apps'
+  - label: INTEGRATED
+    text: '@myriadas-clees completed "feat(northstar): build your news station onboarding and Tune my station" in
+      Myriad-Advisor-Solutions/ohcpwm-apps'
+  - label: INTEGRATED
+    text: '@myriadas-clees completed "feat(northstar): add browser-based voice typing" in
+      Myriad-Advisor-Solutions/ohcpwm-apps'
+  - label: INTEGRATED
+    text: '@myriadas-clees completed "feat(northstar): thumbs up/down on News stories with a "why?" follow-up" in
+      Myriad-Advisor-Solutions/ohcpwm-apps'
+  - label: INTEGRATED
+    text: '@myriadas-clees completed "feat(northstar): agent-written News editions with station settings (Preview)" in
+      Myriad-Advisor-Solutions/ohcpwm-apps'

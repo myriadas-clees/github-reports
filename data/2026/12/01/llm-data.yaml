@@ -1,0 +1,120 @@
+title: Dec 1
+subtitle: northstar, compass & crm
+overview: ""
+summaries:
+  - type: repo-summary
+    heading: Projects worked on
+    body: Activity spanned Myriad-Advisor-Solutions/myriadas-apps and Myriad-Advisor-Solutions/ohcpwm-apps.
+    chips:
+      - label: Myriad-Advisor-Solutions/myriadas-apps
+        value: 8 PRs
+      - label: Myriad-Advisor-Solutions/ohcpwm-apps
+        value: 10 PRs
+  - type: commit-summary
+    heading: Commits and line changes
+    body: 109 commits with +88,788 / −67,362 lines.
+    chips:
+      - label: Commits
+        value: "109"
+        color: green
+      - label: Additions
+        value: +88,788
+        color: green
+      - label: Deletions
+        value: −67,362
+        color: red
+  - type: review-summary
+    heading: Reviews
+    body: 44 reviews with 44 comments.
+    chips:
+      - label: Reviews
+        value: "44"
+      - label: Comments
+        value: "44"
+  - type: review-summary
+    heading: AI code reviews
+    body: "Codex/Cursor reviews done today (from GitHub PR data): Codex: 32 reviews, 40 comments, 12 PRs."
+    chips:
+      - label: Codex
+        value: 32 reviews · 40 comments · 12 PRs
+  - type: activity-pattern
+    heading: Manual effort estimate
+    body: "Estimated work delivered (manual engineering effort): a modeled estimate of the time one engineer would need to
+      deliver the same changes without AI assistance, based on PR scope, reviews, and commits. It is not actual hours
+      worked or measured time saved. Very busy days count with diminishing returns."
+    chips:
+      - label: Manual effort estimate
+        value: ~17 engineer-days
+highlights:
+  - type: pr
+    title: "fix(db): read the shared company registry when an app sets no registry container"
+    repo: Myriad-Advisor-Solutions/myriadas-apps
+    meta: integrated · +26 −8
+    body: |-
+      ## Problem
+
+      On apps.pathtobiz.com, choosing a company other than Myriad snaps back to Myriad.
+
+      In production and staging, the Hub SWA doesn't set `COMPASS_`, `VALUATION_` or `ONBOARDING_COMPANY_REGIST
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/335
+  - type: pr
+    title: "fix(compass): keep a saved Microsoft 365 connection when its audit append fails"
+    repo: Myriad-Advisor-Solutions/myriadas-apps
+    meta: integrated · +2795 −6377
+    body: >-
+      ## Incident
+
+
+      Since `151589ba` was promoted, connecting Microsoft 365 in production Compass has ended with "Microsoft 365 could
+      not be connected…". Copilot chat has also failed with "Compliance audit s
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/330
+  - type: pr
+    title: Use the production App to record Hub release pins
+    repo: Myriad-Advisor-Solutions/myriadas-apps
+    meta: integrated · +0 −0
+    body: The organization disables repository deploy keys. Reuse the existing production-branch GitHub App to update
+      `prod-manifests` after a successful production smoke check. The workflow mints a short-lived
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/313
+  - type: pr
+    title: "chore(deps): patch dependencies, add CI checks, and guard workbook uploads"
+    repo: Myriad-Advisor-Solutions/myriadas-apps
+    meta: integrated · +10791 −5456
+    body: >-
+      ## Why
+
+
+      The suite had known dependency advisories (including in the spreadsheet parser that reads user uploads), no
+      automated secret or workflow checks, and uploaded workbooks reached parsers without 
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/316
+  - type: pr
+    title: "chore(agents): add a PR formatting skill"
+    repo: Myriad-Advisor-Solutions/myriadas-apps
+    meta: integrated · +0 −0
+    body: >-
+      ## Why
+
+
+      Pull request titles and descriptions can drift from the repository’s conventions when agents write or revise PR
+      metadata.
+
+
+      ## What changed
+
+
+      Add a `pr-format` skill that covers scoped titles, t
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/297
+ticker:
+  - label: INTEGRATED
+    text: '@myriadas-clees completed "fix(db): read the shared company registry when an app sets no registry container" in
+      Myriad-Advisor-Solutions/myriadas-apps'
+  - label: INTEGRATED
+    text: '@myriadas-clees completed "fix(compass): keep a saved Microsoft 365 connection when its audit append fails" in
+      Myriad-Advisor-Solutions/myriadas-apps'
+  - label: INTEGRATED
+    text: '@myriadas-clees completed "Use the production App to record Hub release pins" in
+      Myriad-Advisor-Solutions/myriadas-apps'
+  - label: INTEGRATED
+    text: '@myriadas-clees completed "chore(deps): patch dependencies, add CI checks, and guard workbook uploads" in
+      Myriad-Advisor-Solutions/myriadas-apps'
+  - label: INTEGRATED
+    text: '@myriadas-clees completed "chore(agents): add a PR formatting skill" in Myriad-Advisor-Solutions/myriadas-apps'
