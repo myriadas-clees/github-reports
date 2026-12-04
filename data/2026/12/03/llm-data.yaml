@@ -1,0 +1,105 @@
+title: Dec 3
+subtitle: northstar & pricing
+overview: ""
+summaries:
+  - type: repo-summary
+    heading: Projects worked on
+    body: Activity spanned Myriad-Advisor-Solutions/ohcpwm-apps.
+    chips:
+      - label: Myriad-Advisor-Solutions/ohcpwm-apps
+        value: 4 PRs
+  - type: commit-summary
+    heading: Commits and line changes
+    body: 12 commits with +1,802 / −555 lines.
+    chips:
+      - label: Commits
+        value: "12"
+        color: green
+      - label: Additions
+        value: +1,802
+        color: green
+      - label: Deletions
+        value: −555
+        color: red
+  - type: review-summary
+    heading: Reviews
+    body: 6 reviews with 6 comments.
+    chips:
+      - label: Reviews
+        value: "6"
+      - label: Comments
+        value: "6"
+  - type: review-summary
+    heading: AI code reviews
+    body: "Codex/Cursor reviews done today (from GitHub PR data): Codex: 6 reviews, 7 comments, 4 PRs."
+    chips:
+      - label: Codex
+        value: 6 reviews · 7 comments · 4 PRs
+  - type: activity-pattern
+    heading: Manual effort estimate
+    body: "Estimated work delivered (manual engineering effort): a modeled estimate of the time one engineer would need to
+      deliver the same changes without AI assistance, based on PR scope, reviews, and commits. It is not actual hours
+      worked or measured time saved. Very busy days count with diminishing returns."
+    chips:
+      - label: Manual effort estimate
+        value: ~4.5 engineer-days
+highlights:
+  - type: pr
+    title: "fix(northstar): drop the red note while voice typing loads for the first time"
+    repo: Myriad-Advisor-Solutions/ohcpwm-apps
+    meta: integrated · +18 −40
+    body: >-
+      - Removes the danger-styled \"Preparing voice typing… N% / Recording starts when it is ready / Cancel\" note shown
+      while the speech model downloads on first use. It read like an error.
+
+      - The microphon
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/249
+  - type: pr
+    title: "feat(northstar): broad News topics, custom topics, and Markdown articles from a news-writer prompt"
+    repo: Myriad-Advisor-Solutions/ohcpwm-apps
+    meta: integrated · +936 −421
+    body: "- **Broad topics:** 12 general topics (U.S. news, world, politics, business, tech, science, health, sports,
+      entertainment, economy, markets, personal finance) replace the advisor-specific list. Saved "
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/252
+  - type: pr
+    title: "feat(northstar): News model setting, saved with Chat and Brief choices to the account"
+    repo: Myriad-Advisor-Solutions/ohcpwm-apps
+    meta: integrated · +664 −66
+    body: >-
+      - Settings → Default models gets a **News** row (model + thinking level) used for News editions and the station's
+      "in your own words" interpreter. It follows Chat until changed.
+
+      - Chat, Brief and News
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/250
+  - type: pr
+    title: "feat(pricing): let Pricing users save through the wizard and keep read_only users read-only"
+    repo: Myriad-Advisor-Solutions/ohcpwm-apps
+    meta: integrated · +50 −6
+    body: |-
+      Layer 5 of 7 in the Thursday release stack, on top of #230. Merge bottom-up.
+
+      Ports Myriad-Advisor-Solutions/myriadas-apps#319 and changes Pricing authorization to match it.
+
+      ## Authorization
+
+      - Serve
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/237
+  - type: pr
+    title: "feat(northstar): show top stories in the News Today widget"
+    repo: Myriad-Advisor-Solutions/ohcpwm-apps
+    meta: in progress · +134 −22
+    body: Still open at the end of the reporting window.
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/253
+ticker:
+  - label: INTEGRATED
+    text: '@myriadas-clees completed "fix(northstar): drop the red note while voice typing loads for the first time" in
+      Myriad-Advisor-Solutions/ohcpwm-apps'
+  - label: INTEGRATED
+    text: '@myriadas-clees completed "feat(northstar): broad News topics, custom topics, and Markdown articles from a
+      news-writer prompt" in Myriad-Advisor-Solutions/ohcpwm-apps'
+  - label: INTEGRATED
+    text: '@myriadas-clees completed "feat(northstar): News model setting, saved with Chat and Brief choices to the account"
+      in Myriad-Advisor-Solutions/ohcpwm-apps'
+  - label: INTEGRATED
+    text: '@myriadas-clees completed "feat(pricing): let Pricing users save through the wizard and keep read_only users
+      read-only" in Myriad-Advisor-Solutions/ohcpwm-apps'

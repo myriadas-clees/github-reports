@@ -1,0 +1,900 @@
+username: myriadas-clees
+avatarUrl: https://avatars.githubusercontent.com/u/293971366?v=4
+profile:
+  name: Carleton "CJ" Lees
+  bio: ""
+  company: null
+  location: null
+  followers: 0
+  following: 0
+  publicRepos: 1
+dateRange:
+  from: 2026-12-03
+  to: 2026-12-03
+stats:
+  totalCommits: 12
+  totalAdditions: 1802
+  totalDeletions: 555
+  prsOpened: 4
+  prsMerged: 4
+  prsInProgress: 1
+  prsReviewed: 6
+  reviewComments: 6
+  issuesOpened: 0
+  issuesClosed: 0
+  estimatedHours: 35.6
+dailyCommits:
+  - date: 2026-12-03
+    count: 12
+repositories:
+  - name: Myriad-Advisor-Solutions/ohcpwm-apps
+    commits: 12
+    prsOpened: 4
+    prsMerged: 4
+    issuesOpened: 0
+    issuesClosed: 0
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps
+pullRequests:
+  - title: "fix(northstar): drop the red note while voice typing loads for the first time"
+    body: >-
+      - Removes the danger-styled \"Preparing voice typing… N% / Recording starts when it is ready / Cancel\" note shown
+      while the speech model downloads on first use. It read like an error.
+
+      - The microphone keeps its spinner, `aria-busy` and progress in its label/title; recording still starts
+      automatical...
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/249
+    repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    state: merged
+    labels: []
+    additions: 18
+    deletions: 40
+    changedFiles: 3
+    author: myriadas-clees
+    createdAt: 2026-12-03T13:35:13Z
+    updatedAt: 2026-12-03T14:44:01Z
+    closedAt: 2026-12-03T14:44:01Z
+    mergedAt: 2026-12-03T14:44:01Z
+    workCommits:
+      - &a7
+        sha: 63dc9f7a5f74aa872b11d7921b255a0b48bda49e
+        message: "fix(northstar): drop the red note while voice typing loads for the first time"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/63dc9f7a5f74aa872b11d7921b255a0b48bda49e
+        authoredAt: 2026-12-03T13:35:02Z
+        additions: 18
+        deletions: 40
+        filesChanged: 3
+        files:
+          - northstar/SPEECH-MODEL.md
+          - northstar/components/ask-northstar-workspace.dom.test.tsx
+          - northstar/components/composer-voice.tsx
+    workTimestamps:
+      - 2026-12-03T13:35:02Z
+    workAdditions: 18
+    workDeletions: 40
+    workFiles:
+      - northstar/SPEECH-MODEL.md
+      - northstar/components/ask-northstar-workspace.dom.test.tsx
+      - northstar/components/composer-voice.tsx
+  - title: "feat(northstar): broad News topics, custom topics, and Markdown articles from a news-writer prompt"
+    body: >-
+      - **Broad topics:** 12 general topics (U.S. news, world, politics, business, tech, science, health, sports,
+      entertainment, economy, markets, personal finance) replace the advisor-specific list. Saved profiles with older
+      topic ids map onto the new ones.
+
+      - **Picker and Preferences:** the topic picker ...
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/252
+    repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    state: merged
+    labels: []
+    additions: 936
+    deletions: 421
+    changedFiles: 31
+    author: myriadas-clees
+    createdAt: 2026-12-03T14:49:28Z
+    updatedAt: 2026-12-03T14:59:33Z
+    closedAt: 2026-12-03T14:59:33Z
+    mergedAt: 2026-12-03T14:59:33Z
+    workCommits:
+      - &a11
+        sha: 0c07f355248ed4808c6906fecffa29b5915d1d51
+        message: "feat(northstar): broad News topics, custom topics, and a news-writer prompt with Markdown articles"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/0c07f355248ed4808c6906fecffa29b5915d1d51
+        authoredAt: 2026-12-03T14:44:38Z
+        additions: 936
+        deletions: 421
+        filesChanged: 31
+        files:
+          - hub/functions/src/northstar-claude-ask.test.ts
+          - hub/functions/src/northstar-claude-brief.ts
+          - hub/functions/src/northstar-microsoft.ts
+          - hub/functions/src/northstar-news-catalog.test.ts
+          - hub/functions/src/northstar-news-catalog.ts
+          - hub/functions/src/northstar-news-edition.test.ts
+          - hub/functions/src/northstar-news-edition.ts
+          - hub/functions/src/northstar-news-feed.test.ts
+          - hub/functions/src/northstar-news-feed.ts
+          - hub/functions/src/northstar-news-profile.test.ts
+          - hub/functions/src/northstar-news-profile.ts
+          - hub/functions/src/northstar-news-reader-preferences.test.ts
+          - hub/functions/src/northstar-news-station.test.ts
+          - hub/functions/src/northstar-news-station.ts
+          - hub/functions/src/northstar-news-store.ts
+          - northstar/app/news.css
+          - northstar/components/news-dashboard.fixture.tsx
+          - northstar/components/news-edition-view.tsx
+          - northstar/components/news-onboarding.tsx
+          - northstar/components/news-preferences.dom.test.tsx
+          - northstar/components/news-preferences.tsx
+          - northstar/components/news-reader-appearance.tsx
+          - northstar/components/news-reader.dom.test.tsx
+          - northstar/components/news-reader.tsx
+          - northstar/components/news-station.dom.test.tsx
+          - northstar/components/news-station.tsx
+          - northstar/components/news-story-row.tsx
+          - northstar/components/news-workspace.tsx
+          - northstar/lib/news-model.test.tsx
+          - northstar/lib/news-model.ts
+          - packages/contracts/src/northstar-news.ts
+    workTimestamps:
+      - 2026-12-03T14:44:38Z
+    workAdditions: 936
+    workDeletions: 421
+    workFiles:
+      - hub/functions/src/northstar-claude-ask.test.ts
+      - hub/functions/src/northstar-claude-brief.ts
+      - hub/functions/src/northstar-microsoft.ts
+      - hub/functions/src/northstar-news-catalog.test.ts
+      - hub/functions/src/northstar-news-catalog.ts
+      - hub/functions/src/northstar-news-edition.test.ts
+      - hub/functions/src/northstar-news-edition.ts
+      - hub/functions/src/northstar-news-feed.test.ts
+      - hub/functions/src/northstar-news-feed.ts
+      - hub/functions/src/northstar-news-profile.test.ts
+      - hub/functions/src/northstar-news-profile.ts
+      - hub/functions/src/northstar-news-reader-preferences.test.ts
+      - hub/functions/src/northstar-news-station.test.ts
+      - hub/functions/src/northstar-news-station.ts
+      - hub/functions/src/northstar-news-store.ts
+      - northstar/app/news.css
+      - northstar/components/news-dashboard.fixture.tsx
+      - northstar/components/news-edition-view.tsx
+      - northstar/components/news-onboarding.tsx
+      - northstar/components/news-preferences.dom.test.tsx
+      - northstar/components/news-preferences.tsx
+      - northstar/components/news-reader-appearance.tsx
+      - northstar/components/news-reader.dom.test.tsx
+      - northstar/components/news-reader.tsx
+      - northstar/components/news-station.dom.test.tsx
+      - northstar/components/news-station.tsx
+      - northstar/components/news-story-row.tsx
+      - northstar/components/news-workspace.tsx
+      - northstar/lib/news-model.test.tsx
+      - northstar/lib/news-model.ts
+      - packages/contracts/src/northstar-news.ts
+  - title: "feat(northstar): show top stories in the News Today widget"
+    body: Show the top three stories from the latest written News edition in the Today widget. Compact shows headlines, Half
+      adds why each story matters, and Full adds excerpts. Story buttons open the selected article in the News reader.
+      Loading, error, empty, and older-edition states are handled in the widge...
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/253
+    repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    state: open
+    labels: &a1 []
+    additions: 134
+    deletions: 22
+    changedFiles: 4
+    author: myriadas-clees
+    createdAt: 2026-12-03T22:51:32Z
+    updatedAt: 2026-12-03T22:55:26Z
+    closedAt: null
+    mergedAt: null
+    workCommits: &a2
+      - &a12
+        sha: 0ea69ca7bce8883e4c78750206e186d83cb284c8
+        message: "feat(northstar): show top stories in the News Today widget"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/0ea69ca7bce8883e4c78750206e186d83cb284c8
+        authoredAt: 2026-12-03T22:51:21Z
+        additions: 134
+        deletions: 22
+        filesChanged: 4
+        files:
+          - northstar/app/news.css
+          - northstar/components/news-today-widget.dom.test.tsx
+          - northstar/components/news-today-widget.tsx
+          - northstar/components/northstar-dashboard.tsx
+    workTimestamps: &a3
+      - 2026-12-03T22:51:21Z
+    workAdditions: 134
+    workDeletions: 22
+    workFiles: &a4
+      - northstar/app/news.css
+      - northstar/components/news-today-widget.dom.test.tsx
+      - northstar/components/news-today-widget.tsx
+      - northstar/components/northstar-dashboard.tsx
+  - title: "feat(northstar): News model setting, saved with Chat and Brief choices to the account"
+    body: >-
+      - Settings → Default models gets a **News** row (model + thinking level) used for News editions and the station's
+      "in your own words" interpreter. It follows Chat until changed.
+
+      - Chat, Brief and News model choices now save to the advisor's account (`GET`/`PUT /api/northstar/model-settings`,
+      `modelP...
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/250
+    repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    state: merged
+    labels: []
+    additions: 664
+    deletions: 66
+    changedFiles: 17
+    author: myriadas-clees
+    createdAt: 2026-12-03T13:39:08Z
+    updatedAt: 2026-12-03T14:44:03Z
+    closedAt: 2026-12-03T14:44:02Z
+    mergedAt: 2026-12-03T14:44:02Z
+    workCommits:
+      - &a8
+        sha: 096321ac448f0fffbb9325a749e6b00d2d734735
+        message: "feat(northstar): News model setting, saved with Chat and Brief choices to the account"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/096321ac448f0fffbb9325a749e6b00d2d734735
+        authoredAt: 2026-12-03T13:38:59Z
+        additions: 556
+        deletions: 32
+        filesChanged: 17
+        files:
+          - docs/northstar-news.md
+          - hub/functions/src/index.ts
+          - hub/functions/src/northstar-chat-history.ts
+          - hub/functions/src/northstar-conversations.test.ts
+          - hub/functions/src/northstar-conversations.ts
+          - hub/functions/src/northstar-model-preferences.test.ts
+          - hub/functions/src/northstar-model-preferences.ts
+          - hub/functions/src/northstar-news-edition.ts
+          - northstar/components/news-dashboard.dom.test.ts
+          - northstar/components/news-dashboard.fixture.tsx
+          - northstar/components/news-workspace.tsx
+          - northstar/components/northstar-dashboard.tsx
+          - northstar/components/settings-workspace.dom.test.tsx
+          - northstar/components/settings-workspace.tsx
+          - northstar/lib/model-settings.ts
+          - northstar/lib/settings-preferences.test.ts
+          - northstar/lib/settings-preferences.ts
+      - &a9
+        sha: 46e26e4ee8bd6a511894117be0c0e003c5d573c0
+        message: "fix(northstar): keep a newer model pick over an older pending one when storage is full"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/46e26e4ee8bd6a511894117be0c0e003c5d573c0
+        authoredAt: 2026-12-03T13:52:00Z
+        additions: 43
+        deletions: 17
+        filesChanged: 4
+        files:
+          - northstar/components/news-dashboard.dom.test.ts
+          - northstar/components/news-dashboard.fixture.tsx
+          - northstar/components/northstar-dashboard.tsx
+          - northstar/lib/model-settings.ts
+      - &a10
+        sha: 908712ad8579d3080987077ea2551f837460d85f
+        message: "fix(northstar): keep held model choices over stale device storage on every read"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/908712ad8579d3080987077ea2551f837460d85f
+        authoredAt: 2026-12-03T14:03:32Z
+        additions: 65
+        deletions: 17
+        filesChanged: 4
+        files:
+          - northstar/components/news-dashboard.dom.test.ts
+          - northstar/components/news-dashboard.fixture.tsx
+          - northstar/components/northstar-dashboard.tsx
+          - northstar/lib/settings-preferences.ts
+    workTimestamps:
+      - 2026-12-03T13:38:59Z
+      - 2026-12-03T13:52:00Z
+      - 2026-12-03T14:03:32Z
+    workAdditions: 664
+    workDeletions: 66
+    workFiles:
+      - docs/northstar-news.md
+      - hub/functions/src/index.ts
+      - hub/functions/src/northstar-chat-history.ts
+      - hub/functions/src/northstar-conversations.test.ts
+      - hub/functions/src/northstar-conversations.ts
+      - hub/functions/src/northstar-model-preferences.test.ts
+      - hub/functions/src/northstar-model-preferences.ts
+      - hub/functions/src/northstar-news-edition.ts
+      - northstar/components/news-dashboard.dom.test.ts
+      - northstar/components/news-dashboard.fixture.tsx
+      - northstar/components/news-workspace.tsx
+      - northstar/components/northstar-dashboard.tsx
+      - northstar/components/settings-workspace.dom.test.tsx
+      - northstar/components/settings-workspace.tsx
+      - northstar/lib/model-settings.ts
+      - northstar/lib/settings-preferences.test.ts
+      - northstar/lib/settings-preferences.ts
+  - title: "feat(pricing): let Pricing users save through the wizard and keep read_only users read-only"
+    body: |-
+      Layer 5 of 7 in the Thursday release stack, on top of #230. Merge bottom-up.
+
+      Ports Myriad-Advisor-Solutions/myriadas-apps#319 and changes Pricing authorization to match it.
+
+      ## Authorization
+
+      - Server: the wizard Function requires the Pricing role instead of admin. Any Pricing request other than `G...
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/237
+    repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    state: merged
+    labels: []
+    additions: 50
+    deletions: 6
+    changedFiles: 163
+    author: myriadas-clees
+    createdAt: 2026-12-01T17:26:18Z
+    updatedAt: 2026-12-03T05:41:03Z
+    closedAt: 2026-12-03T05:38:47Z
+    mergedAt: 2026-12-03T05:38:47Z
+    workCommits:
+      - &a5
+        sha: bc56d2de9a29f1b4a111e2787cd4979b86bd6f02
+        message: "fix(northstar): keep @news context on quick-chat follow-ups"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/bc56d2de9a29f1b4a111e2787cd4979b86bd6f02
+        authoredAt: 2026-12-03T05:14:58Z
+        additions: 28
+        deletions: 3
+        filesChanged: 3
+        files:
+          - northstar/components/news-dashboard.dom.test.ts
+          - northstar/components/news-dashboard.fixture.tsx
+          - northstar/components/northstar-dashboard.tsx
+      - &a6
+        sha: ffee35986b1546171145a6557b7c558dd6e60546
+        message: "fix(northstar): restore News context on follow-ups in reloaded chats"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/ffee35986b1546171145a6557b7c558dd6e60546
+        authoredAt: 2026-12-03T05:29:50Z
+        additions: 22
+        deletions: 3
+        filesChanged: 2
+        files:
+          - northstar/components/ask-northstar-workspace.test.tsx
+          - northstar/components/ask-northstar-workspace.tsx
+    workTimestamps:
+      - 2026-12-03T05:14:58Z
+      - 2026-12-03T05:29:50Z
+    workAdditions: 50
+    workDeletions: 6
+    workFiles:
+      - northstar/components/ask-northstar-workspace.test.tsx
+      - northstar/components/ask-northstar-workspace.tsx
+      - northstar/components/news-dashboard.dom.test.ts
+      - northstar/components/news-dashboard.fixture.tsx
+      - northstar/components/northstar-dashboard.tsx
+prsInProgress:
+  - title: "feat(northstar): show top stories in the News Today widget"
+    body: Show the top three stories from the latest written News edition in the Today widget. Compact shows headlines, Half
+      adds why each story matters, and Full adds excerpts. Story buttons open the selected article in the News reader.
+      Loading, error, empty, and older-edition states are handled in the widge...
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/253
+    repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    state: open
+    labels: *a1
+    additions: 134
+    deletions: 22
+    changedFiles: 4
+    author: myriadas-clees
+    createdAt: 2026-12-03T22:51:32Z
+    updatedAt: 2026-12-03T22:55:26Z
+    closedAt: null
+    mergedAt: null
+    workCommits: *a2
+    workTimestamps: *a3
+    workAdditions: 134
+    workDeletions: 22
+    workFiles: *a4
+issues: []
+events: []
+commitMessages:
+  - repo: Myriad-Advisor-Solutions/ohcpwm-apps
+    messages:
+      - "fix(northstar): keep @news context on quick-chat follow-ups"
+      - "fix(northstar): restore News context on follow-ups in reloaded chats"
+      - "feat: Northstar news, voice typing and Calendly preview; pricing access tests and CI tooling (#237, #238, #239,
+        #243, #231, #240, #241, #242, #244, #246)"
+      - "fix(northstar): drop the red note while voice typing loads for the first time"
+      - "feat(northstar): News model setting, saved with Chat and Brief choices to the account"
+      - "fix(northstar): keep a newer model pick over an older pending one when storage is full"
+      - "fix(northstar): keep held model choices over stale device storage on every read"
+      - "feat(northstar): News model setting, saved with Chat and Brief choices to the account (#250)"
+      - "fix(northstar): drop the red note while voice typing loads for the first time (#249)"
+      - "feat(northstar): broad News topics, custom topics, and a news-writer prompt with Markdown articles"
+      - "feat(northstar): broad News topics, custom topics, and a news-writer prompt with Markdown articles (#252)"
+      - "feat(northstar): show top stories in the News Today widget"
+    commits:
+      - *a5
+      - *a6
+      - sha: f3f5e51e418ca96430f65462a0c0f1acaf719f5e
+        message: "feat: Northstar news, voice typing and Calendly preview; pricing access tests and CI tooling (#237, #238,
+          #239, #243, #231, #240, #241, #242, #244, #246)"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/f3f5e51e418ca96430f65462a0c0f1acaf719f5e
+        authoredAt: 2026-12-03T05:38:46Z
+        additions: 17444
+        deletions: 431
+        filesChanged: 163
+        files:
+          - .env.example
+          - .github/.betterleaksignore
+          - .github/workflows/verify.yml
+          - .gitignore
+          - README.md
+          - bun.lock
+          - docs/advisor-pricing-architecture.md
+          - docs/northstar-local-model.md
+          - docs/northstar-news.md
+          - docs/pricing-architecture.md
+          - docs/pricing-dashboard-contract.md
+          - docs/swa-group-managed-access.md
+          - hub/functions/local.settings.json.example
+          - hub/functions/package.json
+          - hub/functions/src/fixtures/northstar-news-entities.json
+          - hub/functions/src/index.ts
+          - hub/functions/src/northstar-calendly.test.ts
+          - hub/functions/src/northstar-calendly.ts
+          - hub/functions/src/northstar-claude-ask.test.ts
+          - hub/functions/src/northstar-claude-brief.ts
+          - hub/functions/src/northstar-consultation.test.ts
+          - hub/functions/src/northstar-consultation.ts
+          - hub/functions/src/northstar-conversations.ts
+          - hub/functions/src/northstar-local-model.test.ts
+          - hub/functions/src/northstar-local-model.ts
+          - hub/functions/src/northstar-local-store.ts
+          - hub/functions/src/northstar-microsoft.test.ts
+          - hub/functions/src/northstar-microsoft.ts
+          - hub/functions/src/northstar-news-ask.ts
+          - hub/functions/src/northstar-news-catalog.test.ts
+          - hub/functions/src/northstar-news-catalog.ts
+          - hub/functions/src/northstar-news-edition.test.ts
+          - hub/functions/src/northstar-news-edition.ts
+          - hub/functions/src/northstar-news-evidence.ts
+          - hub/functions/src/northstar-news-feed.test.ts
+          - hub/functions/src/northstar-news-feed.ts
+          - hub/functions/src/northstar-news-fetch.ts
+          - hub/functions/src/northstar-news-id.ts
+          - hub/functions/src/northstar-news-profile.test.ts
+          - hub/functions/src/northstar-news-profile.ts
+          - hub/functions/src/northstar-news-pulse.test.ts
+          - hub/functions/src/northstar-news-pulse.ts
+          - hub/functions/src/northstar-news-reader-preferences.test.ts
+          - hub/functions/src/northstar-news-reader-preferences.ts
+          - hub/functions/src/northstar-news-station.test.ts
+          - hub/functions/src/northstar-news-station.ts
+          - hub/functions/src/northstar-news-store.ts
+          - hub/functions/src/northstar-news-text.test.ts
+          - hub/functions/src/northstar-news-text.ts
+          - hub/functions/src/roles.test.ts
+          - hub/functions/src/roles.ts
+          - hub/staticwebapp.config.json
+          - northstar/.gitignore
+          - northstar/SPEECH-MODEL.md
+          - northstar/app/globals.css
+          - northstar/app/layout.tsx
+          - northstar/app/news.css
+          - northstar/bunfig.toml
+          - northstar/components/answer-markdown.tsx
+          - northstar/components/ask-northstar-workspace.dom.test.tsx
+          - northstar/components/ask-northstar-workspace.test.tsx
+          - northstar/components/ask-northstar-workspace.tsx
+          - northstar/components/claude-manage-dialog.tsx
+          - northstar/components/command-mark.tsx
+          - northstar/components/composer-voice.tsx
+          - northstar/components/news-dashboard.dom.test.ts
+          - northstar/components/news-dashboard.fixture.tsx
+          - northstar/components/news-edition-view.tsx
+          - northstar/components/news-feedback.dom.test.tsx
+          - northstar/components/news-feedback.tsx
+          - northstar/components/news-market-pulse.tsx
+          - northstar/components/news-onboarding.tsx
+          - northstar/components/news-preferences.tsx
+          - northstar/components/news-reader-appearance.tsx
+          - northstar/components/news-reader.dom.test.tsx
+          - northstar/components/news-reader.tsx
+          - northstar/components/news-station.dom.test.tsx
+          - northstar/components/news-station.tsx
+          - northstar/components/news-story-row.tsx
+          - northstar/components/news-today-widget.dom.test.tsx
+          - northstar/components/news-today-widget.tsx
+          - northstar/components/news-workspace.tsx
+          - northstar/components/northstar-dashboard-calendly.dom.test.ts
+          - northstar/components/northstar-dashboard-calendly.fixture.tsx
+          - northstar/components/northstar-dashboard-instructions.fixture.tsx
+          - northstar/components/northstar-dashboard.tsx
+          - northstar/components/northstar-local-model.dom.test.ts
+          - northstar/components/northstar-local-model.fixture.tsx
+          - northstar/components/northstar-recovery.dom.test.ts
+          - northstar/components/northstar-recovery.fixture.tsx
+          - northstar/components/northstar-stability.dom.test.ts
+          - northstar/components/northstar-stability.fixture.tsx
+          - northstar/components/quick-chat.dom.test.tsx
+          - northstar/components/quick-chat.tsx
+          - northstar/components/selection-popover.dom.test.tsx
+          - northstar/components/selection-popover.tsx
+          - northstar/components/settings-workspace.dom.test.tsx
+          - northstar/components/settings-workspace.tsx
+          - northstar/components/streaming-markdown.dom.test.tsx
+          - northstar/components/streaming-markdown.tsx
+          - northstar/components/today-widget-grid.dom.test.tsx
+          - northstar/components/today-widget-grid.tsx
+          - northstar/components/tools-workspace.test.tsx
+          - northstar/components/tools-workspace.tsx
+          - northstar/lib/ask-providers.test.ts
+          - northstar/lib/ask-providers.ts
+          - northstar/lib/ask-turns.ts
+          - northstar/lib/at-commands.test.ts
+          - northstar/lib/at-commands.ts
+          - northstar/lib/background-briefs.ts
+          - northstar/lib/calendly-connection.test.ts
+          - northstar/lib/calendly-connection.ts
+          - northstar/lib/chat-history.ts
+          - northstar/lib/news-api.ts
+          - northstar/lib/news-dates.test.tsx
+          - northstar/lib/news-model.test.tsx
+          - northstar/lib/news-model.ts
+          - northstar/lib/news-read-aloud.ts
+          - northstar/lib/news-reader-prefs.test.ts
+          - northstar/lib/news-reader-prefs.ts
+          - northstar/lib/northstar-location.test.ts
+          - northstar/lib/northstar-location.ts
+          - northstar/lib/quick-chat.ts
+          - northstar/lib/settings-deeplink.ts
+          - northstar/lib/speech-model.test.ts
+          - northstar/lib/speech-model.ts
+          - northstar/lib/speech-model.worker.ts
+          - northstar/lib/today-layout.test.ts
+          - northstar/lib/today-layout.ts
+          - northstar/lib/use-reader-preferences.ts
+          - northstar/next-env.d.ts
+          - northstar/next.config.ts
+          - northstar/package.json
+          - northstar/public/integrations/SOURCES.md
+          - northstar/public/integrations/calendly.svg
+          - northstar/public/integrations/slack.png
+          - northstar/scripts/prepare-speech-assets.ts
+          - packages/contracts/package.json
+          - packages/contracts/src/auth.ts
+          - packages/contracts/src/northstar-commands.test.ts
+          - packages/contracts/src/northstar-commands.ts
+          - packages/contracts/src/northstar-news.ts
+          - packages/ui/package.json
+          - packages/ui/src/voice-typing/dictation-engine.test.ts
+          - packages/ui/src/voice-typing/dictation-engine.ts
+          - packages/ui/src/voice-typing/dictation-text.test.ts
+          - packages/ui/src/voice-typing/dictation-text.ts
+          - packages/ui/src/voice-typing/dictation.test.ts
+          - packages/ui/src/voice-typing/dictation.ts
+          - packages/ui/src/voice-typing/index.ts
+          - packages/ui/src/voice-typing/use-voice-typing.ts
+          - pricing/functions/src/index.ts
+          - pricing/src/components/__tests__/pricing-page-clients.test.tsx
+          - pricing/src/components/dashboard-page-client.tsx
+          - pricing/src/components/dashboard-recruits-panel.tsx
+          - pricing/src/components/new-recruit-page-client.tsx
+          - pricing/src/components/pricing-app-shell.tsx
+          - pricing/src/components/pricing-static-pages.tsx
+          - pricing/src/components/recruits-page-client.tsx
+          - pricing/src/lib/__tests__/pricing-functions-access.test.ts
+          - pricing/src/lib/pricing-api-client.ts
+          - scripts/ci-tooling.test.ts
+          - scripts/dev-pricing-api.ts
+      - *a7
+      - *a8
+      - *a9
+      - *a10
+      - sha: 536da9590ef9d996fbe8d6d703d5503a68360ecf
+        message: "feat(northstar): News model setting, saved with Chat and Brief choices to the account (#250)"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/536da9590ef9d996fbe8d6d703d5503a68360ecf
+        authoredAt: 2026-12-03T14:43:59Z
+        additions: 631
+        deletions: 33
+        filesChanged: 17
+        files:
+          - docs/northstar-news.md
+          - hub/functions/src/index.ts
+          - hub/functions/src/northstar-chat-history.ts
+          - hub/functions/src/northstar-conversations.test.ts
+          - hub/functions/src/northstar-conversations.ts
+          - hub/functions/src/northstar-model-preferences.test.ts
+          - hub/functions/src/northstar-model-preferences.ts
+          - hub/functions/src/northstar-news-edition.ts
+          - northstar/components/news-dashboard.dom.test.ts
+          - northstar/components/news-dashboard.fixture.tsx
+          - northstar/components/news-workspace.tsx
+          - northstar/components/northstar-dashboard.tsx
+          - northstar/components/settings-workspace.dom.test.tsx
+          - northstar/components/settings-workspace.tsx
+          - northstar/lib/model-settings.ts
+          - northstar/lib/settings-preferences.test.ts
+          - northstar/lib/settings-preferences.ts
+      - sha: 82a3abe188b8145cced0db6bab57948f309a7604
+        message: "fix(northstar): drop the red note while voice typing loads for the first time (#249)"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/82a3abe188b8145cced0db6bab57948f309a7604
+        authoredAt: 2026-12-03T14:43:59Z
+        additions: 18
+        deletions: 40
+        filesChanged: 3
+        files:
+          - northstar/SPEECH-MODEL.md
+          - northstar/components/ask-northstar-workspace.dom.test.tsx
+          - northstar/components/composer-voice.tsx
+      - *a11
+      - sha: c60bd982529ac5e86ce802990f91d6c56c87ca54
+        message: "feat(northstar): broad News topics, custom topics, and a news-writer prompt with Markdown articles (#252)"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/c60bd982529ac5e86ce802990f91d6c56c87ca54
+        authoredAt: 2026-12-03T14:59:32Z
+        additions: 936
+        deletions: 421
+        filesChanged: 31
+        files:
+          - hub/functions/src/northstar-claude-ask.test.ts
+          - hub/functions/src/northstar-claude-brief.ts
+          - hub/functions/src/northstar-microsoft.ts
+          - hub/functions/src/northstar-news-catalog.test.ts
+          - hub/functions/src/northstar-news-catalog.ts
+          - hub/functions/src/northstar-news-edition.test.ts
+          - hub/functions/src/northstar-news-edition.ts
+          - hub/functions/src/northstar-news-feed.test.ts
+          - hub/functions/src/northstar-news-feed.ts
+          - hub/functions/src/northstar-news-profile.test.ts
+          - hub/functions/src/northstar-news-profile.ts
+          - hub/functions/src/northstar-news-reader-preferences.test.ts
+          - hub/functions/src/northstar-news-station.test.ts
+          - hub/functions/src/northstar-news-station.ts
+          - hub/functions/src/northstar-news-store.ts
+          - northstar/app/news.css
+          - northstar/components/news-dashboard.fixture.tsx
+          - northstar/components/news-edition-view.tsx
+          - northstar/components/news-onboarding.tsx
+          - northstar/components/news-preferences.dom.test.tsx
+          - northstar/components/news-preferences.tsx
+          - northstar/components/news-reader-appearance.tsx
+          - northstar/components/news-reader.dom.test.tsx
+          - northstar/components/news-reader.tsx
+          - northstar/components/news-station.dom.test.tsx
+          - northstar/components/news-station.tsx
+          - northstar/components/news-story-row.tsx
+          - northstar/components/news-workspace.tsx
+          - northstar/lib/news-model.test.tsx
+          - northstar/lib/news-model.ts
+          - packages/contracts/src/northstar-news.ts
+      - *a12
+releases: []
+externalContributions: []
+codeReviews:
+  - repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    prNumber: 252
+    prTitle: "feat(northstar): broad News topics, custom topics, and Markdown articles from a news-writer prompt"
+    prUrl: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/252
+    state: commented
+    submittedAt: 2026-12-03T14:59:22Z
+    body: null
+  - repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    prNumber: 252
+    prTitle: "feat(northstar): broad News topics, custom topics, and Markdown articles from a news-writer prompt"
+    prUrl: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/252
+    state: commented
+    submittedAt: 2026-12-03T14:59:23Z
+    body: null
+  - repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    prNumber: 250
+    prTitle: "feat(northstar): News model setting, saved with Chat and Brief choices to the account"
+    prUrl: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/250
+    state: commented
+    submittedAt: 2026-12-03T13:52:11Z
+    body: null
+  - repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    prNumber: 250
+    prTitle: "feat(northstar): News model setting, saved with Chat and Brief choices to the account"
+    prUrl: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/250
+    state: commented
+    submittedAt: 2026-12-03T14:03:46Z
+    body: null
+  - repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    prNumber: 237
+    prTitle: "feat(pricing): let Pricing users save through the wizard and keep read_only users read-only"
+    prUrl: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/237
+    state: commented
+    submittedAt: 2026-12-03T05:15:08Z
+    body: null
+  - repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    prNumber: 237
+    prTitle: "feat(pricing): let Pricing users save through the wizard and keep read_only users read-only"
+    prUrl: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/237
+    state: commented
+    submittedAt: 2026-12-03T05:29:56Z
+    body: null
+reviewComments:
+  - repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    prNumber: 252
+    prUrl: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/252
+    prTitle: "feat(northstar): broad News topics, custom topics, and Markdown articles from a news-writer prompt"
+    prLabels: []
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/252#discussion_r4786609204
+    body: "[from Codex]: Not fixing in this PR. News reached production this morning, so almost no saved profiles have
+      free-text focus written before the 32-character custom-topic limit. A long phrase is only shortened if one of
+      those readers saves Preferences. We'll revisit if it shows up."
+    path: northstar/lib/news-model.ts
+    createdAt: 2026-12-03T14:59:21Z
+  - repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    prNumber: 252
+    prUrl: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/252
+    prTitle: "feat(northstar): broad News topics, custom topics, and Markdown articles from a news-writer prompt"
+    prLabels: []
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/252#discussion_r4786609655
+    body: "[from Codex]: Not fixing in this PR. It needs a by-topic edition already generated today under an old pinned
+      topic id. News reached production this morning, and the effect ends with today's edition, since tomorrow's is
+      written under the new ids."
+    path: hub/functions/src/northstar-news-store.ts
+    createdAt: 2026-12-03T14:59:23Z
+  - repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    prNumber: 250
+    prUrl: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/250
+    prTitle: "feat(northstar): News model setting, saved with Chat and Brief choices to the account"
+    prLabels: []
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/250#discussion_r4785681079
+    body: "[from Codex]: Choices the device cannot store are now held in memory and replace the older stored pending copy,
+      so saves and retries send the newest pick; the one-time migration upload is passed separately and ranks below
+      waiting and new choices. Regression scenario news-model-storage-full failed be..."
+    path: northstar/lib/model-settings.ts
+    createdAt: 2026-12-03T13:52:11Z
+  - repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    prNumber: 250
+    prUrl: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/250
+    prTitle: "feat(northstar): News model setting, saved with Chat and Brief choices to the account"
+    prLabels: []
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/250#discussion_r4785841608
+    body: "[from Codex]: Every device-settings read now overlays the signed-in owner's in-memory model choices
+      (account-loaded and unsaved picks, for Chat/Brief/News and efforts), not only inside the read-failure catch;
+      changes from other tabs are adopted into memory first. Regression scenario news-model-stora..."
+    path: northstar/components/northstar-dashboard.tsx
+    createdAt: 2026-12-03T14:03:46Z
+  - repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    prNumber: 237
+    prUrl: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/237
+    prTitle: "feat(pricing): let Pricing users save through the wizard and keep read_only users read-only"
+    prLabels: []
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/237#discussion_r4780226056
+    body: "[from Codex]: Quick chat now distinguishes no chip from a removed chip. Without a chip, a follow-up carries the
+      conversation's News context (e.g. a typed `@news` turn's feed), and only the send right after \"Stop using this
+      story\" drops it. Added the `quick-chat-at-news` regression scenario. bc56d2de"
+    path: northstar/components/northstar-dashboard.tsx
+    createdAt: 2026-12-03T05:15:08Z
+  - repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    prNumber: 237
+    prUrl: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/237
+    prTitle: "feat(pricing): let Pricing users save through the wizard and keep read_only users read-only"
+    prLabels: []
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/237#discussion_r4780323877
+    body: "[from Codex]: Follow-ups in a continued chat now restore the News attachment from the latest saved answer's
+      `news` provenance (`savedNewsContext`) when no in-memory request carries it, so reloaded chats keep the stories,
+      internal-use label and inert links. Regression test added. Commit ffee3598."
+    path: northstar/components/northstar-dashboard.tsx
+    createdAt: 2026-12-03T05:29:56Z
+aiReviews:
+  codex:
+    prsReviewed: 4
+    comments: 7
+    reviews: 6
+    fixed: 0
+  cursor:
+    prsReviewed: 0
+    comments: 0
+    reviews: 0
+    fixed: 0
+  prsReviewed: 4
+  comments: 7
+  reviews: 6
+  fixed: 0
+hoursInputs:
+  timestamps:
+    - 2026-12-03T05:14:58Z
+    - 2026-12-03T05:29:50Z
+    - 2026-12-03T05:38:46Z
+    - 2026-12-03T13:35:02Z
+    - 2026-12-03T13:38:59Z
+    - 2026-12-03T13:52:00Z
+    - 2026-12-03T14:03:32Z
+    - 2026-12-03T14:43:59Z
+    - 2026-12-03T14:43:59Z
+    - 2026-12-03T14:44:38Z
+    - 2026-12-03T14:59:32Z
+    - 2026-12-03T22:51:21Z
+    - 2026-12-03T13:35:13Z
+    - 2026-12-03T14:44:01Z
+    - 2026-12-03T13:35:02Z
+    - 2026-12-03T14:49:28Z
+    - 2026-12-03T14:59:33Z
+    - 2026-12-03T14:44:38Z
+    - 2026-12-03T22:51:32Z
+    - 2026-12-03T22:51:21Z
+    - 2026-12-03T13:39:08Z
+    - 2026-12-03T14:44:02Z
+    - 2026-12-03T13:38:59Z
+    - 2026-12-03T13:52:00Z
+    - 2026-12-03T14:03:32Z
+    - 2026-12-03T05:38:47Z
+    - 2026-12-03T05:14:58Z
+    - 2026-12-03T05:29:50Z
+    - 2026-12-03T14:59:22Z
+    - 2026-12-03T14:59:23Z
+    - 2026-12-03T13:52:11Z
+    - 2026-12-03T14:03:46Z
+    - 2026-12-03T05:15:08Z
+    - 2026-12-03T05:29:56Z
+    - 2026-12-03T14:59:21Z
+    - 2026-12-03T14:59:23Z
+    - 2026-12-03T13:52:11Z
+    - 2026-12-03T14:03:46Z
+    - 2026-12-03T05:15:08Z
+    - 2026-12-03T05:29:56Z
+  volume:
+    pullRequests:
+      - additions: 18
+        deletions: 40
+        state: merged
+        dailyWork: true
+        filesChanged: 3
+        testFilesChanged: 1
+        commitCount: 1
+      - additions: 936
+        deletions: 421
+        state: merged
+        dailyWork: true
+        filesChanged: 31
+        testFilesChanged: 11
+        commitCount: 1
+      - additions: 134
+        deletions: 22
+        state: open
+        dailyWork: true
+        filesChanged: 4
+        testFilesChanged: 1
+        commitCount: 1
+      - additions: 664
+        deletions: 66
+        state: merged
+        dailyWork: true
+        filesChanged: 17
+        testFilesChanged: 5
+        commitCount: 3
+      - additions: 50
+        deletions: 6
+        state: merged
+        dailyWork: true
+        filesChanged: 5
+        testFilesChanged: 2
+        commitCount: 2
+    reviewCount: 6
+    reviewCommentCount: 6
+    commitCount: 4
+    commitAdditions: 19029
+    commitDeletions: 925
+    commitStatsCount: 4
+    commitUnits:
+      - additions: 17444
+        deletions: 431
+        commitCount: 1
+        hasStats: true
+        filesChanged: 163
+      - additions: 1585
+        deletions: 494
+        commitCount: 3
+        hasStats: true
+        filesChanged: 51
+  options:
+    gapMinutes: 90
+    maxSessionHours: 6
+    minimumHours: 8
+hoursEstimate:
+  version: "2.3"
+  hours: 35.6
+  sessions: 3
+  sessionHours: 2.4
+  volumeHours: 70.3
+  compressedVolumeHours: 35.6
+  gapMinutes: 90
+  maxSessionHours: 6
+  note: "Estimated work delivered (manual engineering effort): a modeled estimate of the time one engineer would need to
+    deliver the same changes without AI assistance, based on PR scope, reviews, and commits. It is not actual hours
+    worked or measured time saved. Very busy days count with diminishing returns."
+stakeholderSummary: ""
