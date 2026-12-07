@@ -1,0 +1,2023 @@
+username: myriadas-clees
+avatarUrl: https://avatars.githubusercontent.com/u/293971366?v=4
+profile:
+  name: Carleton "CJ" Lees
+  bio: ""
+  company: null
+  location: null
+  followers: 0
+  following: 0
+  publicRepos: 1
+dateRange:
+  from: 2026-12-04
+  to: 2026-12-04
+stats:
+  totalCommits: 31
+  totalAdditions: 2317
+  totalDeletions: 1154
+  prsOpened: 6
+  prsMerged: 0
+  prsInProgress: 20
+  prsReviewed: 0
+  reviewComments: 0
+  issuesOpened: 0
+  issuesClosed: 0
+  estimatedHours: 39.1
+dailyCommits:
+  - date: 2026-12-04
+    count: 31
+repositories:
+  - name: Myriad-Advisor-Solutions/ohcpwm-apps
+    commits: 16
+    prsOpened: 3
+    prsMerged: 0
+    issuesOpened: 0
+    issuesClosed: 0
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps
+  - name: Myriad-Advisor-Solutions/myriadas-apps
+    commits: 15
+    prsOpened: 3
+    prsMerged: 0
+    issuesOpened: 0
+    issuesClosed: 0
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps
+pullRequests:
+  - title: "feat(compass): add browser-based voice typing to Ask"
+    body: >-
+      ## Why
+
+
+      Advisors dictate long, multi-part questions in Ask. Compass had no voice input, so they typed on phones or used OS
+      dictation that streams audio to a third party. Northstar already ships on-device Parakeet voice typing; this
+      brings the same behavior and UX to Compass without audio leaving the...
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/338
+    repository: Myriad-Advisor-Solutions/myriadas-apps
+    state: open
+    labels: &a1
+      - documentation
+      - "app: hub"
+      - platform
+      - "app: compass"
+    additions: 0
+    deletions: 0
+    changedFiles: 22
+    author: myriadas-clees
+    createdAt: 2026-12-04T18:57:43Z
+    updatedAt: 2026-12-04T18:57:56Z
+    closedAt: null
+    mergedAt: null
+    workCommits: &a2 []
+    workTimestamps: &a3 []
+    workAdditions: 0
+    workDeletions: 0
+    workFiles: &a4 []
+  - title: "fix(proforma): update FiNet costs to 2027 pricing"
+    body: >-
+      ## Why
+
+
+      Proforma’s new-model defaults used the previous $500 monthly FiNet affiliation rate, while the supplied 2027
+      Licensee Pricing Schedule sets it at $690 per financial advisor. The workbook also omitted the Schedule B split
+      above $2.5 billion.
+
+
+      ## What changed
+
+
+      - Set the FiNet affiliation defau...
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/339
+    repository: Myriad-Advisor-Solutions/myriadas-apps
+    state: open
+    labels: &a5
+      - documentation
+      - "app: proforma"
+      - platform
+    additions: 73
+    deletions: 45
+    changedFiles: 12
+    author: myriadas-clees
+    createdAt: 2026-12-04T19:07:56Z
+    updatedAt: 2026-12-04T19:22:57Z
+    closedAt: null
+    mergedAt: null
+    workCommits: &a6
+      - &a37
+        sha: 72c25b71f4f2828d71ef0119b361cf8e7117bb47
+        message: "fix(proforma): update FiNet costs to 2027 pricing"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/72c25b71f4f2828d71ef0119b361cf8e7117bb47
+        authoredAt: 2026-12-04T19:07:46Z
+        additions: 73
+        deletions: 45
+        filesChanged: 12
+        files:
+          - packages/contracts/src/proforma-model/calculation.ts
+          - packages/contracts/src/proforma.test.ts
+          - packages/contracts/src/proforma.ts
+          - proforma/docs/client-reference-alignment.md
+          - proforma/src/components/__tests__/new-recruit-wizard.test.tsx
+          - proforma/src/components/excel-sheet/__tests__/workstation-sheet-defs.test.ts
+          - proforma/src/components/hybrid-fee-editor.tsx
+          - proforma/src/components/scenario-model-tab.tsx
+          - proforma/src/lib/__tests__/calculation.test.ts
+          - proforma/src/lib/__tests__/report.test.ts
+          - proforma/src/lib/__tests__/setup-projection.test.ts
+          - proforma/src/lib/report/excel.ts
+    workTimestamps: &a7
+      - 2026-12-04T19:07:46Z
+    workAdditions: 73
+    workDeletions: 45
+    workFiles: &a8
+      - packages/contracts/src/proforma-model/calculation.ts
+      - packages/contracts/src/proforma.test.ts
+      - packages/contracts/src/proforma.ts
+      - proforma/docs/client-reference-alignment.md
+      - proforma/src/components/__tests__/new-recruit-wizard.test.tsx
+      - proforma/src/components/excel-sheet/__tests__/workstation-sheet-defs.test.ts
+      - proforma/src/components/hybrid-fee-editor.tsx
+      - proforma/src/components/scenario-model-tab.tsx
+      - proforma/src/lib/__tests__/calculation.test.ts
+      - proforma/src/lib/__tests__/report.test.ts
+      - proforma/src/lib/__tests__/setup-projection.test.ts
+      - proforma/src/lib/report/excel.ts
+  - title: "feat(ui): require an icon on every shared button"
+    body: >-
+      ## Why
+
+
+      Shared buttons and action components were shipping without visual cues, making actions harder to recognize at a
+      glance. The rule existed in agent guidance but was not enforced by tooling.
+
+
+      ## What changed
+
+
+      - Added a TypeScript check for icons on shared buttons and action components, with a d...
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/340
+    repository: Myriad-Advisor-Solutions/myriadas-apps
+    state: open
+    labels: &a9
+      - github-automation
+      - "app: hub"
+      - "app: onboarding"
+      - "app: pto-tracker"
+      - "app: proforma"
+      - "app: valuation"
+      - platform
+      - "app: transition"
+      - "app: compass"
+    additions: 850
+    deletions: 482
+    changedFiles: 167
+    author: myriadas-clees
+    createdAt: 2026-12-04T21:33:35Z
+    updatedAt: 2026-12-04T21:47:20Z
+    closedAt: null
+    mergedAt: null
+    workCommits: &a10
+      - &a39
+        sha: 98f7b421eb87a5c96dfb7555eee5b80a2e299f60
+        message: "feat(ui): require an icon on every shared button"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/98f7b421eb87a5c96dfb7555eee5b80a2e299f60
+        authoredAt: 2026-12-04T20:04:21Z
+        additions: 850
+        deletions: 482
+        filesChanged: 167
+        files:
+          - .github/workflows/verify.yml
+          - compass/src/components/ask-compass-workspace.tsx
+          - compass/src/components/brief-effort-confirm.tsx
+          - compass/src/components/claude-manage-dialog.tsx
+          - compass/src/components/command-cards.tsx
+          - compass/src/components/compass-dashboard.tsx
+          - compass/src/components/compass-shell.tsx
+          - compass/src/components/copilot-consultation-card.tsx
+          - compass/src/components/microsoft-todo-panel.tsx
+          - compass/src/components/openai-manage-dialog.tsx
+          - compass/src/components/pdf-draft-editor.tsx
+          - compass/src/components/settings-workspace.tsx
+          - compass/src/components/today/calendar-draft-dialog.tsx
+          - compass/src/components/today/calendar.tsx
+          - compass/src/components/widget-card.tsx
+          - crm/src/components/activity.tsx
+          - crm/src/components/checklist-action.tsx
+          - crm/src/components/contact-methods.tsx
+          - crm/src/components/contact-workflows.tsx
+          - crm/src/components/crm-settings.tsx
+          - crm/src/components/crm-shell.tsx
+          - crm/src/components/csv-import-map.tsx
+          - crm/src/components/csv-import-review.tsx
+          - crm/src/components/csv-import.tsx
+          - crm/src/components/editors.tsx
+          - crm/src/components/feedback.tsx
+          - crm/src/components/home.tsx
+          - crm/src/components/inbox.tsx
+          - crm/src/components/link-dialogs.tsx
+          - crm/src/components/list-page.tsx
+          - crm/src/components/outreach-context.tsx
+          - crm/src/components/pickers.tsx
+          - crm/src/components/record-parts.tsx
+          - crm/src/components/record-tasks.tsx
+          - crm/src/components/task-board.tsx
+          - crm/src/components/task-calendar.tsx
+          - crm/src/components/task-checklist.tsx
+          - crm/src/components/task-priorities.tsx
+          - crm/src/components/task-templates.tsx
+          - crm/src/components/task-toolbar.tsx
+          - crm/src/components/tasks.tsx
+          - crm/src/components/timeline.tsx
+          - crm/src/components/ui/fields.tsx
+          - crm/src/components/ui/layout.tsx
+          - crm/src/components/ui/list-pager.tsx
+          - crm/src/components/workflow-diagram.tsx
+          - crm/src/components/workflow-editing.tsx
+          - hub/app/403/page.tsx
+          - hub/app/error.tsx
+          - hub/app/login/page.tsx
+          - hub/components/HubAuthNotice.tsx
+          - hub/components/HubInstallLibrary.tsx
+          - hub/components/HubSettingsPage.tsx
+          - hub/components/LandingPage.tsx
+          - hub/components/admin/AdminPage.tsx
+          - hub/components/admin/CompaniesPanel.tsx
+          - hub/components/admin/CompanyDrawer.tsx
+          - hub/components/admin/TransferComposer.tsx
+          - hub/components/admin/TransferRunView.tsx
+          - hub/components/admin/TransferRunsList.tsx
+          - hub/components/compliance/ComplianceEventDrawer.tsx
+          - hub/components/compliance/ComplianceEventsTable.tsx
+          - hub/components/compliance/ComplianceExportDialog.tsx
+          - hub/components/compliance/ComplianceFiltersForm.tsx
+          - hub/components/compliance/ComplianceLog.tsx
+          - hub/components/compliance/CompliancePage.tsx
+          - onboarding/apps/dashboard/app/approvals/page.tsx
+          - onboarding/apps/dashboard/app/page.tsx
+          - onboarding/apps/dashboard/app/tasks/detail/task-detail-client.tsx
+          - onboarding/apps/dashboard/app/tasks/page.tsx
+          - onboarding/apps/dashboard/app/vendors/assessment/page.tsx
+          - onboarding/apps/dashboard/app/vendors/contract/page.tsx
+          - onboarding/apps/dashboard/app/vendors/intake/page.tsx
+          - onboarding/apps/dashboard/app/vendors/page.tsx
+          - onboarding/apps/dashboard/components/create-task-button.tsx
+          - onboarding/apps/dashboard/components/dashboard-runtime-shell.tsx
+          - onboarding/apps/dashboard/components/document-picker.tsx
+          - onboarding/apps/dashboard/components/employee-selector.tsx
+          - onboarding/apps/dashboard/components/employee-start-date-form.tsx
+          - onboarding/apps/dashboard/components/filter-bar.tsx
+          - onboarding/apps/dashboard/components/operations-workspace/index.tsx
+          - onboarding/apps/dashboard/components/operations-workspace/saved-view-workbench.tsx
+          - onboarding/apps/dashboard/components/operations-workspace/task-record-panel.tsx
+          - onboarding/apps/dashboard/components/operations-workspace/universal-record-panel.tsx
+          - onboarding/apps/dashboard/components/task-actions-editor.tsx
+          - onboarding/apps/dashboard/components/task-detail-form.tsx
+          - onboarding/apps/dashboard/components/vendor-create-dialog.tsx
+          - onboarding/apps/dashboard/components/vendor-edit-dialog.tsx
+          - onboarding/apps/dashboard/components/vendor-operations.tsx
+          - onboarding/apps/dashboard/components/vendor-settings-form.tsx
+          - onboarding/apps/dashboard/components/vm/intake-decisions.tsx
+          - onboarding/apps/dashboard/components/vm/vendor-360.navigation.test.ts
+          - onboarding/apps/dashboard/components/vm/vendor-360.tsx
+          - onboarding/apps/dashboard/components/vm/vendor-record-list.tsx
+          - onboarding/apps/dashboard/components/vm/vm-shared.tsx
+          - onboarding/apps/dashboard/lib/operations-workspace/actions.ts
+          - onboarding/apps/dashboard/lib/operations-workspace/operations-workspace.test.ts
+          - onboarding/apps/dashboard/lib/operations-workspace/types.ts
+          - package.json
+          - packages/brand/src/styles.css
+          - packages/ui/src/company/components/company-access-denied.tsx
+          - packages/ui/src/confirm-dialog.tsx
+          - packages/ui/src/page-kit.tsx
+          - packages/ui/src/pager.tsx
+          - packages/ui/src/settings/install-app-settings.tsx
+          - packages/ui/src/signed-out.tsx
+          - packages/ui/src/unsaved-changes.tsx
+          - proforma/src/app/globals.css
+          - proforma/src/components/__tests__/recruit-model-shell.test.tsx
+          - proforma/src/components/archive-recruit-form.tsx
+          - proforma/src/components/assumptions-tab.tsx
+          - proforma/src/components/category-fee-table.tsx
+          - proforma/src/components/custom-expense-fields.tsx
+          - proforma/src/components/dashboard-recruits-panel.tsx
+          - proforma/src/components/delete-recruit-form.tsx
+          - proforma/src/components/delete-report-form.tsx
+          - proforma/src/components/excel-sheet/excel-input-sheet.tsx
+          - proforma/src/components/excel-sheet/workstation-sheet-defs.tsx
+          - proforma/src/components/generate-report-form.tsx
+          - proforma/src/components/new-recruit-wizard.tsx
+          - proforma/src/components/new-recruit-workbook-transfer.tsx
+          - proforma/src/components/proforma-static-pages.tsx
+          - proforma/src/components/proforma-workstation-client.tsx
+          - proforma/src/components/recruit-archive-section.tsx
+          - proforma/src/components/recruit-detail-panels.tsx
+          - proforma/src/components/recruit-form.tsx
+          - proforma/src/components/recruit-model-shell.tsx
+          - proforma/src/components/report-artifact-actions.tsx
+          - proforma/src/components/report-viewer-shell.tsx
+          - pto-tracker/src/app/admin/AdminClient.tsx
+          - pto-tracker/src/app/my/requests/MyRequestsClient.tsx
+          - pto-tracker/src/app/settings/LeaveTypeSettings.tsx
+          - pto-tracker/src/app/team/TeamClient.tsx
+          - pto-tracker/src/components/ApprovalPanel.tsx
+          - pto-tracker/src/components/LeaveCalendar.tsx
+          - pto-tracker/src/components/PtoAppShell.tsx
+          - pto-tracker/src/components/RequestForm.tsx
+          - scripts/check-action-icons.test.ts
+          - scripts/check-action-icons.ts
+          - transition/src/components/account-verification-review.tsx
+          - transition/src/components/accounts/account-detail.tsx
+          - transition/src/components/accounts/accounts-page.tsx
+          - transition/src/components/bulk-status.tsx
+          - transition/src/components/contact-enrichment-value-review.tsx
+          - transition/src/components/contact-enrichment.tsx
+          - transition/src/components/contact-methods.tsx
+          - transition/src/components/dashboard/dashboard.tsx
+          - transition/src/components/data/clear-data-button.tsx
+          - transition/src/components/data/data-page.tsx
+          - transition/src/components/diagnostic-import.tsx
+          - transition/src/components/feedback.tsx
+          - transition/src/components/households/household-overview.tsx
+          - transition/src/components/households/households-page.tsx
+          - transition/src/components/linked-changes.tsx
+          - transition/src/components/settings/settings-page.tsx
+          - transition/src/components/tour/tour-layer.tsx
+          - transition/src/components/transition-shell.tsx
+          - transition/src/components/ui/fields.tsx
+          - transition/src/components/workbook-transfers.tsx
+          - transition/src/components/workspace/shared.tsx
+          - valuation/src/app/cases/detail/case-detail-client.tsx
+          - valuation/src/app/cases/page.tsx
+          - valuation/src/app/error.tsx
+          - valuation/src/app/not-found.tsx
+          - valuation/src/app/page.tsx
+          - valuation/src/components/case-table.tsx
+          - valuation/src/components/valuation-runtime-shell.tsx
+    workTimestamps: &a11
+      - 2026-12-04T20:04:21Z
+    workAdditions: 850
+    workDeletions: 482
+    workFiles: &a12
+      - .github/workflows/verify.yml
+      - compass/src/components/ask-compass-workspace.tsx
+      - compass/src/components/brief-effort-confirm.tsx
+      - compass/src/components/claude-manage-dialog.tsx
+      - compass/src/components/command-cards.tsx
+      - compass/src/components/compass-dashboard.tsx
+      - compass/src/components/compass-shell.tsx
+      - compass/src/components/copilot-consultation-card.tsx
+      - compass/src/components/microsoft-todo-panel.tsx
+      - compass/src/components/openai-manage-dialog.tsx
+      - compass/src/components/pdf-draft-editor.tsx
+      - compass/src/components/settings-workspace.tsx
+      - compass/src/components/today/calendar-draft-dialog.tsx
+      - compass/src/components/today/calendar.tsx
+      - compass/src/components/widget-card.tsx
+      - crm/src/components/activity.tsx
+      - crm/src/components/checklist-action.tsx
+      - crm/src/components/contact-methods.tsx
+      - crm/src/components/contact-workflows.tsx
+      - crm/src/components/crm-settings.tsx
+      - crm/src/components/crm-shell.tsx
+      - crm/src/components/csv-import-map.tsx
+      - crm/src/components/csv-import-review.tsx
+      - crm/src/components/csv-import.tsx
+      - crm/src/components/editors.tsx
+      - crm/src/components/feedback.tsx
+      - crm/src/components/home.tsx
+      - crm/src/components/inbox.tsx
+      - crm/src/components/link-dialogs.tsx
+      - crm/src/components/list-page.tsx
+      - crm/src/components/outreach-context.tsx
+      - crm/src/components/pickers.tsx
+      - crm/src/components/record-parts.tsx
+      - crm/src/components/record-tasks.tsx
+      - crm/src/components/task-board.tsx
+      - crm/src/components/task-calendar.tsx
+      - crm/src/components/task-checklist.tsx
+      - crm/src/components/task-priorities.tsx
+      - crm/src/components/task-templates.tsx
+      - crm/src/components/task-toolbar.tsx
+      - crm/src/components/tasks.tsx
+      - crm/src/components/timeline.tsx
+      - crm/src/components/ui/fields.tsx
+      - crm/src/components/ui/layout.tsx
+      - crm/src/components/ui/list-pager.tsx
+      - crm/src/components/workflow-diagram.tsx
+      - crm/src/components/workflow-editing.tsx
+      - hub/app/403/page.tsx
+      - hub/app/error.tsx
+      - hub/app/login/page.tsx
+      - hub/components/HubAuthNotice.tsx
+      - hub/components/HubInstallLibrary.tsx
+      - hub/components/HubSettingsPage.tsx
+      - hub/components/LandingPage.tsx
+      - hub/components/admin/AdminPage.tsx
+      - hub/components/admin/CompaniesPanel.tsx
+      - hub/components/admin/CompanyDrawer.tsx
+      - hub/components/admin/TransferComposer.tsx
+      - hub/components/admin/TransferRunView.tsx
+      - hub/components/admin/TransferRunsList.tsx
+      - hub/components/compliance/ComplianceEventDrawer.tsx
+      - hub/components/compliance/ComplianceEventsTable.tsx
+      - hub/components/compliance/ComplianceExportDialog.tsx
+      - hub/components/compliance/ComplianceFiltersForm.tsx
+      - hub/components/compliance/ComplianceLog.tsx
+      - hub/components/compliance/CompliancePage.tsx
+      - onboarding/apps/dashboard/app/approvals/page.tsx
+      - onboarding/apps/dashboard/app/page.tsx
+      - onboarding/apps/dashboard/app/tasks/detail/task-detail-client.tsx
+      - onboarding/apps/dashboard/app/tasks/page.tsx
+      - onboarding/apps/dashboard/app/vendors/assessment/page.tsx
+      - onboarding/apps/dashboard/app/vendors/contract/page.tsx
+      - onboarding/apps/dashboard/app/vendors/intake/page.tsx
+      - onboarding/apps/dashboard/app/vendors/page.tsx
+      - onboarding/apps/dashboard/components/create-task-button.tsx
+      - onboarding/apps/dashboard/components/dashboard-runtime-shell.tsx
+      - onboarding/apps/dashboard/components/document-picker.tsx
+      - onboarding/apps/dashboard/components/employee-selector.tsx
+      - onboarding/apps/dashboard/components/employee-start-date-form.tsx
+      - onboarding/apps/dashboard/components/filter-bar.tsx
+      - onboarding/apps/dashboard/components/operations-workspace/index.tsx
+      - onboarding/apps/dashboard/components/operations-workspace/saved-view-workbench.tsx
+      - onboarding/apps/dashboard/components/operations-workspace/task-record-panel.tsx
+      - onboarding/apps/dashboard/components/operations-workspace/universal-record-panel.tsx
+      - onboarding/apps/dashboard/components/task-actions-editor.tsx
+      - onboarding/apps/dashboard/components/task-detail-form.tsx
+      - onboarding/apps/dashboard/components/vendor-create-dialog.tsx
+      - onboarding/apps/dashboard/components/vendor-edit-dialog.tsx
+      - onboarding/apps/dashboard/components/vendor-operations.tsx
+      - onboarding/apps/dashboard/components/vendor-settings-form.tsx
+      - onboarding/apps/dashboard/components/vm/intake-decisions.tsx
+      - onboarding/apps/dashboard/components/vm/vendor-360.navigation.test.ts
+      - onboarding/apps/dashboard/components/vm/vendor-360.tsx
+      - onboarding/apps/dashboard/components/vm/vendor-record-list.tsx
+      - onboarding/apps/dashboard/components/vm/vm-shared.tsx
+      - onboarding/apps/dashboard/lib/operations-workspace/actions.ts
+      - onboarding/apps/dashboard/lib/operations-workspace/operations-workspace.test.ts
+      - onboarding/apps/dashboard/lib/operations-workspace/types.ts
+      - package.json
+      - packages/brand/src/styles.css
+      - packages/ui/src/company/components/company-access-denied.tsx
+      - packages/ui/src/confirm-dialog.tsx
+      - packages/ui/src/page-kit.tsx
+      - packages/ui/src/pager.tsx
+      - packages/ui/src/settings/install-app-settings.tsx
+      - packages/ui/src/signed-out.tsx
+      - packages/ui/src/unsaved-changes.tsx
+      - proforma/src/app/globals.css
+      - proforma/src/components/__tests__/recruit-model-shell.test.tsx
+      - proforma/src/components/archive-recruit-form.tsx
+      - proforma/src/components/assumptions-tab.tsx
+      - proforma/src/components/category-fee-table.tsx
+      - proforma/src/components/custom-expense-fields.tsx
+      - proforma/src/components/dashboard-recruits-panel.tsx
+      - proforma/src/components/delete-recruit-form.tsx
+      - proforma/src/components/delete-report-form.tsx
+      - proforma/src/components/excel-sheet/excel-input-sheet.tsx
+      - proforma/src/components/excel-sheet/workstation-sheet-defs.tsx
+      - proforma/src/components/generate-report-form.tsx
+      - proforma/src/components/new-recruit-wizard.tsx
+      - proforma/src/components/new-recruit-workbook-transfer.tsx
+      - proforma/src/components/proforma-static-pages.tsx
+      - proforma/src/components/proforma-workstation-client.tsx
+      - proforma/src/components/recruit-archive-section.tsx
+      - proforma/src/components/recruit-detail-panels.tsx
+      - proforma/src/components/recruit-form.tsx
+      - proforma/src/components/recruit-model-shell.tsx
+      - proforma/src/components/report-artifact-actions.tsx
+      - proforma/src/components/report-viewer-shell.tsx
+      - pto-tracker/src/app/admin/AdminClient.tsx
+      - pto-tracker/src/app/my/requests/MyRequestsClient.tsx
+      - pto-tracker/src/app/settings/LeaveTypeSettings.tsx
+      - pto-tracker/src/app/team/TeamClient.tsx
+      - pto-tracker/src/components/ApprovalPanel.tsx
+      - pto-tracker/src/components/LeaveCalendar.tsx
+      - pto-tracker/src/components/PtoAppShell.tsx
+      - pto-tracker/src/components/RequestForm.tsx
+      - scripts/check-action-icons.test.ts
+      - scripts/check-action-icons.ts
+      - transition/src/components/account-verification-review.tsx
+      - transition/src/components/accounts/account-detail.tsx
+      - transition/src/components/accounts/accounts-page.tsx
+      - transition/src/components/bulk-status.tsx
+      - transition/src/components/contact-enrichment-value-review.tsx
+      - transition/src/components/contact-enrichment.tsx
+      - transition/src/components/contact-methods.tsx
+      - transition/src/components/dashboard/dashboard.tsx
+      - transition/src/components/data/clear-data-button.tsx
+      - transition/src/components/data/data-page.tsx
+      - transition/src/components/diagnostic-import.tsx
+      - transition/src/components/feedback.tsx
+      - transition/src/components/households/household-overview.tsx
+      - transition/src/components/households/households-page.tsx
+      - transition/src/components/linked-changes.tsx
+      - transition/src/components/settings/settings-page.tsx
+      - transition/src/components/tour/tour-layer.tsx
+      - transition/src/components/transition-shell.tsx
+      - transition/src/components/ui/fields.tsx
+      - transition/src/components/workbook-transfers.tsx
+      - transition/src/components/workspace/shared.tsx
+      - valuation/src/app/cases/detail/case-detail-client.tsx
+      - valuation/src/app/cases/page.tsx
+      - valuation/src/app/error.tsx
+      - valuation/src/app/not-found.tsx
+      - valuation/src/app/page.tsx
+      - valuation/src/components/case-table.tsx
+      - valuation/src/components/valuation-runtime-shell.tsx
+  - title: Fix empty Needs Attention states in Northstar
+    body: >-
+      ## Reported behavior
+
+
+      Needs Attention stopped showing emails for an extended period. The combined list can be empty even when an Inbox
+      message contains an urgency cue.
+
+
+      ## Confirmed causes
+
+
+      - **Outlook warning removed the urgency cue.** The classifier deleted the external-sender warning and the rest...
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/254
+    repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    state: open
+    labels: &a13 []
+    additions: 41
+    deletions: 5
+    changedFiles: 7
+    author: myriadas-clees
+    createdAt: 2026-12-04T18:38:17Z
+    updatedAt: 2026-12-07T03:06:01Z
+    closedAt: 2026-12-07T03:06:00Z
+    mergedAt: 2026-12-07T03:06:00Z
+    workCommits: &a14
+      - &a40
+        sha: bf1ab4c06bc28b3a0724d0fc280d854b77c5f9f7
+        message: "fix(northstar): preserve urgent text in Outlook previews"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/bf1ab4c06bc28b3a0724d0fc280d854b77c5f9f7
+        authoredAt: 2026-12-04T18:37:35Z
+        additions: 21
+        deletions: 4
+        filesChanged: 4
+        files:
+          - hub/functions/src/northstar-microsoft.test.ts
+          - hub/functions/src/northstar-microsoft.ts
+          - northstar/lib/mail-priority.test.ts
+          - northstar/lib/mail-priority.ts
+      - &a41
+        sha: a8eff699c7eeb031c6c8a9d2a0b7c020a8a10287
+        message: "fix(northstar): show refresh failures in Needs Attention"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/a8eff699c7eeb031c6c8a9d2a0b7c020a8a10287
+        authoredAt: 2026-12-04T18:48:40Z
+        additions: 20
+        deletions: 1
+        filesChanged: 3
+        files:
+          - northstar/components/northstar-dashboard.tsx
+          - northstar/components/northstar-stability.dom.test.ts
+          - northstar/components/northstar-stability.fixture.tsx
+    workTimestamps: &a15
+      - 2026-12-04T18:37:35Z
+      - 2026-12-04T18:48:40Z
+    workAdditions: 41
+    workDeletions: 5
+    workFiles: &a16
+      - hub/functions/src/northstar-microsoft.test.ts
+      - hub/functions/src/northstar-microsoft.ts
+      - northstar/components/northstar-dashboard.tsx
+      - northstar/components/northstar-stability.dom.test.ts
+      - northstar/components/northstar-stability.fixture.tsx
+      - northstar/lib/mail-priority.test.ts
+      - northstar/lib/mail-priority.ts
+  - title: "fix(northstar): recover Microsoft 365 loading automatically and remove Retry buttons"
+    body: >-
+      Stacked on #254. **Do not merge without approval; `main` deploys to production.** Once both land, no Microsoft 365
+      Retry button remains (#254 on its own still shows one).
+
+
+      ## What changes
+
+
+      - The **Retry Microsoft 365 data** button is gone from Today and Settings. The To Do list picker's two **Retry*...
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/256
+    repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    state: open
+    labels: &a17 []
+    additions: 765
+    deletions: 488
+    changedFiles: 16
+    author: myriadas-clees
+    createdAt: 2026-12-04T20:03:44Z
+    updatedAt: 2026-12-07T03:06:01Z
+    closedAt: 2026-12-07T03:06:01Z
+    mergedAt: 2026-12-07T03:06:01Z
+    workCommits: &a18
+      - &a48
+        sha: 26bc29cf065b788ffa4d3acc4100ec0a15c97bea
+        message: "fix(northstar): recover Microsoft 365 loading automatically and remove Retry buttons"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/26bc29cf065b788ffa4d3acc4100ec0a15c97bea
+        authoredAt: 2026-12-04T20:03:35Z
+        additions: 388
+        deletions: 133
+        filesChanged: 15
+        files:
+          - northstar/app/globals.css
+          - northstar/components/command-cards.dom.test.tsx
+          - northstar/components/command-cards.tsx
+          - northstar/components/microsoft-sync-status.tsx
+          - northstar/components/microsoft-todo-panel.tsx
+          - northstar/components/northstar-dashboard-lifecycle.fixture.ts
+          - northstar/components/northstar-dashboard.tsx
+          - northstar/components/northstar-recovery.fixture.tsx
+          - northstar/components/northstar-stability.dom.test.ts
+          - northstar/components/northstar-stability.fixture.tsx
+          - northstar/components/settings-workspace.tsx
+          - northstar/components/todo-destination.tsx
+          - northstar/lib/auto-recovery.ts
+          - northstar/lib/background-briefs.test.ts
+          - northstar/lib/background-briefs.ts
+      - &a50
+        sha: 072813268686a762c4ec8f8eef0d2d24e18d0b01
+        message: "test(northstar): isolate Microsoft recovery from the News widget"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/072813268686a762c4ec8f8eef0d2d24e18d0b01
+        authoredAt: 2026-12-04T21:38:05Z
+        additions: 1
+        deletions: 0
+        filesChanged: 1
+        files:
+          - northstar/components/northstar-stability.fixture.tsx
+      - &a53
+        sha: f4c8c97e79984b96495a3db96447f0db68994f02
+        message: "fix(northstar): show outages with placeholders instead of status copy"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/f4c8c97e79984b96495a3db96447f0db68994f02
+        authoredAt: 2026-12-04T21:56:54Z
+        additions: 376
+        deletions: 352
+        filesChanged: 14
+        files:
+          - northstar/app/globals.css
+          - northstar/components/command-cards.dom.test.tsx
+          - northstar/components/command-cards.tsx
+          - northstar/components/dashboard-placeholders.tsx
+          - northstar/components/microsoft-reconnect.tsx
+          - northstar/components/microsoft-sync-status.tsx
+          - northstar/components/microsoft-todo-panel.tsx
+          - northstar/components/northstar-dashboard.tsx
+          - northstar/components/northstar-recovery.fixture.tsx
+          - northstar/components/northstar-stability.dom.test.ts
+          - northstar/components/northstar-stability.fixture.tsx
+          - northstar/components/settings-workspace.tsx
+          - northstar/components/todo-destination.tsx
+          - northstar/lib/auto-recovery.ts
+      - &a54
+        sha: 8b583eaabec40253dff720ef9d536b6adcf892c0
+        message: "fix(northstar): keep the To Do card full width on narrow screens"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/8b583eaabec40253dff720ef9d536b6adcf892c0
+        authoredAt: 2026-12-04T22:04:01Z
+        additions: 0
+        deletions: 3
+        filesChanged: 1
+        files:
+          - northstar/app/globals.css
+    workTimestamps: &a19
+      - 2026-12-04T20:03:35Z
+      - 2026-12-04T21:38:05Z
+      - 2026-12-04T21:56:54Z
+      - 2026-12-04T22:04:01Z
+    workAdditions: 765
+    workDeletions: 488
+    workFiles: &a20
+      - northstar/app/globals.css
+      - northstar/components/command-cards.dom.test.tsx
+      - northstar/components/command-cards.tsx
+      - northstar/components/dashboard-placeholders.tsx
+      - northstar/components/microsoft-reconnect.tsx
+      - northstar/components/microsoft-sync-status.tsx
+      - northstar/components/microsoft-todo-panel.tsx
+      - northstar/components/northstar-dashboard-lifecycle.fixture.ts
+      - northstar/components/northstar-dashboard.tsx
+      - northstar/components/northstar-recovery.fixture.tsx
+      - northstar/components/northstar-stability.dom.test.ts
+      - northstar/components/northstar-stability.fixture.tsx
+      - northstar/components/settings-workspace.tsx
+      - northstar/components/todo-destination.tsx
+      - northstar/lib/auto-recovery.ts
+      - northstar/lib/background-briefs.test.ts
+      - northstar/lib/background-briefs.ts
+  - title: "feat(northstar): refresh News on demand, keep scrolling for more stories, and follow your own topics"
+    body: >-
+      ## Why
+
+      A reader asked for two things: to refresh News whenever they want and keep scrolling for more stories, and to get
+      more stories on their own interests (Upper West Side, Sarasota, the Cleveland Cavs).
+
+
+      **What I found:** "Refresh News" only re-read the stored edition. Once today's edition existe...
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/255
+    repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    state: open
+    labels: &a21 []
+    additions: 588
+    deletions: 134
+    changedFiles: 19
+    author: myriadas-clees
+    createdAt: 2026-12-04T18:59:35Z
+    updatedAt: 2026-12-07T03:06:02Z
+    closedAt: 2026-12-07T03:06:02Z
+    mergedAt: 2026-12-07T03:06:02Z
+    workCommits: &a22
+      - &a43
+        sha: c6b62fcb967e0be205c331bbc9562bc57270fd88
+        message: "feat(northstar): refresh News on demand, keep scrolling for more stories, and follow your own topics"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/c6b62fcb967e0be205c331bbc9562bc57270fd88
+        authoredAt: 2026-12-04T18:59:14Z
+        additions: 331
+        deletions: 74
+        filesChanged: 12
+        files:
+          - hub/functions/src/northstar-news-edition.test.ts
+          - hub/functions/src/northstar-news-edition.ts
+          - hub/functions/src/northstar-news-station.test.ts
+          - northstar/app/news.css
+          - northstar/components/news-dashboard.fixture.tsx
+          - northstar/components/news-edition-view.tsx
+          - northstar/components/news-onboarding.tsx
+          - northstar/components/news-preferences.tsx
+          - northstar/components/news-station.tsx
+          - northstar/components/news-workspace.tsx
+          - northstar/lib/news-api.ts
+          - packages/contracts/src/northstar-news.ts
+      - &a45
+        sha: 4f8cd98ba632d3e8d69e1edc85c1c06bab9b3867
+        message: "fix(northstar): News uses Claude Haiku 5.5 by default"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/4f8cd98ba632d3e8d69e1edc85c1c06bab9b3867
+        authoredAt: 2026-12-04T19:07:11Z
+        additions: 20
+        deletions: 20
+        filesChanged: 5
+        files:
+          - northstar/components/news-dashboard.fixture.tsx
+          - northstar/components/northstar-dashboard.tsx
+          - northstar/components/settings-workspace.tsx
+          - northstar/lib/settings-preferences.test.ts
+          - northstar/lib/settings-preferences.ts
+      - &a46
+        sha: 4ffef7501733013ddc717a81f2cc41808d90ca14
+        message: "fix(northstar): Briefs use Claude Haiku 5.5 by default"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/4ffef7501733013ddc717a81f2cc41808d90ca14
+        authoredAt: 2026-12-04T19:22:49Z
+        additions: 33
+        deletions: 12
+        filesChanged: 5
+        files:
+          - northstar/components/news-dashboard.fixture.tsx
+          - northstar/components/northstar-dashboard-instructions.fixture.tsx
+          - northstar/components/northstar-dashboard.tsx
+          - northstar/lib/settings-preferences.test.ts
+          - northstar/lib/settings-preferences.ts
+      - &a47
+        sha: 9559d769266bbc463577c4631b57ee99d709d4c8
+        message: "feat(northstar): one composer for adding and describing station topics"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/9559d769266bbc463577c4631b57ee99d709d4c8
+        authoredAt: 2026-12-04T19:48:48Z
+        additions: 148
+        deletions: 22
+        filesChanged: 4
+        files:
+          - northstar/app/news.css
+          - northstar/components/news-dashboard.fixture.tsx
+          - northstar/components/news-station.dom.test.tsx
+          - northstar/components/news-station.tsx
+      - &a49
+        sha: 0a3da9e3c77ca76506fa3618a3b46059a5c10694
+        message: "fix(northstar): keep on-demand News writes alongside morning editions"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/0a3da9e3c77ca76506fa3618a3b46059a5c10694
+        authoredAt: 2026-12-04T21:36:57Z
+        additions: 1
+        deletions: 1
+        filesChanged: 1
+        files:
+          - northstar/components/news-workspace.tsx
+      - &a55
+        sha: a0062f718cd8af99610b7b3e8d0c421ea9f8b86e
+        message: "fix(northstar): pause automatic news batches when no stories arrive"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/a0062f718cd8af99610b7b3e8d0c421ea9f8b86e
+        authoredAt: 2026-12-04T22:05:24Z
+        additions: 55
+        deletions: 5
+        filesChanged: 5
+        files:
+          - hub/functions/src/northstar-news-edition.test.ts
+          - hub/functions/src/northstar-news-edition.ts
+          - northstar/components/news-dashboard.dom.test.ts
+          - northstar/components/news-dashboard.fixture.tsx
+          - northstar/components/news-workspace.tsx
+    workTimestamps: &a23
+      - 2026-12-04T18:59:14Z
+      - 2026-12-04T19:07:11Z
+      - 2026-12-04T19:22:49Z
+      - 2026-12-04T19:48:48Z
+      - 2026-12-04T21:36:57Z
+      - 2026-12-04T22:05:24Z
+    workAdditions: 588
+    workDeletions: 134
+    workFiles: &a24
+      - hub/functions/src/northstar-news-edition.test.ts
+      - hub/functions/src/northstar-news-edition.ts
+      - hub/functions/src/northstar-news-station.test.ts
+      - northstar/app/news.css
+      - northstar/components/news-dashboard.dom.test.ts
+      - northstar/components/news-dashboard.fixture.tsx
+      - northstar/components/news-edition-view.tsx
+      - northstar/components/news-onboarding.tsx
+      - northstar/components/news-preferences.tsx
+      - northstar/components/news-station.dom.test.tsx
+      - northstar/components/news-station.tsx
+      - northstar/components/news-workspace.tsx
+      - northstar/components/northstar-dashboard-instructions.fixture.tsx
+      - northstar/components/northstar-dashboard.tsx
+      - northstar/components/settings-workspace.tsx
+      - northstar/lib/news-api.ts
+      - northstar/lib/settings-preferences.test.ts
+      - northstar/lib/settings-preferences.ts
+      - packages/contracts/src/northstar-news.ts
+prsInProgress:
+  - title: "feat(compass): add browser-based voice typing to Ask"
+    body: >-
+      ## Why
+
+
+      Advisors dictate long, multi-part questions in Ask. Compass had no voice input, so they typed on phones or used OS
+      dictation that streams audio to a third party. Northstar already ships on-device Parakeet voice typing; this
+      brings the same behavior and UX to Compass without audio leaving the...
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/338
+    repository: Myriad-Advisor-Solutions/myriadas-apps
+    state: open
+    labels: *a1
+    additions: 1763
+    deletions: 35
+    changedFiles: 22
+    author: myriadas-clees
+    createdAt: 2026-12-04T18:57:43Z
+    updatedAt: 2026-12-04T18:57:56Z
+    closedAt: null
+    mergedAt: null
+    workCommits: *a2
+    workTimestamps: *a3
+    workAdditions: 0
+    workDeletions: 0
+    workFiles: *a4
+  - title: "fix(proforma): update FiNet costs to 2027 pricing"
+    body: >-
+      ## Why
+
+
+      Proforma’s new-model defaults used the previous $500 monthly FiNet affiliation rate, while the supplied 2027
+      Licensee Pricing Schedule sets it at $690 per financial advisor. The workbook also omitted the Schedule B split
+      above $2.5 billion.
+
+
+      ## What changed
+
+
+      - Set the FiNet affiliation defau...
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/339
+    repository: Myriad-Advisor-Solutions/myriadas-apps
+    state: open
+    labels: *a5
+    additions: 73
+    deletions: 45
+    changedFiles: 12
+    author: myriadas-clees
+    createdAt: 2026-12-04T19:07:56Z
+    updatedAt: 2026-12-04T19:22:57Z
+    closedAt: null
+    mergedAt: null
+    workCommits: *a6
+    workTimestamps: *a7
+    workAdditions: 73
+    workDeletions: 45
+    workFiles: *a8
+  - title: "feat(ui): require an icon on every shared button"
+    body: >-
+      ## Why
+
+
+      Shared buttons and action components were shipping without visual cues, making actions harder to recognize at a
+      glance. The rule existed in agent guidance but was not enforced by tooling.
+
+
+      ## What changed
+
+
+      - Added a TypeScript check for icons on shared buttons and action components, with a d...
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/340
+    repository: Myriad-Advisor-Solutions/myriadas-apps
+    state: open
+    labels: *a9
+    additions: 850
+    deletions: 482
+    changedFiles: 167
+    author: myriadas-clees
+    createdAt: 2026-12-04T21:33:35Z
+    updatedAt: 2026-12-04T21:47:20Z
+    closedAt: null
+    mergedAt: null
+    workCommits: *a10
+    workTimestamps: *a11
+    workAdditions: 850
+    workDeletions: 482
+    workFiles: *a12
+  - title: Fix empty Needs Attention states in Northstar
+    body: >-
+      ## Reported behavior
+
+
+      Needs Attention stopped showing emails for an extended period. The combined list can be empty even when an Inbox
+      message contains an urgency cue.
+
+
+      ## Confirmed causes
+
+
+      - **Outlook warning removed the urgency cue.** The classifier deleted the external-sender warning and the rest...
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/254
+    repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    state: merged
+    labels: *a13
+    additions: 41
+    deletions: 5
+    changedFiles: 7
+    author: myriadas-clees
+    createdAt: 2026-12-04T18:38:17Z
+    updatedAt: 2026-12-07T03:06:01Z
+    closedAt: 2026-12-07T03:06:00Z
+    mergedAt: 2026-12-07T03:06:00Z
+    workCommits: *a14
+    workTimestamps: *a15
+    workAdditions: 41
+    workDeletions: 5
+    workFiles: *a16
+  - title: "fix(northstar): recover Microsoft 365 loading automatically and remove Retry buttons"
+    body: >-
+      Stacked on #254. **Do not merge without approval; `main` deploys to production.** Once both land, no Microsoft 365
+      Retry button remains (#254 on its own still shows one).
+
+
+      ## What changes
+
+
+      - The **Retry Microsoft 365 data** button is gone from Today and Settings. The To Do list picker's two **Retry*...
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/256
+    repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    state: merged
+    labels: *a17
+    additions: 596
+    deletions: 319
+    changedFiles: 16
+    author: myriadas-clees
+    createdAt: 2026-12-04T20:03:44Z
+    updatedAt: 2026-12-07T03:06:01Z
+    closedAt: 2026-12-07T03:06:01Z
+    mergedAt: 2026-12-07T03:06:01Z
+    workCommits: *a18
+    workTimestamps: *a19
+    workAdditions: 765
+    workDeletions: 488
+    workFiles: *a20
+  - title: "feat(northstar): refresh News on demand, keep scrolling for more stories, and follow your own topics"
+    body: >-
+      ## Why
+
+      A reader asked for two things: to refresh News whenever they want and keep scrolling for more stories, and to get
+      more stories on their own interests (Upper West Side, Sarasota, the Cleveland Cavs).
+
+
+      **What I found:** "Refresh News" only re-read the stored edition. Once today's edition existe...
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/255
+    repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    state: merged
+    labels: *a21
+    additions: 583
+    deletions: 129
+    changedFiles: 19
+    author: myriadas-clees
+    createdAt: 2026-12-04T18:59:35Z
+    updatedAt: 2026-12-07T03:06:02Z
+    closedAt: 2026-12-07T03:06:02Z
+    mergedAt: 2026-12-07T03:06:02Z
+    workCommits: *a22
+    workTimestamps: *a23
+    workAdditions: 588
+    workDeletions: 134
+    workFiles: *a24
+  - title: "feat(crm): contact first and last names, reviewed name splitting on import"
+    body: >-
+      Stacked on #328.
+
+
+      ## Why
+
+
+      Contacts held one name, so the list could not be filed by last name as other CRMs do, and files with First Name
+      and Last Name columns could not be imported as they are. A contact file's company column was ignored, and the
+      contact export wrote a single name column that could...
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/329
+    repository: Myriad-Advisor-Solutions/myriadas-apps
+    state: open
+    labels:
+      - documentation
+    additions: 900
+    deletions: 203
+    changedFiles: 34
+    author: myriadas-clees
+    createdAt: 2026-12-01T16:33:46Z
+    updatedAt: 2026-12-04T19:57:55Z
+    closedAt: null
+    mergedAt: null
+    workCommits:
+      - &a36
+        sha: cab8f0e36fb74460f96dae9dd02294a86d4293b6
+        message: "fix(crm): give the flagged names button its filter icon"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/cab8f0e36fb74460f96dae9dd02294a86d4293b6
+        authoredAt: 2026-12-04T19:01:33Z
+        additions: 1
+        deletions: 1
+        filesChanged: 1
+        files:
+          - crm/src/components/csv-import-review.tsx
+    workTimestamps:
+      - 2026-12-04T19:01:33Z
+    workAdditions: 1
+    workDeletions: 1
+    workFiles:
+      - crm/src/components/csv-import-review.tsx
+  - title: "fix(compass): chat bubbles, in-place retry, briefs, sources and emoji bullets"
+    body: >-
+      Compass chat and brief cleanup.
+
+
+      ## Chat
+
+      - **User bubbles** size to their text, up to 80% of the column (32rem on desktop), and wrap only between words.
+      Before, "Hello" broke into "Hell / o" because the bubble was capped at 80% of a message that had shrunk to fit its
+      text. A single over-long word, s...
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/334
+    repository: Myriad-Advisor-Solutions/myriadas-apps
+    state: open
+    labels:
+      - "app: compass"
+    additions: 352
+    deletions: 69
+    changedFiles: 18
+    author: myriadas-clees
+    createdAt: 2026-12-01T19:48:19Z
+    updatedAt: 2026-12-04T19:09:00Z
+    closedAt: null
+    mergedAt: null
+    workCommits:
+      - &a26
+        sha: 33c4f5e43ae6c5b6ebf5144d7413ab7bffe24a5c
+        message: "fix(compass): give Ask recovery and source actions icons"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/33c4f5e43ae6c5b6ebf5144d7413ab7bffe24a5c
+        authoredAt: 2026-12-04T18:55:47Z
+        additions: 4
+        deletions: 15
+        filesChanged: 2
+        files:
+          - compass/src/app/ask.css
+          - compass/src/components/ask-compass-workspace.tsx
+    workTimestamps:
+      - 2026-12-04T18:55:47Z
+    workAdditions: 4
+    workDeletions: 15
+    workFiles:
+      - compass/src/app/ask.css
+      - compass/src/components/ask-compass-workspace.tsx
+  - title: "feat(crm): organize navigation around industry-standard records"
+    body: >-
+      Stacked on #312.
+
+
+      ## Why
+
+
+      First-time and migrating users could not find things where other CRMs put them. "Accounts" sat next to "Companies"
+      (which Salesforce and Dynamics call accounts), the Vendors sub-menu repeated the Tasks queues and added a second
+      "Documents" page, and vendors had no presence ...
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/328
+    repository: Myriad-Advisor-Solutions/myriadas-apps
+    state: open
+    labels:
+      - documentation
+      - platform
+    additions: 1645
+    deletions: 546
+    changedFiles: 101
+    author: myriadas-clees
+    createdAt: 2026-12-01T15:35:09Z
+    updatedAt: 2026-12-04T19:57:54Z
+    closedAt: null
+    mergedAt: null
+    workCommits:
+      - &a35
+        sha: 0b82eeb82afb9a42509ac711f86cba93db216b11
+        message: "fix(crm): give vendor views, document sources and new links their icons"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/0b82eeb82afb9a42509ac711f86cba93db216b11
+        authoredAt: 2026-12-04T19:01:00Z
+        additions: 23
+        deletions: 11
+        filesChanged: 6
+        files:
+          - crm/src/components/companies.tsx
+          - crm/src/components/csv-import-map.tsx
+          - crm/src/components/csv-import.tsx
+          - crm/src/components/documents.tsx
+          - crm/src/components/vendors/vendor-documents.tsx
+          - crm/src/components/vendors/vendors-page.tsx
+    workTimestamps:
+      - 2026-12-04T19:01:00Z
+    workAdditions: 23
+    workDeletions: 11
+    workFiles:
+      - crm/src/components/companies.tsx
+      - crm/src/components/csv-import-map.tsx
+      - crm/src/components/csv-import.tsx
+      - crm/src/components/documents.tsx
+      - crm/src/components/vendors/vendor-documents.tsx
+      - crm/src/components/vendors/vendors-page.tsx
+  - title: "feat(crm): complete Onboarding parity with search, access and E2E"
+    body: >-
+      Last PR of the stack (#302–#306, #309–#311): finishes Onboarding parity in CRM and proves it.
+
+
+      ## What changed
+
+      - **Search and commands.** The CRM palette now finds workflows, vendors and SharePoint documents, and offers
+      vendor portfolio, vendor intake (operators only), work items, blockers and due d...
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/312
+    repository: Myriad-Advisor-Solutions/myriadas-apps
+    state: open
+    labels:
+      - documentation
+      - "app: hub"
+      - platform
+    additions: 1037
+    deletions: 98
+    changedFiles: 25
+    author: myriadas-clees
+    createdAt: 2026-11-30T17:31:08Z
+    updatedAt: 2026-12-04T19:58:01Z
+    closedAt: null
+    mergedAt: null
+    workCommits:
+      - &a34
+        sha: e33663ed19d92b4fd6218d765ed6227b880a5821
+        message: "fix(crm): give palette commands the icons of what they open"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/e33663ed19d92b4fd6218d765ed6227b880a5821
+        authoredAt: 2026-12-04T18:59:33Z
+        additions: 11
+        deletions: 11
+        filesChanged: 1
+        files:
+          - crm/src/lib/palette.ts
+    workTimestamps:
+      - 2026-12-04T18:59:33Z
+    workAdditions: 11
+    workDeletions: 11
+    workFiles:
+      - crm/src/lib/palette.ts
+  - title: "feat(crm): add vendor reminders and operations views"
+    body: "- Reminders: Onboarding's renewal (120 days), due-diligence review (90) and finding-due (30) queues with their
+      buckets on the Vendors home, and the same items in the CRM inbox for anyone with vendor read access. Computed on
+      read like task due alerts; read and dismiss are stored per recipient; no ema..."
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/311
+    repository: Myriad-Advisor-Solutions/myriadas-apps
+    state: open
+    labels:
+      - documentation
+    additions: 1276
+    deletions: 115
+    changedFiles: 42
+    author: myriadas-clees
+    createdAt: 2026-11-30T16:49:17Z
+    updatedAt: 2026-12-04T19:58:02Z
+    closedAt: null
+    mergedAt: null
+    workCommits:
+      - &a33
+        sha: 575122e8e7a3fa01b4921e4f2b8c06bd1797eab1
+        message: "fix(crm): give the vendor work view links their icons"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/575122e8e7a3fa01b4921e4f2b8c06bd1797eab1
+        authoredAt: 2026-12-04T18:59:00Z
+        additions: 6
+        deletions: 2
+        filesChanged: 1
+        files:
+          - crm/src/components/vendors/vendor-portfolio.tsx
+    workTimestamps:
+      - 2026-12-04T18:59:00Z
+    workAdditions: 6
+    workDeletions: 2
+    workFiles:
+      - crm/src/components/vendors/vendor-portfolio.tsx
+  - title: "feat(crm): port the vendor lifecycle"
+    body: >-
+      - Due diligence: seven-step assessment wizard with the 16-item evidence checklist, scoring v1, approvers,
+      certifications and decision.
+
+      - Contracts: seven-step wizard with renewal and notice fields and lifecycle transitions.
+
+      - Findings (risk acceptance is admin-only), idempotent follow-ups including ...
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/310
+    repository: Myriad-Advisor-Solutions/myriadas-apps
+    state: open
+    labels:
+      - documentation
+    additions: 2205
+    deletions: 23
+    changedFiles: 24
+    author: myriadas-clees
+    createdAt: 2026-11-30T16:49:15Z
+    updatedAt: 2026-12-04T19:58:01Z
+    closedAt: null
+    mergedAt: null
+    workCommits:
+      - &a32
+        sha: a2f9dd733c52c52f65b6655b25f8ed72f228e111
+        message: "fix(crm): give the vendor lifecycle its action icons"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/a2f9dd733c52c52f65b6655b25f8ed72f228e111
+        authoredAt: 2026-12-04T18:58:27Z
+        additions: 19
+        deletions: 10
+        filesChanged: 4
+        files:
+          - crm/src/components/vendors/assessment-wizard.tsx
+          - crm/src/components/vendors/lifecycle-tabs.tsx
+          - crm/src/components/vendors/vendor-company-link.tsx
+          - crm/src/components/vendors/wizard-parts.tsx
+    workTimestamps:
+      - 2026-12-04T18:58:27Z
+    workAdditions: 19
+    workDeletions: 10
+    workFiles:
+      - crm/src/components/vendors/assessment-wizard.tsx
+      - crm/src/components/vendors/lifecycle-tabs.tsx
+      - crm/src/components/vendors/vendor-company-link.tsx
+      - crm/src/components/vendors/wizard-parts.tsx
+  - title: "feat(compass): add urgent-email ranking controls"
+    body: >-
+      Users can now rank an email as urgent or remove its urgency, and Compass learns from those choices per sender.
+
+
+      - **Mark urgent** (flag) / **Not urgent** (flag-off) in the email row menu (list + table) and Quick peek; **Reset
+      ranking** once overridden. Every action has an Undo toast.
+
+      - Overridden ro...
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/327
+    repository: Myriad-Advisor-Solutions/myriadas-apps
+    state: open
+    labels:
+      - "app: compass"
+    additions: 475
+    deletions: 46
+    changedFiles: 15
+    author: myriadas-clees
+    createdAt: 2026-12-01T14:44:31Z
+    updatedAt: 2026-12-04T19:09:48Z
+    closedAt: null
+    mergedAt: null
+    workCommits:
+      - &a25
+        sha: 0bd677ce2252e3bcaa7c0fa093e70234d831e588
+        message: "fix(compass): add an icon to the Undo toast action"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/0bd677ce2252e3bcaa7c0fa093e70234d831e588
+        authoredAt: 2026-12-04T18:54:17Z
+        additions: 15
+        deletions: 4
+        filesChanged: 4
+        files:
+          - compass/src/app/globals.css
+          - compass/src/components/compass-provider.tsx
+          - compass/src/components/ui/toast.dom.test.tsx
+          - compass/src/components/ui/toast.tsx
+    workTimestamps:
+      - 2026-12-04T18:54:17Z
+    workAdditions: 15
+    workDeletions: 4
+    workFiles:
+      - compass/src/app/globals.css
+      - compass/src/components/compass-provider.tsx
+      - compass/src/components/ui/toast.dom.test.tsx
+      - compass/src/components/ui/toast.tsx
+  - title: "feat(crm): add Vendors with intake and approvals"
+    body: >-
+      - CRM serves the vendor-management API under `/api/address-book/vm/*` with Onboarding's semantics, capabilities
+      and validation, persisting through the shared `@myriad/db/vm` seam into the existing `vendor-management` container
+      (no data copy).
+
+      - Vendors section: portfolio with metrics and list, Vendo...
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/309
+    repository: Myriad-Advisor-Solutions/myriadas-apps
+    state: open
+    labels:
+      - documentation
+      - "app: hub"
+      - platform
+    additions: 2139
+    deletions: 30
+    changedFiles: 31
+    author: myriadas-clees
+    createdAt: 2026-11-30T16:49:12Z
+    updatedAt: 2026-12-04T19:58:01Z
+    closedAt: null
+    mergedAt: null
+    workCommits:
+      - &a31
+        sha: 596bd8ea4a44d55150619c63d0591ede31ab4b3f
+        message: "fix(crm): give vendor intake, decisions and profile their action icons"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/596bd8ea4a44d55150619c63d0591ede31ab4b3f
+        authoredAt: 2026-12-04T18:57:47Z
+        additions: 22
+        deletions: 12
+        filesChanged: 5
+        files:
+          - crm/src/app/globals.css
+          - crm/src/components/vendors/intake-decisions.tsx
+          - crm/src/components/vendors/vendor-intake.tsx
+          - crm/src/components/vendors/vendor-portfolio.tsx
+          - crm/src/components/vendors/vendor-profile.tsx
+    workTimestamps:
+      - 2026-12-04T18:57:47Z
+    workAdditions: 22
+    workDeletions: 12
+    workFiles:
+      - crm/src/app/globals.css
+      - crm/src/components/vendors/intake-decisions.tsx
+      - crm/src/components/vendors/vendor-intake.tsx
+      - crm/src/components/vendors/vendor-portfolio.tsx
+      - crm/src/components/vendors/vendor-profile.tsx
+  - title: "feat(crm): save task views"
+    body: >-
+      PR 5 of [docs/crm-onboarding-parity.md](docs/crm-onboarding-parity.md), stacked on #305.
+
+
+      - **Saved views on Tasks.** Personal and team views hold the mode (list, board, calendar), filters (including the
+      onboarding queue and owner role) and the list sort. Dates are relative, so "next 7 days" stays t...
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/306
+    repository: Myriad-Advisor-Solutions/myriadas-apps
+    state: open
+    labels:
+      - documentation
+    additions: 857
+    deletions: 33
+    changedFiles: 21
+    author: myriadas-clees
+    createdAt: 2026-11-30T16:34:07Z
+    updatedAt: 2026-12-04T19:58:01Z
+    closedAt: null
+    mergedAt: null
+    workCommits:
+      - &a30
+        sha: 3f8678bd752758c1cf8e6b075bfc09e1d029fed8
+        message: "fix(crm): give saved views their own save and update icons"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/3f8678bd752758c1cf8e6b075bfc09e1d029fed8
+        authoredAt: 2026-12-04T18:57:09Z
+        additions: 3
+        deletions: 3
+        filesChanged: 1
+        files:
+          - crm/src/components/saved-views.tsx
+    workTimestamps:
+      - 2026-12-04T18:57:09Z
+    workAdditions: 3
+    workDeletions: 3
+    workFiles:
+      - crm/src/components/saved-views.tsx
+  - title: "feat(crm): link SharePoint evidence to tasks"
+    body: >-
+      PR 4 of [docs/crm-onboarding-parity.md](docs/crm-onboarding-parity.md), stacked on #304.
+
+
+      - **API.** `GET documents/libraries`, `POST documents/search` (text in the body, paged), `GET documents/:id` and
+      `POST tasks/:id/evidence`, on the shared `@myriad/sharepoint-mock` provider (mock by default; Gra...
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/305
+    repository: Myriad-Advisor-Solutions/myriadas-apps
+    state: open
+    labels:
+      - platform
+    additions: 588
+    deletions: 5
+    changedFiles: 18
+    author: myriadas-clees
+    createdAt: 2026-11-30T16:23:11Z
+    updatedAt: 2026-12-04T19:58:02Z
+    closedAt: null
+    mergedAt: null
+    workCommits:
+      - &a29
+        sha: 7983d70e3550c545e04d9e995be22ad2053f1c85
+        message: "fix(crm): give document evidence its action icons"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/7983d70e3550c545e04d9e995be22ad2053f1c85
+        authoredAt: 2026-12-04T18:57:00Z
+        additions: 4
+        deletions: 3
+        filesChanged: 2
+        files:
+          - crm/src/components/documents.tsx
+          - crm/src/components/task-onboarding.tsx
+    workTimestamps:
+      - 2026-12-04T18:57:00Z
+    workAdditions: 4
+    workDeletions: 3
+    workFiles:
+      - crm/src/components/documents.tsx
+      - crm/src/components/task-onboarding.tsx
+  - title: "feat(crm): migrate Onboarding client data into CRM"
+    body: >-
+      PR 2 of [docs/crm-onboarding-parity.md](docs/crm-onboarding-parity.md), stacked on #302.
+
+
+      - **Lossless port.** The onboarding profile also holds task location, purpose, instructions, completion date,
+      vendor category and system or platform, shown and edited in the task drawer. The Workflows list hide...
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/303
+    repository: Myriad-Advisor-Solutions/myriadas-apps
+    state: open
+    labels:
+      - documentation
+    additions: 807
+    deletions: 53
+    changedFiles: 22
+    author: myriadas-clees
+    createdAt: 2026-11-30T16:10:38Z
+    updatedAt: 2026-12-04T19:58:01Z
+    closedAt: null
+    mergedAt: null
+    workCommits: []
+    workTimestamps: []
+    workAdditions: 0
+    workDeletions: 0
+    workFiles: []
+  - title: "feat(crm): add Onboarding work views"
+    body: >-
+      PR 3 of [docs/crm-onboarding-parity.md](docs/crm-onboarding-parity.md), stacked on #303.
+
+
+      Onboarding's work views, built on CRM's task list and presets rather than new pages:
+
+      - **Queue filter** on Tasks: Approvals (Onboarding's rule: a "Sign a Document" task, or approval words in title,
+      notes, purpo...
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/304
+    repository: Myriad-Advisor-Solutions/myriadas-apps
+    state: open
+    labels: []
+    additions: 426
+    deletions: 23
+    changedFiles: 17
+    author: myriadas-clees
+    createdAt: 2026-11-30T16:17:27Z
+    updatedAt: 2026-12-04T19:58:01Z
+    closedAt: null
+    mergedAt: null
+    workCommits:
+      - &a28
+        sha: 084f8acd132bcac81f7dd919692d32c9dc5b5856
+        message: "fix(crm): give the work views their action icons"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/084f8acd132bcac81f7dd919692d32c9dc5b5856
+        authoredAt: 2026-12-04T18:56:44Z
+        additions: 1
+        deletions: 1
+        filesChanged: 1
+        files:
+          - crm/src/components/home.tsx
+    workTimestamps:
+      - 2026-12-04T18:56:44Z
+    workAdditions: 1
+    workDeletions: 1
+    workFiles:
+      - crm/src/components/home.tsx
+  - title: "feat(crm): run Onboarding workflows and tasks in CRM"
+    body: >-
+      PR 1 of the stack in [docs/crm-onboarding-parity.md](docs/crm-onboarding-parity.md).
+
+
+      - **Task onboarding profile.** Optional `onboarding` on CRM tasks: phase, owner role, required, subject and
+      subcategory, four action states, form, email-template and vendor links, URL attachments, evidence link and...
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/302
+    repository: Myriad-Advisor-Solutions/myriadas-apps
+    state: open
+    labels:
+      - documentation
+      - platform
+    additions: 1626
+    deletions: 205
+    changedFiles: 74
+    author: myriadas-clees
+    createdAt: 2026-11-30T15:56:47Z
+    updatedAt: 2026-12-04T19:58:03Z
+    closedAt: null
+    mergedAt: null
+    workCommits:
+      - &a27
+        sha: 31618dd6c800b038bacc00d6f5e252785e0f8ab1
+        message: "feat(crm): give every action a familiar icon"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/31618dd6c800b038bacc00d6f5e252785e0f8ab1
+        authoredAt: 2026-12-04T18:56:12Z
+        additions: 246
+        deletions: 153
+        filesChanged: 49
+        files:
+          - crm/src/app/globals.css
+          - crm/src/components/account-views.tsx
+          - crm/src/components/activity.css
+          - crm/src/components/activity.tsx
+          - crm/src/components/checklist-action.tsx
+          - crm/src/components/contact-addresses.tsx
+          - crm/src/components/contact-methods.tsx
+          - crm/src/components/contact-relationship.css
+          - crm/src/components/contact-relationship.tsx
+          - crm/src/components/contact-views.tsx
+          - crm/src/components/contact-workflows.tsx
+          - crm/src/components/crm-settings.tsx
+          - crm/src/components/crm-shell.tsx
+          - crm/src/components/csv-import-map.tsx
+          - crm/src/components/csv-import-review.tsx
+          - crm/src/components/csv-import.tsx
+          - crm/src/components/editors.tsx
+          - crm/src/components/feedback.tsx
+          - crm/src/components/global-search.tsx
+          - crm/src/components/home.tsx
+          - crm/src/components/household-views.tsx
+          - crm/src/components/inbox.css
+          - crm/src/components/inbox.tsx
+          - crm/src/components/link-dialogs.tsx
+          - crm/src/components/list-page.tsx
+          - crm/src/components/outreach-context.tsx
+          - crm/src/components/pickers.tsx
+          - crm/src/components/record-parts.tsx
+          - crm/src/components/record-tasks.tsx
+          - crm/src/components/task-board.tsx
+          - crm/src/components/task-calendar.tsx
+          - crm/src/components/task-checklist.tsx
+          - crm/src/components/task-onboarding.tsx
+          - crm/src/components/task-parts.tsx
+          - crm/src/components/task-priorities.tsx
+          - crm/src/components/task-templates.tsx
+          - crm/src/components/task-toolbar.tsx
+          - crm/src/components/tasks.tsx
+          - crm/src/components/timeline.tsx
+          - crm/src/components/ui/action-button.tsx
+          - crm/src/components/ui/fields.tsx
+          - crm/src/components/ui/inline-edit.tsx
+          - crm/src/components/ui/layout.tsx
+          - crm/src/components/ui/list-pager.tsx
+          - crm/src/components/ui/undo-toast.tsx
+          - crm/src/components/workflow-editing.tsx
+          - crm/src/components/workflow-lifecycle.tsx
+          - crm/src/components/workflow-workspace.tsx
+          - crm/src/lib/palette.ts
+      - &a38
+        sha: 7b5d056f879e6ff08916694c9d8a33a509a0b240
+        message: "fix(crm): finish the shared and company icons the screen sweep found"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/7b5d056f879e6ff08916694c9d8a33a509a0b240
+        authoredAt: 2026-12-04T19:12:03Z
+        additions: 4
+        deletions: 3
+        filesChanged: 3
+        files:
+          - crm/src/components/companies.tsx
+          - crm/src/components/record-parts.tsx
+          - packages/ui/src/settings/install-app-settings.tsx
+    workTimestamps:
+      - 2026-12-04T18:56:12Z
+      - 2026-12-04T19:12:03Z
+    workAdditions: 250
+    workDeletions: 156
+    workFiles:
+      - crm/src/app/globals.css
+      - crm/src/components/account-views.tsx
+      - crm/src/components/activity.css
+      - crm/src/components/activity.tsx
+      - crm/src/components/checklist-action.tsx
+      - crm/src/components/companies.tsx
+      - crm/src/components/contact-addresses.tsx
+      - crm/src/components/contact-methods.tsx
+      - crm/src/components/contact-relationship.css
+      - crm/src/components/contact-relationship.tsx
+      - crm/src/components/contact-views.tsx
+      - crm/src/components/contact-workflows.tsx
+      - crm/src/components/crm-settings.tsx
+      - crm/src/components/crm-shell.tsx
+      - crm/src/components/csv-import-map.tsx
+      - crm/src/components/csv-import-review.tsx
+      - crm/src/components/csv-import.tsx
+      - crm/src/components/editors.tsx
+      - crm/src/components/feedback.tsx
+      - crm/src/components/global-search.tsx
+      - crm/src/components/home.tsx
+      - crm/src/components/household-views.tsx
+      - crm/src/components/inbox.css
+      - crm/src/components/inbox.tsx
+      - crm/src/components/link-dialogs.tsx
+      - crm/src/components/list-page.tsx
+      - crm/src/components/outreach-context.tsx
+      - crm/src/components/pickers.tsx
+      - crm/src/components/record-parts.tsx
+      - crm/src/components/record-tasks.tsx
+      - crm/src/components/task-board.tsx
+      - crm/src/components/task-calendar.tsx
+      - crm/src/components/task-checklist.tsx
+      - crm/src/components/task-onboarding.tsx
+      - crm/src/components/task-parts.tsx
+      - crm/src/components/task-priorities.tsx
+      - crm/src/components/task-templates.tsx
+      - crm/src/components/task-toolbar.tsx
+      - crm/src/components/tasks.tsx
+      - crm/src/components/timeline.tsx
+      - crm/src/components/ui/action-button.tsx
+      - crm/src/components/ui/fields.tsx
+      - crm/src/components/ui/inline-edit.tsx
+      - crm/src/components/ui/layout.tsx
+      - crm/src/components/ui/list-pager.tsx
+      - crm/src/components/ui/undo-toast.tsx
+      - crm/src/components/workflow-editing.tsx
+      - crm/src/components/workflow-lifecycle.tsx
+      - crm/src/components/workflow-workspace.tsx
+      - crm/src/lib/palette.ts
+      - packages/ui/src/settings/install-app-settings.tsx
+  - title: "feat(northstar): show top stories in the News Today widget"
+    body: Show the top three stories from the latest written News edition in the Today widget. Compact shows headlines, Half
+      adds why each story matters, and Full adds excerpts. Story buttons open the selected article in the News reader.
+      Loading, error, empty, and older-edition states are handled in the widge...
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/253
+    repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    state: merged
+    labels: []
+    additions: 324
+    deletions: 46
+    changedFiles: 8
+    author: myriadas-clees
+    createdAt: 2026-12-03T22:51:32Z
+    updatedAt: 2026-12-07T03:06:00Z
+    closedAt: 2026-12-07T03:06:00Z
+    mergedAt: 2026-12-07T03:05:59Z
+    workCommits:
+      - &a42
+        sha: 5b19c6a676d037b0b059bcbb40e30dcd06144e2a
+        message: "fix(northstar): write the morning's News edition from Today"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/5b19c6a676d037b0b059bcbb40e30dcd06144e2a
+        authoredAt: 2026-12-04T18:52:07Z
+        additions: 125
+        deletions: 50
+        filesChanged: 6
+        files:
+          - docs/northstar-news.md
+          - northstar/components/news-today-widget.dom.test.tsx
+          - northstar/components/news-today-widget.tsx
+          - northstar/components/news-workspace.tsx
+          - northstar/components/northstar-dashboard.tsx
+          - northstar/lib/news-api.ts
+      - &a44
+        sha: 93532ce8ee5f0c61bee33497dd54966a1c6b488e
+        message: "fix(northstar): shape the News widget's loading state like its stories"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/93532ce8ee5f0c61bee33497dd54966a1c6b488e
+        authoredAt: 2026-12-04T19:01:11Z
+        additions: 17
+        deletions: 4
+        filesChanged: 2
+        files:
+          - northstar/app/news.css
+          - northstar/components/news-today-widget.tsx
+      - &a51
+        sha: b707220dacd3db724be3469a2078908ac2db48d3
+        message: "fix(northstar): keep checking a News edition that is still being written on Today"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/b707220dacd3db724be3469a2078908ac2db48d3
+        authoredAt: 2026-12-04T21:39:21Z
+        additions: 85
+        deletions: 20
+        filesChanged: 3
+        files:
+          - northstar/components/news-today-widget.dom.test.tsx
+          - northstar/components/news-today-widget.tsx
+          - northstar/lib/news-api.ts
+      - &a52
+        sha: f67bbe31cb82119b6616dc4741666847a5155d18
+        message: "test(northstar): control the shared provider deadline in CI"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/f67bbe31cb82119b6616dc4741666847a5155d18
+        authoredAt: 2026-12-04T21:48:14Z
+        additions: 22
+        deletions: 9
+        filesChanged: 1
+        files:
+          - hub/functions/src/northstar-claude-ask.test.ts
+    workTimestamps:
+      - 2026-12-04T18:52:07Z
+      - 2026-12-04T19:01:11Z
+      - 2026-12-04T21:39:21Z
+      - 2026-12-04T21:48:14Z
+    workAdditions: 249
+    workDeletions: 83
+    workFiles:
+      - docs/northstar-news.md
+      - hub/functions/src/northstar-claude-ask.test.ts
+      - northstar/app/news.css
+      - northstar/components/news-today-widget.dom.test.tsx
+      - northstar/components/news-today-widget.tsx
+      - northstar/components/news-workspace.tsx
+      - northstar/components/northstar-dashboard.tsx
+      - northstar/lib/news-api.ts
+issues: []
+events: []
+commitMessages:
+  - repo: Myriad-Advisor-Solutions/myriadas-apps
+    messages:
+      - "fix(compass): add an icon to the Undo toast action"
+      - "fix(compass): give Ask recovery and source actions icons"
+      - "feat(crm): give every action a familiar icon"
+      - "fix(crm): give the work views their action icons"
+      - "fix(crm): give document evidence its action icons"
+      - "fix(crm): give saved views their own save and update icons"
+      - "fix(crm): give vendor intake, decisions and profile their action icons"
+      - "fix(crm): give the vendor lifecycle its action icons"
+      - "fix(crm): give the vendor work view links their icons"
+      - "fix(crm): give palette commands the icons of what they open"
+      - "fix(crm): give vendor views, document sources and new links their icons"
+      - "fix(crm): give the flagged names button its filter icon"
+      - "fix(proforma): update FiNet costs to 2027 pricing"
+      - "fix(crm): finish the shared and company icons the screen sweep found"
+      - "feat(ui): require an icon on every shared button"
+    commits:
+      - *a25
+      - *a26
+      - *a27
+      - *a28
+      - *a29
+      - *a30
+      - *a31
+      - *a32
+      - *a33
+      - *a34
+      - *a35
+      - *a36
+      - *a37
+      - *a38
+      - *a39
+  - repo: Myriad-Advisor-Solutions/ohcpwm-apps
+    messages:
+      - "fix(northstar): preserve urgent text in Outlook previews"
+      - "fix(northstar): show refresh failures in Needs Attention"
+      - "fix(northstar): write the morning's News edition from Today"
+      - "feat(northstar): refresh News on demand, keep scrolling for more stories, and follow your own topics"
+      - "fix(northstar): shape the News widget's loading state like its stories"
+      - "fix(northstar): News uses Claude Haiku 5.5 by default"
+      - "fix(northstar): Briefs use Claude Haiku 5.5 by default"
+      - "feat(northstar): one composer for adding and describing station topics"
+      - "fix(northstar): recover Microsoft 365 loading automatically and remove Retry buttons"
+      - "fix(northstar): keep on-demand News writes alongside morning editions"
+      - "test(northstar): isolate Microsoft recovery from the News widget"
+      - "fix(northstar): keep checking a News edition that is still being written on Today"
+      - "test(northstar): control the shared provider deadline in CI"
+      - "fix(northstar): show outages with placeholders instead of status copy"
+      - "fix(northstar): keep the To Do card full width on narrow screens"
+      - "fix(northstar): pause automatic news batches when no stories arrive"
+    commits:
+      - *a40
+      - *a41
+      - *a42
+      - *a43
+      - *a44
+      - *a45
+      - *a46
+      - *a47
+      - *a48
+      - *a49
+      - *a50
+      - *a51
+      - *a52
+      - *a53
+      - *a54
+      - *a55
+releases: []
+externalContributions: []
+codeReviews: []
+reviewComments: []
+aiReviews:
+  codex:
+    prsReviewed: 3
+    comments: 4
+    reviews: 3
+    fixed: 0
+  cursor:
+    prsReviewed: 0
+    comments: 0
+    reviews: 0
+    fixed: 0
+  prsReviewed: 3
+  comments: 4
+  reviews: 3
+  fixed: 0
+hoursInputs:
+  timestamps:
+    - 2026-12-04T18:54:17Z
+    - 2026-12-04T18:55:47Z
+    - 2026-12-04T18:56:12Z
+    - 2026-12-04T18:56:44Z
+    - 2026-12-04T18:57:00Z
+    - 2026-12-04T18:57:09Z
+    - 2026-12-04T18:57:47Z
+    - 2026-12-04T18:58:27Z
+    - 2026-12-04T18:59:00Z
+    - 2026-12-04T18:59:33Z
+    - 2026-12-04T19:01:00Z
+    - 2026-12-04T19:01:33Z
+    - 2026-12-04T19:07:46Z
+    - 2026-12-04T19:12:03Z
+    - 2026-12-04T20:04:21Z
+    - 2026-12-04T18:37:35Z
+    - 2026-12-04T18:48:40Z
+    - 2026-12-04T18:52:07Z
+    - 2026-12-04T18:59:14Z
+    - 2026-12-04T19:01:11Z
+    - 2026-12-04T19:07:11Z
+    - 2026-12-04T19:22:49Z
+    - 2026-12-04T19:48:48Z
+    - 2026-12-04T20:03:35Z
+    - 2026-12-04T21:36:57Z
+    - 2026-12-04T21:38:05Z
+    - 2026-12-04T21:39:21Z
+    - 2026-12-04T21:48:14Z
+    - 2026-12-04T21:56:54Z
+    - 2026-12-04T22:04:01Z
+    - 2026-12-04T22:05:24Z
+    - 2026-12-04T18:57:43Z
+    - 2026-12-04T19:07:56Z
+    - 2026-12-04T19:07:46Z
+    - 2026-12-04T21:33:35Z
+    - 2026-12-04T20:04:21Z
+    - 2026-12-04T18:38:17Z
+    - 2026-12-04T18:37:35Z
+    - 2026-12-04T18:48:40Z
+    - 2026-12-04T20:03:44Z
+    - 2026-12-04T20:03:35Z
+    - 2026-12-04T21:38:05Z
+    - 2026-12-04T21:56:54Z
+    - 2026-12-04T22:04:01Z
+    - 2026-12-04T18:59:35Z
+    - 2026-12-04T18:59:14Z
+    - 2026-12-04T19:07:11Z
+    - 2026-12-04T19:22:49Z
+    - 2026-12-04T19:48:48Z
+    - 2026-12-04T21:36:57Z
+    - 2026-12-04T22:05:24Z
+  volume:
+    pullRequests:
+      - additions: 1
+        deletions: 1
+        state: open
+        dailyWork: true
+        filesChanged: 1
+        testFilesChanged: 0
+        commitCount: 1
+      - additions: 73
+        deletions: 45
+        state: open
+        dailyWork: true
+        filesChanged: 12
+        testFilesChanged: 6
+        commitCount: 1
+      - additions: 4
+        deletions: 15
+        state: open
+        dailyWork: true
+        filesChanged: 2
+        testFilesChanged: 0
+        commitCount: 1
+      - additions: 850
+        deletions: 482
+        state: open
+        dailyWork: true
+        filesChanged: 167
+        testFilesChanged: 4
+        commitCount: 1
+      - additions: 23
+        deletions: 11
+        state: open
+        dailyWork: true
+        filesChanged: 6
+        testFilesChanged: 0
+        commitCount: 1
+      - additions: 11
+        deletions: 11
+        state: open
+        dailyWork: true
+        filesChanged: 1
+        testFilesChanged: 0
+        commitCount: 1
+      - additions: 6
+        deletions: 2
+        state: open
+        dailyWork: true
+        filesChanged: 1
+        testFilesChanged: 0
+        commitCount: 1
+      - additions: 19
+        deletions: 10
+        state: open
+        dailyWork: true
+        filesChanged: 4
+        testFilesChanged: 0
+        commitCount: 1
+      - additions: 15
+        deletions: 4
+        state: open
+        dailyWork: true
+        filesChanged: 4
+        testFilesChanged: 1
+        commitCount: 1
+      - additions: 22
+        deletions: 12
+        state: open
+        dailyWork: true
+        filesChanged: 5
+        testFilesChanged: 0
+        commitCount: 1
+      - additions: 3
+        deletions: 3
+        state: open
+        dailyWork: true
+        filesChanged: 1
+        testFilesChanged: 0
+        commitCount: 1
+      - additions: 4
+        deletions: 3
+        state: open
+        dailyWork: true
+        filesChanged: 2
+        testFilesChanged: 0
+        commitCount: 1
+      - additions: 1
+        deletions: 1
+        state: open
+        dailyWork: true
+        filesChanged: 1
+        testFilesChanged: 0
+        commitCount: 1
+      - additions: 250
+        deletions: 156
+        state: open
+        dailyWork: true
+        filesChanged: 51
+        testFilesChanged: 0
+        commitCount: 2
+      - additions: 41
+        deletions: 5
+        state: merged
+        dailyWork: true
+        filesChanged: 7
+        testFilesChanged: 3
+        commitCount: 2
+      - additions: 765
+        deletions: 488
+        state: merged
+        dailyWork: true
+        filesChanged: 17
+        testFilesChanged: 3
+        commitCount: 4
+      - additions: 249
+        deletions: 83
+        state: merged
+        dailyWork: true
+        filesChanged: 8
+        testFilesChanged: 2
+        commitCount: 4
+      - additions: 588
+        deletions: 134
+        state: merged
+        dailyWork: true
+        filesChanged: 19
+        testFilesChanged: 5
+        commitCount: 6
+      - additions: 0
+        deletions: 0
+        state: open
+    reviewCount: 0
+    reviewCommentCount: 0
+    commitCount: 0
+    commitAdditions: 0
+    commitDeletions: 0
+    commitStatsCount: 0
+    commitUnits: []
+  options:
+    gapMinutes: 90
+    maxSessionHours: 6
+    minimumHours: 8
+hoursEstimate:
+  version: "2.3"
+  hours: 39.1
+  sessions: 1
+  sessionHours: 3.5
+  volumeHours: 84.3
+  compressedVolumeHours: 39.1
+  gapMinutes: 90
+  maxSessionHours: 6
+  note: "Estimated work delivered (manual engineering effort): a modeled estimate of the time one engineer would need to
+    deliver the same changes without AI assistance, based on PR scope, reviews, and commits. It is not actual hours
+    worked or measured time saved. Very busy days count with diminishing returns."
+stakeholderSummary: ""
