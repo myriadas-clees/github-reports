@@ -1,0 +1,105 @@
+title: Dec 7
+subtitle: northstar, compass & isolate support
+overview: ""
+summaries:
+  - type: repo-summary
+    heading: Projects worked on
+    body: Activity spanned Myriad-Advisor-Solutions/ohcpwm-apps and Myriad-Advisor-Solutions/myriadas-apps.
+    chips:
+      - label: Myriad-Advisor-Solutions/ohcpwm-apps
+        value: 12 PRs
+      - label: Myriad-Advisor-Solutions/myriadas-apps
+        value: 4 PRs
+  - type: commit-summary
+    heading: Commits and line changes
+    body: 77 commits with +9,301 / −2,229 lines.
+    chips:
+      - label: Commits
+        value: "77"
+        color: green
+      - label: Additions
+        value: +9,301
+        color: green
+      - label: Deletions
+        value: −2,229
+        color: red
+  - type: review-summary
+    heading: Reviews
+    body: 5 reviews with 5 comments.
+    chips:
+      - label: Reviews
+        value: "5"
+      - label: Comments
+        value: "5"
+  - type: review-summary
+    heading: AI code reviews
+    body: "Codex/Cursor reviews done today (from GitHub PR data): Codex: 6 reviews, 8 comments, 5 PRs."
+    chips:
+      - label: Codex
+        value: 6 reviews · 8 comments · 5 PRs
+  - type: activity-pattern
+    heading: Manual effort estimate
+    body: "Estimated work delivered (manual engineering effort): a modeled estimate of the time one engineer would need to
+      deliver the same changes without AI assistance, based on PR scope, reviews, and commits. It is not actual hours
+      worked or measured time saved. Very busy days count with diminishing returns."
+    chips:
+      - label: Manual effort estimate
+        value: ~7.5 engineer-days
+highlights:
+  - type: pr
+    title: "fix(northstar): publish sourced News stories and report writer failures"
+    repo: Myriad-Advisor-Solutions/ohcpwm-apps
+    meta: integrated · +346 −217
+    body: Northstar's four-hour recovery window reopened the edition, but the advisor reported only one more story. This
+      change addresses reproducible losses in the writer path and makes the next production run
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/270
+  - type: pr
+    title: "fix(northstar): reload News for a new day when a page was left open"
+    repo: Myriad-Advisor-Solutions/ohcpwm-apps
+    meta: integrated · +51 −2
+    body: An advisor reported seeing only Dec 5 articles on Dec 7. News reads and writes the edition only when it mounts or
+      after a station change or retry. A tab left open overnight keeps showing the old day's
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/267
+  - type: pr
+    title: "fix(northstar): resume stalled News editions within the same day"
+    repo: Myriad-Advisor-Solutions/ohcpwm-apps
+    meta: integrated · +312 −157
+    body: Northstar could leave an edition parked at four stories after an earlier recovery spent the day's only
+      client-mismatch reset. This change lets the next normal News or Today load recover a legacy editi
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/269
+  - type: pr
+    title: "fix(northstar): keep News search hints out of interest checks"
+    repo: Myriad-Advisor-Solutions/ohcpwm-apps
+    meta: integrated · +129 −14
+    body: |-
+      A Technology station with an "AI" focus burns most of its daily writer budget on `interest_overlap` rejections.
+
+      ## Cause
+      The planner and writer interest checks read a subject's **search hints** as if
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/266
+  - type: pr
+    title: Add a local PR review preflight skill
+    repo: Myriad-Advisor-Solutions/ohcpwm-apps
+    meta: integrated · +849 −370
+    body: >-
+      Recurring review findings around retries, access boundaries, financial outputs, and release artifacts often
+      surface only after a PR is open.
+
+
+      - Add `$pr-review-preflight` and link it from `AGENTS.md` 
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/268
+ticker:
+  - label: INTEGRATED
+    text: '@myriadas-clees completed "fix(northstar): publish sourced News stories and report writer failures" in
+      Myriad-Advisor-Solutions/ohcpwm-apps'
+  - label: INTEGRATED
+    text: '@myriadas-clees completed "fix(northstar): reload News for a new day when a page was left open" in
+      Myriad-Advisor-Solutions/ohcpwm-apps'
+  - label: INTEGRATED
+    text: '@myriadas-clees completed "fix(northstar): resume stalled News editions within the same day" in
+      Myriad-Advisor-Solutions/ohcpwm-apps'
+  - label: INTEGRATED
+    text: '@myriadas-clees completed "fix(northstar): keep News search hints out of interest checks" in
+      Myriad-Advisor-Solutions/ohcpwm-apps'
+  - label: INTEGRATED
+    text: '@myriadas-clees completed "Add a local PR review preflight skill" in Myriad-Advisor-Solutions/ohcpwm-apps'

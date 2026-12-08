@@ -1,0 +1,2846 @@
+username: myriadas-clees
+avatarUrl: https://avatars.githubusercontent.com/u/293971366?v=4
+profile:
+  name: Carleton "CJ" Lees
+  bio: ""
+  company: null
+  location: null
+  followers: 0
+  following: 0
+  publicRepos: 1
+dateRange:
+  from: 2026-12-07
+  to: 2026-12-07
+stats:
+  totalCommits: 77
+  totalAdditions: 9301
+  totalDeletions: 2229
+  prsOpened: 16
+  prsMerged: 14
+  prsInProgress: 4
+  prsReviewed: 5
+  reviewComments: 5
+  issuesOpened: 0
+  issuesClosed: 0
+  estimatedHours: 58.1
+dailyCommits:
+  - date: 2026-12-07
+    count: 77
+repositories:
+  - name: Myriad-Advisor-Solutions/ohcpwm-apps
+    commits: 36
+    prsOpened: 12
+    prsMerged: 12
+    issuesOpened: 0
+    issuesClosed: 0
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps
+  - name: Myriad-Advisor-Solutions/myriadas-apps
+    commits: 41
+    prsOpened: 4
+    prsMerged: 2
+    issuesOpened: 0
+    issuesClosed: 0
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps
+pullRequests:
+  - title: "fix(northstar): publish sourced News stories and report writer failures"
+    body: >-
+      Northstar's four-hour recovery window reopened the edition, but the advisor reported only one more story. This
+      change addresses reproducible losses in the writer path and makes the next production run diagnosable from the
+      advisor's browser.
+
+
+      **Product assumption.** A full edition of distinct, source...
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/270
+    repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    state: merged
+    labels: []
+    additions: 346
+    deletions: 217
+    changedFiles: 8
+    author: myriadas-clees
+    createdAt: 2026-12-07T20:20:11Z
+    updatedAt: 2026-12-07T20:26:34Z
+    closedAt: 2026-12-07T20:26:33Z
+    mergedAt: 2026-12-07T20:26:33Z
+    workCommits:
+      - &a74
+        sha: f967d52260d85ab57df41055b82e515bf41eba63
+        message: "fix(northstar): publish sourced News stories and report writer failures"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/f967d52260d85ab57df41055b82e515bf41eba63
+        authoredAt: 2026-12-07T20:19:44Z
+        additions: 346
+        deletions: 217
+        filesChanged: 8
+        files:
+          - hub/functions/src/northstar-claude-brief.test.ts
+          - hub/functions/src/northstar-claude-brief.ts
+          - hub/functions/src/northstar-claude-stream.fixture.ts
+          - hub/functions/src/northstar-news-edition.test.ts
+          - hub/functions/src/northstar-news-edition.ts
+          - hub/functions/src/northstar-news-plan.ts
+          - hub/functions/src/northstar-news-store.ts
+          - packages/contracts/src/northstar-news.ts
+    workTimestamps:
+      - 2026-12-07T20:19:44Z
+    workAdditions: 346
+    workDeletions: 217
+    workFiles:
+      - hub/functions/src/northstar-claude-brief.test.ts
+      - hub/functions/src/northstar-claude-brief.ts
+      - hub/functions/src/northstar-claude-stream.fixture.ts
+      - hub/functions/src/northstar-news-edition.test.ts
+      - hub/functions/src/northstar-news-edition.ts
+      - hub/functions/src/northstar-news-plan.ts
+      - hub/functions/src/northstar-news-store.ts
+      - packages/contracts/src/northstar-news.ts
+  - title: "fix(northstar): reload News for a new day when a page was left open"
+    body: >-
+      An advisor reported seeing only Dec 5 articles on Dec 7. News reads and writes the edition only when it mounts or
+      after a station change or retry. A tab left open overnight keeps showing the old day's edition until a manual
+      reload.
+
+
+      ## Change
+
+      - **News reloads the edition for a new day.** When the ad...
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/267
+    repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    state: merged
+    labels: []
+    additions: 51
+    deletions: 2
+    changedFiles: 3
+    author: myriadas-clees
+    createdAt: 2026-12-07T17:30:07Z
+    updatedAt: 2026-12-07T17:40:12Z
+    closedAt: 2026-12-07T17:40:12Z
+    mergedAt: 2026-12-07T17:40:12Z
+    workCommits:
+      - &a71
+        sha: ee0d18552a8926d049158ec6d0d8157a151d0bc8
+        message: "fix(northstar): reload News for a new day when a page was left open"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/ee0d18552a8926d049158ec6d0d8157a151d0bc8
+        authoredAt: 2026-12-07T17:29:59Z
+        additions: 51
+        deletions: 2
+        filesChanged: 3
+        files:
+          - northstar/components/news-workspace.tsx
+          - northstar/lib/news-edition-load.test.ts
+          - northstar/lib/news-edition-load.ts
+    workTimestamps:
+      - 2026-12-07T17:29:59Z
+    workAdditions: 51
+    workDeletions: 2
+    workFiles:
+      - northstar/components/news-workspace.tsx
+      - northstar/lib/news-edition-load.test.ts
+      - northstar/lib/news-edition-load.ts
+  - title: "fix(northstar): resume stalled News editions within the same day"
+    body: >-
+      Northstar could leave an edition parked at four stories after an earlier recovery spent the day's only
+      client-mismatch reset. This change lets the next normal News or Today load recover a legacy edition with missing
+      scheduled coverage, even after that reset was used.
+
+
+      The server verifies durable pub...
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/269
+    repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    state: merged
+    labels: []
+    additions: 312
+    deletions: 157
+    changedFiles: 9
+    author: myriadas-clees
+    createdAt: 2026-12-07T19:34:28Z
+    updatedAt: 2026-12-07T19:55:37Z
+    closedAt: 2026-12-07T19:55:37Z
+    mergedAt: 2026-12-07T19:55:37Z
+    workCommits:
+      - &a73
+        sha: dbeef4f4c0be72f109b1f7919974f2a8e1243a53
+        message: "fix(northstar): resume stalled News editions within the same day"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/dbeef4f4c0be72f109b1f7919974f2a8e1243a53
+        authoredAt: 2026-12-07T19:32:05Z
+        additions: 312
+        deletions: 157
+        filesChanged: 9
+        files:
+          - hub/functions/src/northstar-news-edition.test.ts
+          - hub/functions/src/northstar-news-edition.ts
+          - hub/functions/src/northstar-news-plan.ts
+          - hub/functions/src/northstar-news-store.ts
+          - northstar/components/news-edition-view.tsx
+          - northstar/components/news-workspace.tsx
+          - northstar/lib/news-edition-load.test.ts
+          - northstar/lib/news-edition-load.ts
+          - packages/contracts/src/northstar-news.ts
+    workTimestamps:
+      - 2026-12-07T19:32:05Z
+    workAdditions: 312
+    workDeletions: 157
+    workFiles:
+      - hub/functions/src/northstar-news-edition.test.ts
+      - hub/functions/src/northstar-news-edition.ts
+      - hub/functions/src/northstar-news-plan.ts
+      - hub/functions/src/northstar-news-store.ts
+      - northstar/components/news-edition-view.tsx
+      - northstar/components/news-workspace.tsx
+      - northstar/lib/news-edition-load.test.ts
+      - northstar/lib/news-edition-load.ts
+      - packages/contracts/src/northstar-news.ts
+  - title: "fix(northstar): keep News search hints out of interest checks"
+    body: >-
+      A Technology station with an "AI" focus burns most of its daily writer budget on `interest_overlap` rejections.
+
+
+      ## Cause
+
+      The planner and writer interest checks read a subject's **search hints** as if they described the story. Search
+      hints only guide research and often name entities beside the subje...
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/266
+    repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    state: merged
+    labels: []
+    additions: 129
+    deletions: 14
+    changedFiles: 3
+    author: myriadas-clees
+    createdAt: 2026-12-07T17:04:38Z
+    updatedAt: 2026-12-07T17:18:55Z
+    closedAt: 2026-12-07T17:18:55Z
+    mergedAt: 2026-12-07T17:18:55Z
+    workCommits:
+      - &a69
+        sha: 1415c1874bd6fd94dd4f4310847a45c99407491a
+        message: "fix(northstar): keep News search hints out of interest checks"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/1415c1874bd6fd94dd4f4310847a45c99407491a
+        authoredAt: 2026-12-07T17:04:03Z
+        additions: 30
+        deletions: 5
+        filesChanged: 3
+        files:
+          - hub/functions/src/northstar-news-edition.test.ts
+          - hub/functions/src/northstar-news-edition.ts
+          - hub/functions/src/northstar-news-plan.ts
+      - &a70
+        sha: a082c7199f58938ad7a8b00df50b79ddd0121c1d
+        message: Merge branch 'main' into clees/northstar-news-writer-failures
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/a082c7199f58938ad7a8b00df50b79ddd0121c1d
+        authoredAt: 2026-12-07T17:12:21Z
+        additions: 99
+        deletions: 9
+        filesChanged: 3
+        files:
+          - northstar/components/news-reader.tsx
+          - northstar/lib/news-api.test.ts
+          - northstar/lib/news-api.ts
+    workTimestamps:
+      - 2026-12-07T17:04:03Z
+      - 2026-12-07T17:12:21Z
+    workAdditions: 129
+    workDeletions: 14
+    workFiles:
+      - hub/functions/src/northstar-news-edition.test.ts
+      - hub/functions/src/northstar-news-edition.ts
+      - hub/functions/src/northstar-news-plan.ts
+      - northstar/components/news-reader.tsx
+      - northstar/lib/news-api.test.ts
+      - northstar/lib/news-api.ts
+  - title: Add a local PR review preflight skill
+    body: >-
+      Recurring review findings around retries, access boundaries, financial outputs, and release artifacts often
+      surface only after a PR is open.
+
+
+      - Add `$pr-review-preflight` and link it from `AGENTS.md` for relevant changes before opening or updating a PR.
+
+      - Review the intended base and task-owned loca...
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/268
+    repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    state: merged
+    labels: []
+    additions: 849
+    deletions: 370
+    changedFiles: 2
+    author: myriadas-clees
+    createdAt: 2026-12-07T19:11:16Z
+    updatedAt: 2026-12-07T20:53:52Z
+    closedAt: 2026-12-07T20:53:52Z
+    mergedAt: 2026-12-07T20:53:52Z
+    workCommits:
+      - &a72
+        sha: 9fd65649211544547375edd16fb61aa404c7be26
+        message: "docs: add PR review preflight guidance"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/9fd65649211544547375edd16fb61aa404c7be26
+        authoredAt: 2026-12-07T19:09:50Z
+        additions: 31
+        deletions: 0
+        filesChanged: 2
+        files:
+          - .agents/skills/pr-review-preflight/SKILL.md
+          - AGENTS.md
+      - &a75
+        sha: d285a6e7ef01cb0b38a8c4fc950ad2080a89e38c
+        message: Merge branch 'main' into feat/analyze-pr-reviews
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/d285a6e7ef01cb0b38a8c4fc950ad2080a89e38c
+        authoredAt: 2026-12-07T20:43:29Z
+        additions: 818
+        deletions: 370
+        filesChanged: 15
+        files:
+          - hub/functions/src/northstar-claude-brief.test.ts
+          - hub/functions/src/northstar-claude-brief.ts
+          - hub/functions/src/northstar-claude-stream.fixture.ts
+          - hub/functions/src/northstar-news-edition.test.ts
+          - hub/functions/src/northstar-news-edition.ts
+          - hub/functions/src/northstar-news-plan.ts
+          - hub/functions/src/northstar-news-store.ts
+          - northstar/components/news-edition-view.tsx
+          - northstar/components/news-reader.tsx
+          - northstar/components/news-workspace.tsx
+          - northstar/lib/news-api.test.ts
+          - northstar/lib/news-api.ts
+          - northstar/lib/news-edition-load.test.ts
+          - northstar/lib/news-edition-load.ts
+          - packages/contracts/src/northstar-news.ts
+    workTimestamps:
+      - 2026-12-07T19:09:50Z
+      - 2026-12-07T20:43:29Z
+    workAdditions: 849
+    workDeletions: 370
+    workFiles:
+      - .agents/skills/pr-review-preflight/SKILL.md
+      - AGENTS.md
+      - hub/functions/src/northstar-claude-brief.test.ts
+      - hub/functions/src/northstar-claude-brief.ts
+      - hub/functions/src/northstar-claude-stream.fixture.ts
+      - hub/functions/src/northstar-news-edition.test.ts
+      - hub/functions/src/northstar-news-edition.ts
+      - hub/functions/src/northstar-news-plan.ts
+      - hub/functions/src/northstar-news-store.ts
+      - northstar/components/news-edition-view.tsx
+      - northstar/components/news-reader.tsx
+      - northstar/components/news-workspace.tsx
+      - northstar/lib/news-api.test.ts
+      - northstar/lib/news-api.ts
+      - northstar/lib/news-edition-load.test.ts
+      - northstar/lib/news-edition-load.ts
+      - packages/contracts/src/northstar-news.ts
+  - title: "fix(northstar): recover today's News edition when writing stops early"
+    body: >-
+      An advisor set to 12 stories who follows only Technology sees one article with "Northstar has used today's writing
+      allowance". Production shows status `exhausted`, a single `topic:technology` section with 1 article, and
+      `articleCount: 12`.
+
+
+      ## Causes (reproduced in tests with that exact fixture)
+
+      - *...
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/263
+    repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    state: merged
+    labels: []
+    additions: 338
+    deletions: 33
+    changedFiles: 5
+    author: myriadas-clees
+    createdAt: 2026-12-07T15:25:42Z
+    updatedAt: 2026-12-07T15:35:17Z
+    closedAt: 2026-12-07T15:35:16Z
+    mergedAt: 2026-12-07T15:35:16Z
+    workCommits:
+      - &a62
+        sha: 707aabc288b86c071b384fa7dbdee0a71770ea01
+        message: "fix(northstar): recover today's published News edition"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/707aabc288b86c071b384fa7dbdee0a71770ea01
+        authoredAt: 2026-12-07T15:24:57Z
+        additions: 338
+        deletions: 33
+        filesChanged: 5
+        files:
+          - hub/functions/src/northstar-local-store.ts
+          - hub/functions/src/northstar-news-edition.test.ts
+          - hub/functions/src/northstar-news-edition.ts
+          - hub/functions/src/northstar-news-profile.test.ts
+          - hub/functions/src/northstar-news-store.ts
+    workTimestamps:
+      - 2026-12-07T15:24:57Z
+    workAdditions: 338
+    workDeletions: 33
+    workFiles:
+      - hub/functions/src/northstar-local-store.ts
+      - hub/functions/src/northstar-news-edition.test.ts
+      - hub/functions/src/northstar-news-edition.ts
+      - hub/functions/src/northstar-news-profile.test.ts
+      - hub/functions/src/northstar-news-store.ts
+  - title: "fix(northstar): reopen News stories instantly from the tab's cache"
+    body: >-
+      Opening story A, then story B, then A again showed the loading state and fetched A from scratch. The reader called
+      `fetchNewsStory` on every open with no cache.
+
+
+      ## Change
+
+      - **In-memory cache.** `fetchNewsStory` keeps the last 30 opened stories for the tab. Nothing is persisted, so no
+      article text o...
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/265
+    repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    state: merged
+    labels: []
+    additions: 114
+    deletions: 24
+    changedFiles: 3
+    author: myriadas-clees
+    createdAt: 2026-12-07T16:48:22Z
+    updatedAt: 2026-12-07T17:03:53Z
+    closedAt: 2026-12-07T17:03:53Z
+    mergedAt: 2026-12-07T17:03:53Z
+    workCommits:
+      - &a67
+        sha: 14257124d62a93fa7828009dc8fe88571429f61d
+        message: "fix(northstar): reopen News stories instantly from the tab's cache"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/14257124d62a93fa7828009dc8fe88571429f61d
+        authoredAt: 2026-12-07T16:48:14Z
+        additions: 52
+        deletions: 7
+        filesChanged: 3
+        files:
+          - northstar/components/news-reader.tsx
+          - northstar/lib/news-api.test.ts
+          - northstar/lib/news-api.ts
+      - &a68
+        sha: 8bc2dc0f822da3204500ecb808556a37bb22570b
+        message: "fix(northstar): scope the News story cache to one advisor and keep unchanged stories for read-aloud"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/8bc2dc0f822da3204500ecb808556a37bb22570b
+        authoredAt: 2026-12-07T16:53:26Z
+        additions: 62
+        deletions: 17
+        filesChanged: 3
+        files:
+          - northstar/components/news-reader.tsx
+          - northstar/lib/news-api.test.ts
+          - northstar/lib/news-api.ts
+    workTimestamps:
+      - 2026-12-07T16:48:14Z
+      - 2026-12-07T16:53:26Z
+    workAdditions: 114
+    workDeletions: 24
+    workFiles:
+      - northstar/components/news-reader.tsx
+      - northstar/lib/news-api.test.ts
+      - northstar/lib/news-api.ts
+  - title: "fix(northstar): keep today's published News visible after station changes"
+    body: >-
+      ## Problem
+
+      After an advisor changed their station (arrangement or pinned topics), today's articles written under the earlier
+      station disappeared from News: only sections in the current station were shown. Those hidden articles still
+      counted toward the daily 12, so News showed one story with "You're ...
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/261
+    repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    state: merged
+    labels: []
+    additions: 82
+    deletions: 22
+    changedFiles: 6
+    author: myriadas-clees
+    createdAt: 2026-12-07T14:55:48Z
+    updatedAt: 2026-12-07T15:02:48Z
+    closedAt: 2026-12-07T15:02:48Z
+    mergedAt: 2026-12-07T15:02:48Z
+    workCommits:
+      - &a60
+        sha: 1278911172c7c1ca023a53a812940c91f8d38b01
+        message: "fix(northstar): keep today's published news visible"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/1278911172c7c1ca023a53a812940c91f8d38b01
+        authoredAt: 2026-12-07T14:52:32Z
+        additions: 82
+        deletions: 22
+        filesChanged: 6
+        files:
+          - hub/functions/src/northstar-news-edition.test.ts
+          - hub/functions/src/northstar-news-edition.ts
+          - northstar/components/news-edition-view.tsx
+          - northstar/components/news-workspace.tsx
+          - northstar/lib/news-api.ts
+          - packages/contracts/src/northstar-news.ts
+    workTimestamps:
+      - 2026-12-07T14:52:32Z
+    workAdditions: 82
+    workDeletions: 22
+    workFiles:
+      - hub/functions/src/northstar-news-edition.test.ts
+      - hub/functions/src/northstar-news-edition.ts
+      - northstar/components/news-edition-view.tsx
+      - northstar/components/news-workspace.tsx
+      - northstar/lib/news-api.ts
+      - packages/contracts/src/northstar-news.ts
+  - title: "fix(northstar): reconcile stalled News editions with the reader's visible count"
+    body: >-
+      After #263, an advisor set to 12 stories still sees 2 with status `exhausted`. Write attempts spent by failures
+      earlier in the day block more writing even though the reader can see that stories are missing.
+
+
+      ## Change
+
+      - **The page reports what it shows.** News sends today's visible automatic-article...
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/264
+    repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    state: merged
+    labels: []
+    additions: 239
+    deletions: 49
+    changedFiles: 10
+    author: myriadas-clees
+    createdAt: 2026-12-07T15:58:58Z
+    updatedAt: 2026-12-07T16:11:27Z
+    closedAt: 2026-12-07T16:11:27Z
+    mergedAt: 2026-12-07T16:11:27Z
+    workCommits:
+      - &a64
+        sha: 79d558786d77f5350d4f31716e06a863bc0cb969
+        message: "fix(northstar): reconcile stalled News editions with visible counts"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/79d558786d77f5350d4f31716e06a863bc0cb969
+        authoredAt: 2026-12-07T15:57:01Z
+        additions: 207
+        deletions: 39
+        filesChanged: 9
+        files:
+          - hub/functions/src/northstar-news-edition.test.ts
+          - hub/functions/src/northstar-news-edition.ts
+          - hub/functions/src/northstar-news-store.ts
+          - northstar/components/news-dashboard.fixture.tsx
+          - northstar/components/news-workspace.tsx
+          - northstar/lib/news-api.test.ts
+          - northstar/lib/news-api.ts
+          - northstar/lib/news-edition-load.ts
+          - packages/contracts/src/northstar-news.ts
+      - &a65
+        sha: 157716258e3e654faf50cef0adba8bd08efe96dd
+        message: "fix(northstar): report no visible News count before today's edition loads"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/157716258e3e654faf50cef0adba8bd08efe96dd
+        authoredAt: 2026-12-07T15:58:49Z
+        additions: 9
+        deletions: 7
+        filesChanged: 3
+        files:
+          - northstar/components/news-workspace.tsx
+          - northstar/lib/news-api.ts
+          - northstar/lib/news-edition-load.ts
+      - &a66
+        sha: c1d8d24cf555d8eea6ee8f8a90a934d749915977
+        message: "fix(northstar): send the first read's visible count with the initial News write"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/c1d8d24cf555d8eea6ee8f8a90a934d749915977
+        authoredAt: 2026-12-07T16:01:40Z
+        additions: 23
+        deletions: 3
+        filesChanged: 2
+        files:
+          - northstar/lib/news-edition-load.test.ts
+          - northstar/lib/news-edition-load.ts
+    workTimestamps:
+      - 2026-12-07T15:57:01Z
+      - 2026-12-07T15:58:49Z
+      - 2026-12-07T16:01:40Z
+    workAdditions: 239
+    workDeletions: 49
+    workFiles:
+      - hub/functions/src/northstar-news-edition.test.ts
+      - hub/functions/src/northstar-news-edition.ts
+      - hub/functions/src/northstar-news-store.ts
+      - northstar/components/news-dashboard.fixture.tsx
+      - northstar/components/news-workspace.tsx
+      - northstar/lib/news-api.test.ts
+      - northstar/lib/news-api.ts
+      - northstar/lib/news-edition-load.test.ts
+      - northstar/lib/news-edition-load.ts
+      - packages/contracts/src/northstar-news.ts
+  - title: 'fix(northstar): News lead card layout and "Written by Northstar" byline'
+    body: >-
+      Ships the approved News lead-card fix on its own.
+
+
+      1. **Lead card layout.** The lead's text sits in the left column. The right column holds a "Why it matters" aside,
+      fitted to whole lines with an ellipsis (`useFittedWhyLines`), with the actions underneath, level with the byline.
+      Below 1000px content...
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/260
+    repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    state: merged
+    labels: []
+    additions: 95
+    deletions: 36
+    changedFiles: 4
+    author: myriadas-clees
+    createdAt: 2026-12-07T14:11:44Z
+    updatedAt: 2026-12-07T14:22:28Z
+    closedAt: 2026-12-07T14:22:28Z
+    mergedAt: 2026-12-07T14:22:28Z
+    workCommits:
+      - &a57
+        sha: ef0581e2d5ec5cda5a25f462419b85f5867f783d
+        message: "fix(northstar): News lead card sets why-it-matters and actions in a right column; Northstar articles say
+          Written by Northstar"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/ef0581e2d5ec5cda5a25f462419b85f5867f783d
+        authoredAt: 2026-12-07T14:11:25Z
+        additions: 95
+        deletions: 36
+        filesChanged: 4
+        files:
+          - northstar/app/news.css
+          - northstar/components/news-reader.tsx
+          - northstar/components/news-story-row.tsx
+          - northstar/lib/news-model.ts
+    workTimestamps:
+      - 2026-12-07T14:11:25Z
+    workAdditions: 95
+    workDeletions: 36
+    workFiles:
+      - northstar/app/news.css
+      - northstar/components/news-reader.tsx
+      - northstar/components/news-story-row.tsx
+      - northstar/lib/news-model.ts
+  - title: Fix Northstar News dropping published stories on reload
+    body: >-
+      ## Problem
+
+
+      Northstar News can reload with only one story even when today's edition contains several published articles. The
+      API applied the station's current per-slot count to stored sections. Reducing a station from four articles to one
+      reproduced the loss through the real GET handler while storag...
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/259
+    repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    state: merged
+    labels: []
+    additions: 34
+    deletions: 11
+    changedFiles: 2
+    author: myriadas-clees
+    createdAt: 2026-12-07T13:17:25Z
+    updatedAt: 2026-12-07T14:00:20Z
+    closedAt: 2026-12-07T14:00:19Z
+    mergedAt: 2026-12-07T14:00:19Z
+    workCommits:
+      - &a56
+        sha: 77498ebf5baf948034bf730b530e096732f94af9
+        message: "fix(northstar): keep published news on reload"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/77498ebf5baf948034bf730b530e096732f94af9
+        authoredAt: 2026-12-07T13:17:04Z
+        additions: 34
+        deletions: 11
+        filesChanged: 2
+        files:
+          - hub/functions/src/northstar-news-edition.test.ts
+          - hub/functions/src/northstar-news-edition.ts
+    workTimestamps:
+      - 2026-12-07T13:17:04Z
+    workAdditions: 34
+    workDeletions: 11
+    workFiles:
+      - hub/functions/src/northstar-news-edition.test.ts
+      - hub/functions/src/northstar-news-edition.ts
+  - title: "feat(northstar): Stories page with History, @news story writing, and redesigned station setup"
+    body: >-
+      Thursday feature release for Northstar News. The user approved the screenshots for every visible change. Hold for
+      Thursday; don't merge before then.
+
+
+      ## Features
+
+      - **Stories page.** One scrolling page with Today, History and Saved, replacing the Briefing/Saved tabs.
+      Scroll-to-write is gone; Refresh ...
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/262
+    repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    state: open
+    labels: &a1 []
+    additions: 3535
+    deletions: 562
+    changedFiles: 53
+    author: myriadas-clees
+    createdAt: 2026-12-07T15:09:54Z
+    updatedAt: 2026-12-07T17:44:51Z
+    closedAt: null
+    mergedAt: null
+    workCommits: &a2
+      - &a55
+        sha: f93b6707c391f2456069c1d1b27a37a94b1a7def
+        message: "feat(northstar): History contract for past News articles"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/f93b6707c391f2456069c1d1b27a37a94b1a7def
+        authoredAt: 2026-12-07T13:13:28Z
+        additions: 22
+        deletions: 1
+        filesChanged: 2
+        files:
+          - northstar/lib/news-api.ts
+          - packages/contracts/src/northstar-news.ts
+      - &a58
+        sha: 3bb019d1d4013ac1ecdc0831e077c61f6f4824fe
+        message: "feat(northstar): Stories page with History, @news story writing, and redesigned station setup"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/3bb019d1d4013ac1ecdc0831e077c61f6f4824fe
+        authoredAt: 2026-12-07T14:37:16Z
+        additions: 2999
+        deletions: 385
+        filesChanged: 52
+        files:
+          - docs/northstar-news.md
+          - hub/functions/src/index.ts
+          - hub/functions/src/northstar-claude-ask.test.ts
+          - hub/functions/src/northstar-conversations.ts
+          - hub/functions/src/northstar-copilot.ts
+          - hub/functions/src/northstar-microsoft.ts
+          - hub/functions/src/northstar-news-edition.test.ts
+          - hub/functions/src/northstar-news-edition.ts
+          - hub/functions/src/northstar-news-feed.ts
+          - hub/functions/src/northstar-news-history.test.ts
+          - hub/functions/src/northstar-news-history.ts
+          - hub/functions/src/northstar-news-intent.test.ts
+          - hub/functions/src/northstar-news-intent.ts
+          - hub/functions/src/northstar-news-profile.test.ts
+          - hub/functions/src/northstar-news-request.test.ts
+          - hub/functions/src/northstar-news-request.ts
+          - hub/functions/src/northstar-news-store.ts
+          - northstar/app/layout.tsx
+          - northstar/app/news-station-extras.css
+          - northstar/app/news.css
+          - northstar/components/ask-northstar-workspace.dom.test.tsx
+          - northstar/components/ask-northstar-workspace.tsx
+          - northstar/components/news-dashboard.dom.test.ts
+          - northstar/components/news-dashboard.fixture.tsx
+          - northstar/components/news-edition-view.tsx
+          - northstar/components/news-onboarding.tsx
+          - northstar/components/news-preferences.dom.test.tsx
+          - northstar/components/news-preferences.tsx
+          - northstar/components/news-reading-choices.tsx
+          - northstar/components/news-requested-story-card.dom.test.tsx
+          - northstar/components/news-requested-story-card.tsx
+          - northstar/components/news-station-frontpage.tsx
+          - northstar/components/news-station.dom.test.tsx
+          - northstar/components/news-station.tsx
+          - northstar/components/news-story-row.tsx
+          - northstar/components/news-workspace.tsx
+          - northstar/components/northstar-dashboard.tsx
+          - northstar/components/task-row.tsx
+          - northstar/lib/ask-stream.test.ts
+          - northstar/lib/ask-stream.ts
+          - northstar/lib/at-commands.ts
+          - northstar/lib/news-api.test.ts
+          - northstar/lib/news-api.ts
+          - northstar/lib/news-model.test.tsx
+          - northstar/lib/news-model.ts
+          - northstar/lib/news-places.test.ts
+          - northstar/lib/news-places.ts
+          - northstar/lib/news-station-samples.ts
+          - northstar/lib/news-story-result.ts
+          - northstar/lib/progress-phase.ts
+          - northstar/lib/settings-preferences.ts
+          - packages/contracts/src/northstar-news.ts
+      - &a59
+        sha: d5203c4ef071d3bfeee9389a0a38a91287901187
+        message: "fix(northstar): review fixes for Stories, History cancel, Saved refresh, @news polling, station watchlist
+          step"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/d5203c4ef071d3bfeee9389a0a38a91287901187
+        authoredAt: 2026-12-07T14:50:27Z
+        additions: 202
+        deletions: 73
+        filesChanged: 13
+        files:
+          - northstar/app/news-station-extras.css
+          - northstar/app/news.css
+          - northstar/components/ask-northstar-workspace.dom.test.tsx
+          - northstar/components/ask-northstar-workspace.tsx
+          - northstar/components/news-dashboard.dom.test.ts
+          - northstar/components/news-dashboard.fixture.tsx
+          - northstar/components/news-edition-view.tsx
+          - northstar/components/news-requested-story-card.dom.test.tsx
+          - northstar/components/news-station.dom.test.tsx
+          - northstar/components/news-station.tsx
+          - northstar/components/news-workspace.tsx
+          - northstar/lib/news-api.test.ts
+          - northstar/lib/news-api.ts
+      - &a61
+        sha: 478ec549a379eb37a154a71829b6c640d85ed4e6
+        message: "fix(northstar): harden News history and requested-story work"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/478ec549a379eb37a154a71829b6c640d85ed4e6
+        authoredAt: 2026-12-07T15:04:18Z
+        additions: 310
+        deletions: 101
+        filesChanged: 18
+        files:
+          - hub/functions/src/index.ts
+          - hub/functions/src/northstar-claude-ask.test.ts
+          - hub/functions/src/northstar-microsoft.ts
+          - hub/functions/src/northstar-news-edition.test.ts
+          - hub/functions/src/northstar-news-history.test.ts
+          - hub/functions/src/northstar-news-history.ts
+          - hub/functions/src/northstar-news-intent.test.ts
+          - hub/functions/src/northstar-news-intent.ts
+          - hub/functions/src/northstar-news-profile.test.ts
+          - hub/functions/src/northstar-news-request.test.ts
+          - hub/functions/src/northstar-news-request.ts
+          - hub/functions/src/northstar-news-store.ts
+          - northstar/lib/ask-stream.test.ts
+          - northstar/lib/ask-stream.ts
+          - northstar/lib/ask-turns.ts
+          - northstar/lib/news-api.test.ts
+          - northstar/lib/news-api.ts
+          - packages/contracts/src/northstar-news.ts
+      - &a63
+        sha: 89c6b96a791361ce8196529b39d1a05711d31c58
+        message: "fix(northstar): keep recovered News articles ahead of requested stories"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/89c6b96a791361ce8196529b39d1a05711d31c58
+        authoredAt: 2026-12-07T15:38:14Z
+        additions: 2
+        deletions: 2
+        filesChanged: 2
+        files:
+          - hub/functions/src/northstar-news-edition.test.ts
+          - hub/functions/src/northstar-news-edition.ts
+    workTimestamps: &a3
+      - 2026-12-07T13:13:28Z
+      - 2026-12-07T14:37:16Z
+      - 2026-12-07T14:50:27Z
+      - 2026-12-07T15:04:18Z
+      - 2026-12-07T15:38:14Z
+    workAdditions: 3535
+    workDeletions: 562
+    workFiles: &a4
+      - docs/northstar-news.md
+      - hub/functions/src/index.ts
+      - hub/functions/src/northstar-claude-ask.test.ts
+      - hub/functions/src/northstar-conversations.ts
+      - hub/functions/src/northstar-copilot.ts
+      - hub/functions/src/northstar-microsoft.ts
+      - hub/functions/src/northstar-news-edition.test.ts
+      - hub/functions/src/northstar-news-edition.ts
+      - hub/functions/src/northstar-news-feed.ts
+      - hub/functions/src/northstar-news-history.test.ts
+      - hub/functions/src/northstar-news-history.ts
+      - hub/functions/src/northstar-news-intent.test.ts
+      - hub/functions/src/northstar-news-intent.ts
+      - hub/functions/src/northstar-news-profile.test.ts
+      - hub/functions/src/northstar-news-request.test.ts
+      - hub/functions/src/northstar-news-request.ts
+      - hub/functions/src/northstar-news-store.ts
+      - northstar/app/layout.tsx
+      - northstar/app/news-station-extras.css
+      - northstar/app/news.css
+      - northstar/components/ask-northstar-workspace.dom.test.tsx
+      - northstar/components/ask-northstar-workspace.tsx
+      - northstar/components/news-dashboard.dom.test.ts
+      - northstar/components/news-dashboard.fixture.tsx
+      - northstar/components/news-edition-view.tsx
+      - northstar/components/news-onboarding.tsx
+      - northstar/components/news-preferences.dom.test.tsx
+      - northstar/components/news-preferences.tsx
+      - northstar/components/news-reading-choices.tsx
+      - northstar/components/news-requested-story-card.dom.test.tsx
+      - northstar/components/news-requested-story-card.tsx
+      - northstar/components/news-station-frontpage.tsx
+      - northstar/components/news-station.dom.test.tsx
+      - northstar/components/news-station.tsx
+      - northstar/components/news-story-row.tsx
+      - northstar/components/news-workspace.tsx
+      - northstar/components/northstar-dashboard.tsx
+      - northstar/components/task-row.tsx
+      - northstar/lib/ask-stream.test.ts
+      - northstar/lib/ask-stream.ts
+      - northstar/lib/ask-turns.ts
+      - northstar/lib/at-commands.ts
+      - northstar/lib/news-api.test.ts
+      - northstar/lib/news-api.ts
+      - northstar/lib/news-model.test.tsx
+      - northstar/lib/news-model.ts
+      - northstar/lib/news-places.test.ts
+      - northstar/lib/news-places.ts
+      - northstar/lib/news-station-samples.ts
+      - northstar/lib/news-story-result.ts
+      - northstar/lib/progress-phase.ts
+      - northstar/lib/settings-preferences.ts
+      - packages/contracts/src/northstar-news.ts
+  - title: Isolate the Support journal Cosmos credential
+    body: >-
+      The staging Hub uses a shared Cosmos key. The Support journal needs a dedicated Strong-consistency Cosmos account.
+      Give Support its own server-side key setting and preserve Azure identity for deployments that leave it unset.
+      Other Hub apps continue using the existing shared client configuration.
+
+
+      ##...
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/345
+    repository: Myriad-Advisor-Solutions/myriadas-apps
+    state: open
+    labels: &a5
+      - documentation
+    additions: 24
+    deletions: 3
+    changedFiles: 3
+    author: myriadas-clees
+    createdAt: 2026-12-08T04:55:42Z
+    updatedAt: 2026-12-08T13:27:21Z
+    closedAt: 2026-12-08T13:27:21Z
+    mergedAt: 2026-12-08T13:27:21Z
+    workCommits: &a6
+      - &a51
+        sha: 42c273d5cda038cd863e464d34d5593e88924e4c
+        message: "fix(support): isolate the staging Cosmos credential"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/42c273d5cda038cd863e464d34d5593e88924e4c
+        authoredAt: 2026-12-08T04:55:08Z
+        additions: 24
+        deletions: 3
+        filesChanged: 3
+        files:
+          - docs/staging-and-testing.md
+          - support/functions/src/store.test.ts
+          - support/functions/src/store.ts
+    workTimestamps: &a7
+      - 2026-12-08T04:55:08Z
+    workAdditions: 24
+    workDeletions: 3
+    workFiles: &a8
+      - docs/staging-and-testing.md
+      - support/functions/src/store.test.ts
+      - support/functions/src/store.ts
+  - title: "chore(agents): add PR review preflight guidance"
+    body: >-
+      ## Why
+
+
+      Recurring PR review findings led to avoidable follow-up work. A local preflight workflow can catch common issues
+      before a PR is opened or substantially updated.
+
+
+      ## What changed
+
+
+      Added the `pr-review-preflight` skill with guidance for reviewing local changes against the intended PR base,
+      inc...
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/341
+    repository: Myriad-Advisor-Solutions/myriadas-apps
+    state: merged
+    labels:
+      - documentation
+    additions: 32
+    deletions: 0
+    changedFiles: 2
+    author: myriadas-clees
+    createdAt: 2026-12-07T19:09:54Z
+    updatedAt: 2026-12-07T20:42:50Z
+    closedAt: 2026-12-07T20:42:50Z
+    mergedAt: 2026-12-07T20:42:49Z
+    workCommits:
+      - &a40
+        sha: 14954d970d1e86e31bf1e86b4255045aa229f227
+        message: "chore(agents): add PR review preflight guidance"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/14954d970d1e86e31bf1e86b4255045aa229f227
+        authoredAt: 2026-12-07T19:09:43Z
+        additions: 32
+        deletions: 0
+        filesChanged: 2
+        files:
+          - .agents/skills/pr-review-preflight/SKILL.md
+          - AGENTS.md
+    workTimestamps:
+      - 2026-12-07T19:09:43Z
+    workAdditions: 32
+    workDeletions: 0
+    workFiles:
+      - .agents/skills/pr-review-preflight/SKILL.md
+      - AGENTS.md
+  - title: "feat(compass): add a resizable widget grid"
+    body: >-
+      ## Why
+
+
+      The Today page’s fixed widget sizes required repeated fixes and limited users’ ability to arrange their dashboard.
+      A constrained grid lets users adjust widget sizes while keeping layouts orderly and content usable.
+
+
+      ## What changed
+
+
+      - Replaced the fixed size tiers with a 12-column grid that ...
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/342
+    repository: Myriad-Advisor-Solutions/myriadas-apps
+    state: open
+    labels: &a9 []
+    additions: 1151
+    deletions: 703
+    changedFiles: 7
+    author: myriadas-clees
+    createdAt: 2026-12-07T19:12:09Z
+    updatedAt: 2026-12-07T19:14:41Z
+    closedAt: null
+    mergedAt: null
+    workCommits: &a10
+      - &a42
+        sha: 196eb668f95b9d0bdaff936fee3057a356e4ed8f
+        message: "feat(compass): add a resizable widget grid"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/196eb668f95b9d0bdaff936fee3057a356e4ed8f
+        authoredAt: 2026-12-07T19:11:59Z
+        additions: 1151
+        deletions: 703
+        filesChanged: 7
+        files:
+          - compass/src/app/globals.css
+          - compass/src/components/compass-dashboard.tsx
+          - compass/src/components/microsoft-todo-panel.tsx
+          - compass/src/components/today/widget-grid.dom.test.tsx
+          - compass/src/components/today/widget-grid.tsx
+          - compass/src/lib/today-layout.test.ts
+          - compass/src/lib/today-layout.ts
+    workTimestamps: &a11
+      - 2026-12-07T19:11:59Z
+    workAdditions: 1151
+    workDeletions: 703
+    workFiles: &a12
+      - compass/src/app/globals.css
+      - compass/src/components/compass-dashboard.tsx
+      - compass/src/components/microsoft-todo-panel.tsx
+      - compass/src/components/today/widget-grid.dom.test.tsx
+      - compass/src/components/today/widget-grid.tsx
+      - compass/src/lib/today-layout.test.ts
+      - compass/src/lib/today-layout.ts
+  - title: "feat(staging): compose the Support API into stage builds"
+    body: >-
+      ## Why
+
+
+      The Support ticket API (`support/functions`, from the draft Myriad Support PR #294) has no path into the staging
+      release. Staging builds `main` only, so the API needs to land and compose into stage Hub releases without ever
+      reaching production.
+
+
+      ## What changed
+
+
+      - Adds the `support/functions...
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/343
+    repository: Myriad-Advisor-Solutions/myriadas-apps
+    state: merged
+    labels:
+      - documentation
+      - github-automation
+      - platform
+    additions: 1888
+    deletions: 20
+    changedFiles: 36
+    author: myriadas-clees
+    createdAt: 2026-12-07T21:54:13Z
+    updatedAt: 2026-12-08T04:34:02Z
+    closedAt: 2026-12-08T04:34:02Z
+    mergedAt: 2026-12-08T04:34:02Z
+    workCommits:
+      - &a48
+        sha: 2f37907aabe081a6cc0fb76ef92eec406c18c3ca
+        message: "feat(staging): compose the Support API into stage builds"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/2f37907aabe081a6cc0fb76ef92eec406c18c3ca
+        authoredAt: 2026-12-07T21:53:58Z
+        additions: 1872
+        deletions: 16
+        filesChanged: 36
+        files:
+          - .github/workflows/staging.yml
+          - .github/workflows/verify.yml
+          - bun.lock
+          - docs/staging-and-testing.md
+          - package.json
+          - scripts/affected-apps.ts
+          - scripts/app-registry.ts
+          - scripts/build-hub-release.sh
+          - scripts/build-unified-swa.ts
+          - scripts/compose-production-release.ts
+          - scripts/smoke-support-api.sh
+          - scripts/stage-hub-functions.sh
+          - scripts/swa-environment-config.ts
+          - scripts/tooling.test.ts
+          - scripts/validate-artifacts.ts
+          - support/appearance.ts
+          - support/functions/.gitignore
+          - support/functions/host.json
+          - support/functions/package.json
+          - support/functions/src/auth.test.ts
+          - support/functions/src/auth.ts
+          - support/functions/src/config.ts
+          - support/functions/src/handlers.ts
+          - support/functions/src/index.ts
+          - support/functions/src/pii-global.d.ts
+          - support/functions/src/staging-flow.test.ts
+          - support/functions/src/store.test.ts
+          - support/functions/src/store.ts
+          - support/functions/src/submissions.test.ts
+          - support/functions/src/submissions.ts
+          - support/functions/src/zoho.ts
+          - support/functions/tsconfig.json
+          - support/pii.ts
+          - support/runtime-errors.ts
+          - support/support-api.ts
+          - support/zoho-contract.ts
+      - &a49
+        sha: 5457f14f20c8e0a67dfb969a476541cac5a938de
+        message: Keep the Support privacy declaration compatible with desktop
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/5457f14f20c8e0a67dfb969a476541cac5a938de
+        authoredAt: 2026-12-07T21:56:00Z
+        additions: 5
+        deletions: 3
+        filesChanged: 1
+        files:
+          - support/functions/src/pii-global.d.ts
+      - &a50
+        sha: 8773335761355eb03580ca72783c2e1099f7c8c6
+        message: Block Unix home paths in Support ticket evidence
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/8773335761355eb03580ca72783c2e1099f7c8c6
+        authoredAt: 2026-12-07T22:00:54Z
+        additions: 11
+        deletions: 1
+        filesChanged: 2
+        files:
+          - support/functions/src/submissions.test.ts
+          - support/pii.ts
+    workTimestamps:
+      - 2026-12-07T21:53:58Z
+      - 2026-12-07T21:56:00Z
+      - 2026-12-07T22:00:54Z
+    workAdditions: 1888
+    workDeletions: 20
+    workFiles:
+      - .github/workflows/staging.yml
+      - .github/workflows/verify.yml
+      - bun.lock
+      - docs/staging-and-testing.md
+      - package.json
+      - scripts/affected-apps.ts
+      - scripts/app-registry.ts
+      - scripts/build-hub-release.sh
+      - scripts/build-unified-swa.ts
+      - scripts/compose-production-release.ts
+      - scripts/smoke-support-api.sh
+      - scripts/stage-hub-functions.sh
+      - scripts/swa-environment-config.ts
+      - scripts/tooling.test.ts
+      - scripts/validate-artifacts.ts
+      - support/appearance.ts
+      - support/functions/.gitignore
+      - support/functions/host.json
+      - support/functions/package.json
+      - support/functions/src/auth.test.ts
+      - support/functions/src/auth.ts
+      - support/functions/src/config.ts
+      - support/functions/src/handlers.ts
+      - support/functions/src/index.ts
+      - support/functions/src/pii-global.d.ts
+      - support/functions/src/staging-flow.test.ts
+      - support/functions/src/store.test.ts
+      - support/functions/src/store.ts
+      - support/functions/src/submissions.test.ts
+      - support/functions/src/submissions.ts
+      - support/functions/src/zoho.ts
+      - support/functions/tsconfig.json
+      - support/pii.ts
+      - support/runtime-errors.ts
+      - support/support-api.ts
+      - support/zoho-contract.ts
+  - title: "fix(northstar): News writes itself without Try again, 12 planned articles, local places, article pictures and
+      publisher logos"
+    body: >-
+      Fixes the production News issues found after #253–#256.
+
+
+      **Why News showed "Try again"**: the edition POST ran the model for up to 150s, but the Static Web Apps proxy cuts
+      requests at ~45s while the Functions host keeps writing, so the browser reported a failure.
+
+
+      **What changes**
+
+      - **Self-healing w...
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/258
+    repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    state: merged
+    labels: []
+    additions: 82
+    deletions: 6
+    changedFiles: 31
+    author: myriadas-clees
+    createdAt: 2026-12-07T04:51:32Z
+    updatedAt: 2026-12-07T05:43:40Z
+    closedAt: 2026-12-07T05:43:40Z
+    mergedAt: 2026-12-07T05:43:40Z
+    workCommits:
+      - &a52
+        sha: eb69aea1f3556d9ca9aa507e34fe151accef7b2d
+        message: "test(northstar): keep the refresh-streaming fixture from livelocking on slow CI"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/eb69aea1f3556d9ca9aa507e34fe151accef7b2d
+        authoredAt: 2026-12-07T05:17:34Z
+        additions: 3
+        deletions: 2
+        filesChanged: 1
+        files:
+          - northstar/components/news-dashboard.fixture.tsx
+      - &a53
+        sha: da9933a559af0bcae3f2bad5109f0cf6c125e0e8
+        message: Preserve Northstar writer retries after the planner cap
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/da9933a559af0bcae3f2bad5109f0cf6c125e0e8
+        authoredAt: 2026-12-07T05:25:09Z
+        additions: 38
+        deletions: 1
+        filesChanged: 2
+        files:
+          - hub/functions/src/northstar-news-edition.test.ts
+          - hub/functions/src/northstar-news-edition.ts
+      - &a54
+        sha: 9d58107a7de59d052dadbc5147cd73a6b4e10c0e
+        message: "fix(northstar): offer Try again when a write finishes with nothing published"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/9d58107a7de59d052dadbc5147cd73a6b4e10c0e
+        authoredAt: 2026-12-07T05:28:12Z
+        additions: 41
+        deletions: 3
+        filesChanged: 5
+        files:
+          - northstar/components/news-dashboard.dom.test.ts
+          - northstar/components/news-dashboard.fixture.tsx
+          - northstar/components/news-today-widget.dom.test.tsx
+          - northstar/lib/news-edition-load.test.ts
+          - northstar/lib/news-edition-load.ts
+    workTimestamps:
+      - 2026-12-07T05:17:34Z
+      - 2026-12-07T05:25:09Z
+      - 2026-12-07T05:28:12Z
+    workAdditions: 82
+    workDeletions: 6
+    workFiles:
+      - hub/functions/src/northstar-news-edition.test.ts
+      - hub/functions/src/northstar-news-edition.ts
+      - northstar/components/news-dashboard.dom.test.ts
+      - northstar/components/news-dashboard.fixture.tsx
+      - northstar/components/news-today-widget.dom.test.tsx
+      - northstar/lib/news-edition-load.test.ts
+      - northstar/lib/news-edition-load.ts
+prsInProgress:
+  - title: "feat(northstar): Stories page with History, @news story writing, and redesigned station setup"
+    body: >-
+      Thursday feature release for Northstar News. The user approved the screenshots for every visible change. Hold for
+      Thursday; don't merge before then.
+
+
+      ## Features
+
+      - **Stories page.** One scrolling page with Today, History and Saved, replacing the Briefing/Saved tabs.
+      Scroll-to-write is gone; Refresh ...
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/262
+    repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    state: open
+    labels: *a1
+    additions: 3390
+    deletions: 417
+    changedFiles: 53
+    author: myriadas-clees
+    createdAt: 2026-12-07T15:09:54Z
+    updatedAt: 2026-12-07T17:44:51Z
+    closedAt: null
+    mergedAt: null
+    workCommits: *a2
+    workTimestamps: *a3
+    workAdditions: 3535
+    workDeletions: 562
+    workFiles: *a4
+  - title: Isolate the Support journal Cosmos credential
+    body: >-
+      The staging Hub uses a shared Cosmos key. The Support journal needs a dedicated Strong-consistency Cosmos account.
+      Give Support its own server-side key setting and preserve Azure identity for deployments that leave it unset.
+      Other Hub apps continue using the existing shared client configuration.
+
+
+      ##...
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/345
+    repository: Myriad-Advisor-Solutions/myriadas-apps
+    state: merged
+    labels: *a5
+    additions: 24
+    deletions: 3
+    changedFiles: 3
+    author: myriadas-clees
+    createdAt: 2026-12-08T04:55:42Z
+    updatedAt: 2026-12-08T13:27:21Z
+    closedAt: 2026-12-08T13:27:21Z
+    mergedAt: 2026-12-08T13:27:21Z
+    workCommits: *a6
+    workTimestamps: *a7
+    workAdditions: 24
+    workDeletions: 3
+    workFiles: *a8
+  - title: "feat(compass): add a resizable widget grid"
+    body: >-
+      ## Why
+
+
+      The Today page’s fixed widget sizes required repeated fixes and limited users’ ability to arrange their dashboard.
+      A constrained grid lets users adjust widget sizes while keeping layouts orderly and content usable.
+
+
+      ## What changed
+
+
+      - Replaced the fixed size tiers with a 12-column grid that ...
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/342
+    repository: Myriad-Advisor-Solutions/myriadas-apps
+    state: open
+    labels: *a9
+    additions: 1151
+    deletions: 703
+    changedFiles: 7
+    author: myriadas-clees
+    createdAt: 2026-12-07T19:12:09Z
+    updatedAt: 2026-12-07T19:14:41Z
+    closedAt: null
+    mergedAt: null
+    workCommits: *a10
+    workTimestamps: *a11
+    workAdditions: 1151
+    workDeletions: 703
+    workFiles: *a12
+  - title: "feat(desktop): add Myriad Support app"
+    body: >-
+      Adds Myriad Support, an Electron desktop app for guided IT troubleshooting and ticket review. The app uses local
+      Gemma inference and includes a browser pilot for testing the support workflow.
+
+
+      - Guides users through troubleshooting, collects consented device observations and accepts screenshots and ...
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/294
+    repository: Myriad-Advisor-Solutions/myriadas-apps
+    state: open
+    labels:
+      - documentation
+      - github-automation
+      - platform
+    additions: 31912
+    deletions: 1
+    changedFiles: 270
+    author: myriadas-clees
+    createdAt: 2026-11-24T19:53:15Z
+    updatedAt: 2026-12-08T14:35:47Z
+    closedAt: null
+    mergedAt: null
+    workCommits:
+      - &a13
+        sha: 79c899ac0d2a2e1797df11c20cd8c60a76233d04
+        message: Record which processor Support's local model used on Windows and fall back to the CPU when the GPU path fails
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/79c899ac0d2a2e1797df11c20cd8c60a76233d04
+        authoredAt: 2026-12-07T16:23:24Z
+        additions: 495
+        deletions: 35
+        filesChanged: 9
+        files:
+          - support/README.md
+          - support/build.ts
+          - support/compass-transport.ts
+          - support/inference-backend.test.ts
+          - support/inference-backend.ts
+          - support/model-context.ts
+          - support/model-setup.ts
+          - support/runtime-manager.ts
+          - support/vision.ts
+      - &a14
+        sha: e746137669d271666d5df4a6f87c791f066424eb
+        message: Merge branch 'feat/support-intel-gpu-fallback' into feat/myriad-support-app
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/e746137669d271666d5df4a6f87c791f066424eb
+        authoredAt: 2026-12-07T16:23:35Z
+        additions: 495
+        deletions: 35
+        filesChanged: 9
+        files:
+          - support/README.md
+          - support/build.ts
+          - support/compass-transport.ts
+          - support/inference-backend.test.ts
+          - support/inference-backend.ts
+          - support/model-context.ts
+          - support/model-setup.ts
+          - support/runtime-manager.ts
+          - support/vision.ts
+      - &a15
+        sha: 429271a21015ad1d9332d2b82e1d87aefb287254
+        message: Make Cohere Transcribe 2 Nano the default local dictation model
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/429271a21015ad1d9332d2b82e1d87aefb287254
+        authoredAt: 2026-12-07T16:40:34Z
+        additions: 652
+        deletions: 127
+        filesChanged: 11
+        files:
+          - support/README.md
+          - support/scenarios/windows-speech-smoke.ts
+          - support/speech-engine.test.ts
+          - support/speech-engine.ts
+          - support/speech-licenses/cohere-transcribe-2.0-nano/LICENSE
+          - support/speech-licenses/cohere-transcribe-2.0-nano/NOTICE
+          - support/speech-licenses/parakeet-unified-en-0.6b/LICENSE
+          - support/speech-licenses/parakeet-unified-en-0.6b/NOTICE
+          - support/speech-manifest.json
+          - support/speech-stream.test.ts
+          - support/speech-worker.ts
+      - &a16
+        sha: 170d6d7090f0e6749933ed559826bc2356eeae30
+        message: Merge remote-tracking branch 'origin/feat/myriad-support-app' into feat/evaluate-cohere-dictation
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/170d6d7090f0e6749933ed559826bc2356eeae30
+        authoredAt: 2026-12-07T16:40:36Z
+        additions: 495
+        deletions: 35
+        filesChanged: 9
+        files:
+          - support/README.md
+          - support/build.ts
+          - support/compass-transport.ts
+          - support/inference-backend.test.ts
+          - support/inference-backend.ts
+          - support/model-context.ts
+          - support/model-setup.ts
+          - support/runtime-manager.ts
+          - support/vision.ts
+      - &a17
+        sha: 867f9b757c8e8003f135834e15ef79780421837c
+        message: Make every Support assistant bubble render identically
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/867f9b757c8e8003f135834e15ef79780421837c
+        authoredAt: 2026-12-07T17:01:56Z
+        additions: 47
+        deletions: 7
+        filesChanged: 4
+        files:
+          - support/acceptance/README.md
+          - support/acceptance/run.ts
+          - support/renderer.css
+          - support/renderer.ts
+      - &a18
+        sha: 090f251950b56e7de46a803f66815ccb00558a93
+        message: Fade dictated words into the Support composer
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/090f251950b56e7de46a803f66815ccb00558a93
+        authoredAt: 2026-12-07T17:19:38Z
+        additions: 269
+        deletions: 30
+        filesChanged: 7
+        files:
+          - support/dictation.test.ts
+          - support/dictation.ts
+          - support/index.html
+          - support/renderer-integration.test.ts
+          - support/renderer.css
+          - support/renderer.ts
+          - support/test-dom.ts
+      - &a19
+        sha: 6c57fac4ecce3a553978eca81f2046d45e9ed426
+        message: Merge branch 'feat/dictation-word-reveal' into feat/myriad-support-app
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/6c57fac4ecce3a553978eca81f2046d45e9ed426
+        authoredAt: 2026-12-07T17:19:49Z
+        additions: 316
+        deletions: 37
+        filesChanged: 9
+        files:
+          - support/acceptance/README.md
+          - support/acceptance/run.ts
+          - support/dictation.test.ts
+          - support/dictation.ts
+          - support/index.html
+          - support/renderer-integration.test.ts
+          - support/renderer.css
+          - support/renderer.ts
+          - support/test-dom.ts
+      - &a20
+        sha: 4a5b088faf17af12343babc34b628a56a107a54e
+        message: Build signed Myriad Support Windows releases for Intune
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/4a5b088faf17af12343babc34b628a56a107a54e
+        authoredAt: 2026-12-07T17:50:43Z
+        additions: 406
+        deletions: 4
+        filesChanged: 6
+        files:
+          - .github/workflows/support-windows-release.yml
+          - support/README.md
+          - support/package.ts
+          - support/windows/installer.ts
+          - support/windows/installer.wxs
+          - support/windows/test-installer.ps1
+      - &a21
+        sha: 3f97bffca747bb60532af13bcde27c802438075e
+        message: Merge branch 'clees/support-windows-release' into clees/support-windows-release-integration
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/3f97bffca747bb60532af13bcde27c802438075e
+        authoredAt: 2026-12-07T17:50:54Z
+        additions: 406
+        deletions: 4
+        filesChanged: 6
+        files:
+          - .github/workflows/support-windows-release.yml
+          - support/README.md
+          - support/package.ts
+          - support/windows/installer.ts
+          - support/windows/installer.wxs
+          - support/windows/test-installer.ps1
+      - &a22
+        sha: 35872fdbee579c8012eb1c0127299e5645c042d0
+        message: Harden Support ticket submission and rollout setup
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/35872fdbee579c8012eb1c0127299e5645c042d0
+        authoredAt: 2026-12-07T17:51:00Z
+        additions: 627
+        deletions: 49
+        filesChanged: 11
+        files:
+          - support/AZURE_SETUP.md
+          - support/functions/src/auth.test.ts
+          - support/functions/src/auth.ts
+          - support/functions/src/config.ts
+          - support/functions/src/handlers.ts
+          - support/functions/src/index.ts
+          - support/functions/src/store.test.ts
+          - support/functions/src/store.ts
+          - support/functions/src/submissions.test.ts
+          - support/functions/src/submissions.ts
+          - support/functions/src/zoho.ts
+      - &a23
+        sha: 062ad59311205093f64e22863248e7a958c32eda
+        message: Merge Support ticket hardening into the feature branch
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/062ad59311205093f64e22863248e7a958c32eda
+        authoredAt: 2026-12-07T17:52:07Z
+        additions: 627
+        deletions: 49
+        filesChanged: 11
+        files:
+          - support/AZURE_SETUP.md
+          - support/functions/src/auth.test.ts
+          - support/functions/src/auth.ts
+          - support/functions/src/config.ts
+          - support/functions/src/handlers.ts
+          - support/functions/src/index.ts
+          - support/functions/src/store.test.ts
+          - support/functions/src/store.ts
+          - support/functions/src/submissions.test.ts
+          - support/functions/src/submissions.ts
+          - support/functions/src/zoho.ts
+      - &a24
+        sha: 9f3a35a73711e0dc5795cf15dab96cbb1f88b75a
+        message: Replace app files during MSI major upgrades
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/9f3a35a73711e0dc5795cf15dab96cbb1f88b75a
+        authoredAt: 2026-12-07T17:55:55Z
+        additions: 8
+        deletions: 1
+        filesChanged: 2
+        files:
+          - support/windows/installer.wxs
+          - support/windows/test-installer.ps1
+      - &a25
+        sha: 0487a80ac8dae6a3c73c9df0a245b41779c78c87
+        message: Merge branch 'clees/support-windows-release' into clees/support-windows-release-integration
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/0487a80ac8dae6a3c73c9df0a245b41779c78c87
+        authoredAt: 2026-12-07T17:55:55Z
+        additions: 8
+        deletions: 1
+        filesChanged: 2
+        files:
+          - support/windows/installer.wxs
+          - support/windows/test-installer.ps1
+      - &a26
+        sha: f37e43a2d16ad91a89ab2fa1a9e324a6333e7e12
+        message: Add Entra ID sign-in and helpdesk ticket sending to Myriad Support
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/f37e43a2d16ad91a89ab2fa1a9e324a6333e7e12
+        authoredAt: 2026-12-07T17:57:27Z
+        additions: 1571
+        deletions: 18
+        filesChanged: 22
+        files:
+          - support/ENTRA_SETUP.md
+          - support/README.md
+          - support/acceptance/helpdesk-shots.ts
+          - support/build.ts
+          - support/bun.lock
+          - support/entra-auth.test.ts
+          - support/entra-auth.ts
+          - support/entra-cache.ts
+          - support/entra-config.ts
+          - support/entra-mock.ts
+          - support/entra-msal.ts
+          - support/main.ts
+          - support/package.json
+          - support/preload.ts
+          - support/renderer-integration.test.ts
+          - support/renderer.css
+          - support/renderer.ts
+          - support/settings.ts
+          - support/support-api.ts
+          - support/ticket-store.ts
+          - support/ticket-submission.test.ts
+          - support/ticket-submission.ts
+      - &a27
+        sha: 73c0f14f7f34ce5f86e3acdea5cec71770696b31
+        message: Fill in the Support signing values in the Azure setup runbook
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/73c0f14f7f34ce5f86e3acdea5cec71770696b31
+        authoredAt: 2026-12-07T17:58:17Z
+        additions: 4
+        deletions: 4
+        filesChanged: 1
+        files:
+          - support/AZURE_SETUP.md
+      - &a28
+        sha: 820849540766dc8a730045b351d1f57d2574bcdf
+        message: Match Support sign-in scope to the ticket API and unpack MSAL native modules
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/820849540766dc8a730045b351d1f57d2574bcdf
+        authoredAt: 2026-12-07T18:01:44Z
+        additions: 11
+        deletions: 9
+        filesChanged: 5
+        files:
+          - support/ENTRA_SETUP.md
+          - support/acceptance/helpdesk-shots.ts
+          - support/entra-auth.test.ts
+          - support/entra-config.ts
+          - support/package.ts
+      - &a29
+        sha: fdff548fd1779a2a8bd4f5428eb302ea9f016060
+        message: Build Support sign-in settings into signed releases
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/fdff548fd1779a2a8bd4f5428eb302ea9f016060
+        authoredAt: 2026-12-07T18:02:34Z
+        additions: 29
+        deletions: 6
+        filesChanged: 3
+        files:
+          - .github/workflows/support-windows-release.yml
+          - support/.gitignore
+          - support/AZURE_SETUP.md
+      - &a30
+        sha: 1dde1321e3dba14911cfef81cb6c4524f3133a25
+        message: Add a persistent diagnostic log with a privacy-checked Export logs in Settings
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/1dde1321e3dba14911cfef81cb6c4524f3133a25
+        authoredAt: 2026-12-07T18:14:14Z
+        additions: 1451
+        deletions: 11
+        filesChanged: 17
+        files:
+          - support/app-log.test.ts
+          - support/app-log.ts
+          - support/build.ts
+          - support/diagnostics.ts
+          - support/log-export-settings.ts
+          - support/log-export-ui.test.ts
+          - support/log-export.test.ts
+          - support/log-export.ts
+          - support/log-privacy.ts
+          - support/main.ts
+          - support/preload.ts
+          - support/renderer.css
+          - support/renderer.ts
+          - support/scenarios/log-session.ts
+          - support/settings.ts
+          - support/speech-engine.ts
+          - support/support-api.ts
+      - &a31
+        sha: 693c65b6f7b03b1c4aacd6470c787232d387fad5
+        message: Keep diagnostics safe under test shims, skip clean process exits, document the log
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/693c65b6f7b03b1c4aacd6470c787232d387fad5
+        authoredAt: 2026-12-07T18:22:10Z
+        additions: 63
+        deletions: 4
+        filesChanged: 5
+        files:
+          - support/README.md
+          - support/diagnostics.ts
+          - support/log-export.test.ts
+          - support/renderer.css
+          - support/scenarios/sample-log.ts
+      - &a32
+        sha: 0098fd3c5c76388de9c85c7ab97ca7abee6d91c5
+        message: Merge origin/feat/myriad-support-app into clees/support-entra-sign-in
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/0098fd3c5c76388de9c85c7ab97ca7abee6d91c5
+        authoredAt: 2026-12-07T18:23:57Z
+        additions: 1063
+        deletions: 53
+        filesChanged: 18
+        files:
+          - .github/workflows/support-windows-release.yml
+          - support/.gitignore
+          - support/AZURE_SETUP.md
+          - support/README.md
+          - support/functions/src/auth.test.ts
+          - support/functions/src/auth.ts
+          - support/functions/src/config.ts
+          - support/functions/src/handlers.ts
+          - support/functions/src/index.ts
+          - support/functions/src/store.test.ts
+          - support/functions/src/store.ts
+          - support/functions/src/submissions.test.ts
+          - support/functions/src/submissions.ts
+          - support/functions/src/zoho.ts
+          - support/package.ts
+          - support/windows/installer.ts
+          - support/windows/installer.wxs
+          - support/windows/test-installer.ps1
+      - &a33
+        sha: 5ba1ba3f6777e469b9d4fb0ec746f95ef4d22f06
+        message: Add the Support pilot guide and align the Azure and Zoho setup docs with the code
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/5ba1ba3f6777e469b9d4fb0ec746f95ef4d22f06
+        authoredAt: 2026-12-07T18:28:03Z
+        additions: 262
+        deletions: 23
+        filesChanged: 4
+        files:
+          - support/AZURE_SETUP.md
+          - support/PILOT.md
+          - support/README.md
+          - support/ZOHO_SETUP.md
+      - &a34
+        sha: f86fa847aa6c36f171c5d22b843fd36843ed58c8
+        message: Test Support ticket sending in a packaged macOS app and fix packaged config lookup
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/f86fa847aa6c36f171c5d22b843fd36843ed58c8
+        authoredAt: 2026-12-07T18:36:03Z
+        additions: 341
+        deletions: 41
+        filesChanged: 9
+        files:
+          - support/ENTRA_SETUP.md
+          - support/acceptance/helpdesk-shots.ts
+          - support/acceptance/packaged-tickets.ts
+          - support/acceptance/ticket-api-mock.ts
+          - support/build-output.test.ts
+          - support/build.ts
+          - support/entra-mock.ts
+          - support/main.ts
+          - support/package.ts
+      - &a35
+        sha: 4bdf17c735a86dcdc7206d5b369fa6a394435322
+        message: Let the log export include the current chat, on by default and off at a click
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/4bdf17c735a86dcdc7206d5b369fa6a394435322
+        authoredAt: 2026-12-07T18:37:53Z
+        additions: 394
+        deletions: 51
+        filesChanged: 14
+        files:
+          - support/README.md
+          - support/chat-export.test.ts
+          - support/chat-export.ts
+          - support/diagnostics.ts
+          - support/log-export-settings.ts
+          - support/log-export-ui.test.ts
+          - support/log-export.test.ts
+          - support/log-export.ts
+          - support/log-privacy.ts
+          - support/preload.ts
+          - support/renderer.ts
+          - support/scenarios/log-session.ts
+          - support/scenarios/sample-log.ts
+          - support/support-api.ts
+      - &a36
+        sha: 0a4e58f762176426aa752160bd8dcdb50a15e591
+        message: Stop Support builds pinning the build machine's folder into the app
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/0a4e58f762176426aa752160bd8dcdb50a15e591
+        authoredAt: 2026-12-07T18:41:37Z
+        additions: 12
+        deletions: 0
+        filesChanged: 2
+        files:
+          - support/build-output.test.ts
+          - support/build.ts
+      - &a37
+        sha: 63a0eed2bf846dc69417b48815491397f2aa44c3
+        message: Merge feat/myriad-support-app into Support sign-in
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/63a0eed2bf846dc69417b48815491397f2aa44c3
+        authoredAt: 2026-12-07T18:41:56Z
+        additions: 262
+        deletions: 23
+        filesChanged: 4
+        files:
+          - support/AZURE_SETUP.md
+          - support/PILOT.md
+          - support/README.md
+          - support/ZOHO_SETUP.md
+      - &a38
+        sha: b00cbc5545d88bca964dbcbd5ddb870d468cdf80
+        message: Offer the chat option only for a chat with something from the person, and lay it out like the other Settings
+          rows
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/b00cbc5545d88bca964dbcbd5ddb870d468cdf80
+        authoredAt: 2026-12-07T18:49:20Z
+        additions: 8
+        deletions: 10
+        filesChanged: 4
+        files:
+          - support/chat-export.test.ts
+          - support/chat-export.ts
+          - support/log-export-settings.ts
+          - support/renderer.css
+      - &a39
+        sha: eeda06ee3a171e543a1f9fb047afe346a7f554fe
+        message: Merge Support log export into the pilot build and record sign-in and ticket outcomes in the log
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/eeda06ee3a171e543a1f9fb047afe346a7f554fe
+        authoredAt: 2026-12-07T18:58:15Z
+        additions: 1987
+        deletions: 28
+        filesChanged: 27
+        files:
+          - support/PILOT.md
+          - support/README.md
+          - support/acceptance/packaged-tickets.ts
+          - support/app-log.test.ts
+          - support/app-log.ts
+          - support/build.ts
+          - support/chat-export.test.ts
+          - support/chat-export.ts
+          - support/diagnostics.ts
+          - support/entra-auth.test.ts
+          - support/entra-auth.ts
+          - support/log-export-settings.ts
+          - support/log-export-ui.test.ts
+          - support/log-export.test.ts
+          - support/log-export.ts
+          - support/log-privacy.ts
+          - support/main.ts
+          - support/preload.ts
+          - support/renderer.css
+          - support/renderer.ts
+          - support/scenarios/log-session.ts
+          - support/scenarios/sample-log.ts
+          - support/settings.ts
+          - support/speech-engine.ts
+          - support/support-api.ts
+          - support/ticket-submission.test.ts
+          - support/ticket-submission.ts
+      - &a41
+        sha: 79fcab727a8b956c38650b8789314600224f8e23
+        message: Offer the helpdesk sign-in during first-run onboarding while the one-time download runs
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/79fcab727a8b956c38650b8789314600224f8e23
+        authoredAt: 2026-12-07T19:10:04Z
+        additions: 198
+        deletions: 10
+        filesChanged: 6
+        files:
+          - support/PILOT.md
+          - support/README.md
+          - support/onboarding-ui.ts
+          - support/onboarding.css
+          - support/onboarding.test.ts
+          - support/onboarding.ts
+      - &a43
+        sha: d83314682f7e5a794fb53903b396b1c3bc1eaab7
+        message: Open the Support window to fit its display and reopen where it was left
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/d83314682f7e5a794fb53903b396b1c3bc1eaab7
+        authoredAt: 2026-12-07T19:12:35Z
+        additions: 110
+        deletions: 11
+        filesChanged: 8
+        files:
+          - support/background-inference.test.ts
+          - support/build.ts
+          - support/chat-history.test.ts
+          - support/dev-mode.test.ts
+          - support/main.ts
+          - support/runtime.test.ts
+          - support/window-bounds.test.ts
+          - support/window-bounds.ts
+      - &a44
+        sha: 1fab76b47853b28d059133250f2b57ff49f0893e
+        message: Merge feat/myriad-support-app into the Support pilot build
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/1fab76b47853b28d059133250f2b57ff49f0893e
+        authoredAt: 2026-12-07T19:15:44Z
+        additions: 110
+        deletions: 11
+        filesChanged: 8
+        files:
+          - support/background-inference.test.ts
+          - support/build.ts
+          - support/chat-history.test.ts
+          - support/dev-mode.test.ts
+          - support/main.ts
+          - support/runtime.test.ts
+          - support/window-bounds.test.ts
+          - support/window-bounds.ts
+      - &a45
+        sha: a3d3dddc18c56dcf473e6ac346dfe00bf4ab3ccd
+        message: Give the sign-in and log-export buttons icons, use the Microsoft mark on sign-in, and move onboarding's Stop
+          into the progress bar
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/a3d3dddc18c56dcf473e6ac346dfe00bf4ab3ccd
+        authoredAt: 2026-12-07T19:59:57Z
+        additions: 96
+        deletions: 22
+        filesChanged: 10
+        files:
+          - support/acceptance/helpdesk-shots.ts
+          - support/index.html
+          - support/log-export-settings.ts
+          - support/log-export-ui.test.ts
+          - support/onboarding-ui.ts
+          - support/onboarding.css
+          - support/renderer-integration.test.ts
+          - support/renderer.css
+          - support/renderer.ts
+          - support/settings.ts
+      - &a46
+        sha: 3faa5eec5b884374072dc8141bbc9779d7fd960a
+        message: Give up an abandoned browser sign-in at its deadline and close its loopback listener
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/3faa5eec5b884374072dc8141bbc9779d7fd960a
+        authoredAt: 2026-12-07T20:49:01Z
+        additions: 70
+        deletions: 1
+        filesChanged: 2
+        files:
+          - support/entra-auth.test.ts
+          - support/entra-msal.ts
+      - &a47
+        sha: 385bf62c2c341e348dee523b040353bd6df8bdc1
+        message: Install the Support Functions workspace for the Windows release typecheck
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/385bf62c2c341e348dee523b040353bd6df8bdc1
+        authoredAt: 2026-12-07T20:51:25Z
+        additions: 1
+        deletions: 1
+        filesChanged: 1
+        files:
+          - .github/workflows/support-windows-release.yml
+    workTimestamps:
+      - 2026-12-07T16:23:24Z
+      - 2026-12-07T16:23:35Z
+      - 2026-12-07T16:40:34Z
+      - 2026-12-07T16:40:36Z
+      - 2026-12-07T17:01:56Z
+      - 2026-12-07T17:19:38Z
+      - 2026-12-07T17:19:49Z
+      - 2026-12-07T17:50:43Z
+      - 2026-12-07T17:50:54Z
+      - 2026-12-07T17:51:00Z
+      - 2026-12-07T17:52:07Z
+      - 2026-12-07T17:55:55Z
+      - 2026-12-07T17:55:55Z
+      - 2026-12-07T17:57:27Z
+      - 2026-12-07T17:58:17Z
+      - 2026-12-07T18:01:44Z
+      - 2026-12-07T18:02:34Z
+      - 2026-12-07T18:14:14Z
+      - 2026-12-07T18:22:10Z
+      - 2026-12-07T18:23:57Z
+      - 2026-12-07T18:28:03Z
+      - 2026-12-07T18:36:03Z
+      - 2026-12-07T18:37:53Z
+      - 2026-12-07T18:41:37Z
+      - 2026-12-07T18:41:56Z
+      - 2026-12-07T18:49:20Z
+      - 2026-12-07T18:58:15Z
+      - 2026-12-07T19:10:04Z
+      - 2026-12-07T19:12:35Z
+      - 2026-12-07T19:15:44Z
+      - 2026-12-07T19:59:57Z
+      - 2026-12-07T20:49:01Z
+      - 2026-12-07T20:51:25Z
+    workAdditions: 12894
+    workDeletions: 751
+    workFiles:
+      - .github/workflows/support-windows-release.yml
+      - support/.gitignore
+      - support/AZURE_SETUP.md
+      - support/ENTRA_SETUP.md
+      - support/PILOT.md
+      - support/README.md
+      - support/ZOHO_SETUP.md
+      - support/acceptance/README.md
+      - support/acceptance/helpdesk-shots.ts
+      - support/acceptance/packaged-tickets.ts
+      - support/acceptance/run.ts
+      - support/acceptance/ticket-api-mock.ts
+      - support/app-log.test.ts
+      - support/app-log.ts
+      - support/background-inference.test.ts
+      - support/build-output.test.ts
+      - support/build.ts
+      - support/bun.lock
+      - support/chat-export.test.ts
+      - support/chat-export.ts
+      - support/chat-history.test.ts
+      - support/compass-transport.ts
+      - support/dev-mode.test.ts
+      - support/diagnostics.ts
+      - support/dictation.test.ts
+      - support/dictation.ts
+      - support/entra-auth.test.ts
+      - support/entra-auth.ts
+      - support/entra-cache.ts
+      - support/entra-config.ts
+      - support/entra-mock.ts
+      - support/entra-msal.ts
+      - support/functions/src/auth.test.ts
+      - support/functions/src/auth.ts
+      - support/functions/src/config.ts
+      - support/functions/src/handlers.ts
+      - support/functions/src/index.ts
+      - support/functions/src/store.test.ts
+      - support/functions/src/store.ts
+      - support/functions/src/submissions.test.ts
+      - support/functions/src/submissions.ts
+      - support/functions/src/zoho.ts
+      - support/index.html
+      - support/inference-backend.test.ts
+      - support/inference-backend.ts
+      - support/log-export-settings.ts
+      - support/log-export-ui.test.ts
+      - support/log-export.test.ts
+      - support/log-export.ts
+      - support/log-privacy.ts
+      - support/main.ts
+      - support/model-context.ts
+      - support/model-setup.ts
+      - support/onboarding-ui.ts
+      - support/onboarding.css
+      - support/onboarding.test.ts
+      - support/onboarding.ts
+      - support/package.json
+      - support/package.ts
+      - support/preload.ts
+      - support/renderer-integration.test.ts
+      - support/renderer.css
+      - support/renderer.ts
+      - support/runtime-manager.ts
+      - support/runtime.test.ts
+      - support/scenarios/log-session.ts
+      - support/scenarios/sample-log.ts
+      - support/scenarios/windows-speech-smoke.ts
+      - support/settings.ts
+      - support/speech-engine.test.ts
+      - support/speech-engine.ts
+      - support/speech-licenses/cohere-transcribe-2.0-nano/LICENSE
+      - support/speech-licenses/cohere-transcribe-2.0-nano/NOTICE
+      - support/speech-licenses/parakeet-unified-en-0.6b/LICENSE
+      - support/speech-licenses/parakeet-unified-en-0.6b/NOTICE
+      - support/speech-manifest.json
+      - support/speech-stream.test.ts
+      - support/speech-worker.ts
+      - support/support-api.ts
+      - support/test-dom.ts
+      - support/ticket-store.ts
+      - support/ticket-submission.test.ts
+      - support/ticket-submission.ts
+      - support/vision.ts
+      - support/window-bounds.test.ts
+      - support/window-bounds.ts
+      - support/windows/installer.ts
+      - support/windows/installer.wxs
+      - support/windows/test-installer.ps1
+issues: []
+events: []
+commitMessages:
+  - repo: Myriad-Advisor-Solutions/myriadas-apps
+    messages:
+      - Record which processor Support's local model used on Windows and fall back to the CPU when the GPU path fails
+      - Merge branch 'feat/support-intel-gpu-fallback' into feat/myriad-support-app
+      - Make Cohere Transcribe 2 Nano the default local dictation model
+      - Merge remote-tracking branch 'origin/feat/myriad-support-app' into feat/evaluate-cohere-dictation
+      - Make every Support assistant bubble render identically
+      - Fade dictated words into the Support composer
+      - Merge branch 'feat/dictation-word-reveal' into feat/myriad-support-app
+      - Build signed Myriad Support Windows releases for Intune
+      - Merge branch 'clees/support-windows-release' into clees/support-windows-release-integration
+      - Harden Support ticket submission and rollout setup
+      - Merge Support ticket hardening into the feature branch
+      - Replace app files during MSI major upgrades
+      - Merge branch 'clees/support-windows-release' into clees/support-windows-release-integration
+      - Add Entra ID sign-in and helpdesk ticket sending to Myriad Support
+      - Fill in the Support signing values in the Azure setup runbook
+      - Match Support sign-in scope to the ticket API and unpack MSAL native modules
+      - Build Support sign-in settings into signed releases
+      - Add a persistent diagnostic log with a privacy-checked Export logs in Settings
+      - Keep diagnostics safe under test shims, skip clean process exits, document the log
+      - Merge origin/feat/myriad-support-app into clees/support-entra-sign-in
+      - Add the Support pilot guide and align the Azure and Zoho setup docs with the code
+      - Test Support ticket sending in a packaged macOS app and fix packaged config lookup
+      - Let the log export include the current chat, on by default and off at a click
+      - Stop Support builds pinning the build machine's folder into the app
+      - Merge feat/myriad-support-app into Support sign-in
+      - Offer the chat option only for a chat with something from the person, and lay it out like the other Settings rows
+      - Merge Support log export into the pilot build and record sign-in and ticket outcomes in the log
+      - "chore(agents): add PR review preflight guidance"
+      - Offer the helpdesk sign-in during first-run onboarding while the one-time download runs
+      - "feat(compass): add a resizable widget grid"
+      - Open the Support window to fit its display and reopen where it was left
+      - Merge feat/myriad-support-app into the Support pilot build
+      - Give the sign-in and log-export buttons icons, use the Microsoft mark on sign-in, and move onboarding's Stop
+        into the progress bar
+      - "chore(agents): add PR review preflight guidance (#341)"
+      - Give up an abandoned browser sign-in at its deadline and close its loopback listener
+      - Install the Support Functions workspace for the Windows release typecheck
+      - "feat(staging): compose the Support API into stage builds"
+      - Keep the Support privacy declaration compatible with desktop
+      - Block Unix home paths in Support ticket evidence
+      - "feat(staging): compose the Support API into stage builds (#343)"
+      - "fix(support): isolate the staging Cosmos credential"
+    commits:
+      - *a13
+      - *a14
+      - *a15
+      - *a16
+      - *a17
+      - *a18
+      - *a19
+      - *a20
+      - *a21
+      - *a22
+      - *a23
+      - *a24
+      - *a25
+      - *a26
+      - *a27
+      - *a28
+      - *a29
+      - *a30
+      - *a31
+      - *a32
+      - *a33
+      - *a34
+      - *a35
+      - *a36
+      - *a37
+      - *a38
+      - *a39
+      - *a40
+      - *a41
+      - *a42
+      - *a43
+      - *a44
+      - *a45
+      - sha: b8692a267dad8f6406c1361f29b9a5848fe0760a
+        message: "chore(agents): add PR review preflight guidance (#341)"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/b8692a267dad8f6406c1361f29b9a5848fe0760a
+        authoredAt: 2026-12-07T20:42:49Z
+        additions: 32
+        deletions: 0
+        filesChanged: 2
+        files:
+          - .agents/skills/pr-review-preflight/SKILL.md
+          - AGENTS.md
+      - *a46
+      - *a47
+      - *a48
+      - *a49
+      - *a50
+      - sha: 8cc14db49eb128d5158d2cba1bb65105e4a3e803
+        message: "feat(staging): compose the Support API into stage builds (#343)"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/8cc14db49eb128d5158d2cba1bb65105e4a3e803
+        authoredAt: 2026-12-08T04:34:00Z
+        additions: 1884
+        deletions: 16
+        filesChanged: 36
+        files:
+          - .github/workflows/staging.yml
+          - .github/workflows/verify.yml
+          - bun.lock
+          - docs/staging-and-testing.md
+          - package.json
+          - scripts/affected-apps.ts
+          - scripts/app-registry.ts
+          - scripts/build-hub-release.sh
+          - scripts/build-unified-swa.ts
+          - scripts/compose-production-release.ts
+          - scripts/smoke-support-api.sh
+          - scripts/stage-hub-functions.sh
+          - scripts/swa-environment-config.ts
+          - scripts/tooling.test.ts
+          - scripts/validate-artifacts.ts
+          - support/appearance.ts
+          - support/functions/.gitignore
+          - support/functions/host.json
+          - support/functions/package.json
+          - support/functions/src/auth.test.ts
+          - support/functions/src/auth.ts
+          - support/functions/src/config.ts
+          - support/functions/src/handlers.ts
+          - support/functions/src/index.ts
+          - support/functions/src/pii-global.d.ts
+          - support/functions/src/staging-flow.test.ts
+          - support/functions/src/store.test.ts
+          - support/functions/src/store.ts
+          - support/functions/src/submissions.test.ts
+          - support/functions/src/submissions.ts
+          - support/functions/src/zoho.ts
+          - support/functions/tsconfig.json
+          - support/pii.ts
+          - support/runtime-errors.ts
+          - support/support-api.ts
+          - support/zoho-contract.ts
+      - *a51
+  - repo: Myriad-Advisor-Solutions/ohcpwm-apps
+    messages:
+      - "test(northstar): keep the refresh-streaming fixture from livelocking on slow CI"
+      - Preserve Northstar writer retries after the planner cap
+      - "fix(northstar): offer Try again when a write finishes with nothing published"
+      - "fix(northstar): News writes itself without Try again, 12 planned articles, local places, article pictures and
+        publisher logos (#258)"
+      - "feat(northstar): History contract for past News articles"
+      - "fix(northstar): keep published news on reload"
+      - "fix(northstar): keep published news on reload (#259)"
+      - "fix(northstar): News lead card sets why-it-matters and actions in a right column; Northstar articles say
+        Written by Northstar"
+      - "fix(northstar): News lead card sets why-it-matters and actions in a right column; Northstar articles say
+        Written by Northstar (#260)"
+      - "feat(northstar): Stories page with History, @news story writing, and redesigned station setup"
+      - "fix(northstar): review fixes for Stories, History cancel, Saved refresh, @news polling, station watchlist step"
+      - "fix(northstar): keep today's published news visible"
+      - "fix(northstar): keep today's published news visible (#261)"
+      - "fix(northstar): harden News history and requested-story work"
+      - "fix(northstar): recover today's published News edition"
+      - "fix(northstar): recover today's published News edition (#263)"
+      - "fix(northstar): keep recovered News articles ahead of requested stories"
+      - "fix(northstar): reconcile stalled News editions with visible counts"
+      - "fix(northstar): report no visible News count before today's edition loads"
+      - "fix(northstar): send the first read's visible count with the initial News write"
+      - "fix(northstar): reconcile stalled News editions with the reader's visible count (#264)"
+      - "fix(northstar): reopen News stories instantly from the tab's cache"
+      - "fix(northstar): scope the News story cache to one advisor and keep unchanged stories for read-aloud"
+      - "fix(northstar): reopen News stories instantly from the tab's cache (#265)"
+      - "fix(northstar): keep News search hints out of interest checks"
+      - Merge branch 'main' into clees/northstar-news-writer-failures
+      - "fix(northstar): keep News search hints out of interest checks (#266)"
+      - "fix(northstar): reload News for a new day when a page was left open"
+      - "fix(northstar): reload News for a new day when a page was left open (#267)"
+      - "docs: add PR review preflight guidance"
+      - "fix(northstar): resume stalled News editions within the same day"
+      - "fix(northstar): resume stalled News editions within the same day (#269)"
+      - "fix(northstar): publish sourced News stories and report writer failures"
+      - "fix(northstar): publish sourced News stories and report writer failures (#270)"
+      - Merge branch 'main' into feat/analyze-pr-reviews
+      - "docs: add PR review preflight guidance (#268)"
+    commits:
+      - *a52
+      - *a53
+      - *a54
+      - sha: b959f4eed042774be2e4595179c6cd412614684e
+        message: "fix(northstar): News writes itself without Try again, 12 planned articles, local places, article pictures and
+          publisher logos (#258)"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/b959f4eed042774be2e4595179c6cd412614684e
+        authoredAt: 2026-12-07T05:43:40Z
+        additions: 3056
+        deletions: 701
+        filesChanged: 31
+        files:
+          - hub/functions/src/northstar-news-edition.test.ts
+          - hub/functions/src/northstar-news-edition.ts
+          - hub/functions/src/northstar-news-feed.ts
+          - hub/functions/src/northstar-news-media.test.ts
+          - hub/functions/src/northstar-news-media.ts
+          - hub/functions/src/northstar-news-plan.ts
+          - hub/functions/src/northstar-news-profile.test.ts
+          - hub/functions/src/northstar-news-profile.ts
+          - hub/functions/src/northstar-news-station.test.ts
+          - hub/functions/src/northstar-news-store.ts
+          - northstar/app/news.css
+          - northstar/components/news-dashboard.dom.test.ts
+          - northstar/components/news-dashboard.fixture.tsx
+          - northstar/components/news-edition-view.tsx
+          - northstar/components/news-image.tsx
+          - northstar/components/news-onboarding.tsx
+          - northstar/components/news-preferences.dom.test.tsx
+          - northstar/components/news-preferences.tsx
+          - northstar/components/news-reader.tsx
+          - northstar/components/news-station.tsx
+          - northstar/components/news-story-row.tsx
+          - northstar/components/news-today-widget.dom.test.tsx
+          - northstar/components/news-today-widget.tsx
+          - northstar/components/news-workspace.tsx
+          - northstar/lib/news-api.test.ts
+          - northstar/lib/news-api.ts
+          - northstar/lib/news-edition-load.test.ts
+          - northstar/lib/news-edition-load.ts
+          - northstar/lib/news-model.test.tsx
+          - northstar/lib/news-model.ts
+          - packages/contracts/src/northstar-news.ts
+      - *a55
+      - *a56
+      - sha: bde5fb78fbd6c853e4e6800984ea6b29f89848bb
+        message: "fix(northstar): keep published news on reload (#259)"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/bde5fb78fbd6c853e4e6800984ea6b29f89848bb
+        authoredAt: 2026-12-07T14:00:18Z
+        additions: 34
+        deletions: 11
+        filesChanged: 2
+        files:
+          - hub/functions/src/northstar-news-edition.test.ts
+          - hub/functions/src/northstar-news-edition.ts
+      - *a57
+      - sha: 382ae41767ca06e42177109f0cc83db261adf96c
+        message: "fix(northstar): News lead card sets why-it-matters and actions in a right column; Northstar articles say
+          Written by Northstar (#260)"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/382ae41767ca06e42177109f0cc83db261adf96c
+        authoredAt: 2026-12-07T14:22:27Z
+        additions: 95
+        deletions: 36
+        filesChanged: 4
+        files:
+          - northstar/app/news.css
+          - northstar/components/news-reader.tsx
+          - northstar/components/news-story-row.tsx
+          - northstar/lib/news-model.ts
+      - *a58
+      - *a59
+      - *a60
+      - sha: 0ec24d3ecb1d080a0ddbfd7b2131d5ee6dc74272
+        message: "fix(northstar): keep today's published news visible (#261)"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/0ec24d3ecb1d080a0ddbfd7b2131d5ee6dc74272
+        authoredAt: 2026-12-07T15:02:47Z
+        additions: 82
+        deletions: 22
+        filesChanged: 6
+        files:
+          - hub/functions/src/northstar-news-edition.test.ts
+          - hub/functions/src/northstar-news-edition.ts
+          - northstar/components/news-edition-view.tsx
+          - northstar/components/news-workspace.tsx
+          - northstar/lib/news-api.ts
+          - packages/contracts/src/northstar-news.ts
+      - *a61
+      - *a62
+      - sha: 13292b9f8827b23d5cc67f63c0269a30412e7724
+        message: "fix(northstar): recover today's published News edition (#263)"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/13292b9f8827b23d5cc67f63c0269a30412e7724
+        authoredAt: 2026-12-07T15:35:15Z
+        additions: 338
+        deletions: 33
+        filesChanged: 5
+        files:
+          - hub/functions/src/northstar-local-store.ts
+          - hub/functions/src/northstar-news-edition.test.ts
+          - hub/functions/src/northstar-news-edition.ts
+          - hub/functions/src/northstar-news-profile.test.ts
+          - hub/functions/src/northstar-news-store.ts
+      - *a63
+      - *a64
+      - *a65
+      - *a66
+      - sha: 425fab5527742d7ff4d40d98561bb86edf3f13b4
+        message: "fix(northstar): reconcile stalled News editions with the reader's visible count (#264)"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/425fab5527742d7ff4d40d98561bb86edf3f13b4
+        authoredAt: 2026-12-07T16:11:26Z
+        additions: 230
+        deletions: 40
+        filesChanged: 10
+        files:
+          - hub/functions/src/northstar-news-edition.test.ts
+          - hub/functions/src/northstar-news-edition.ts
+          - hub/functions/src/northstar-news-store.ts
+          - northstar/components/news-dashboard.fixture.tsx
+          - northstar/components/news-workspace.tsx
+          - northstar/lib/news-api.test.ts
+          - northstar/lib/news-api.ts
+          - northstar/lib/news-edition-load.test.ts
+          - northstar/lib/news-edition-load.ts
+          - packages/contracts/src/northstar-news.ts
+      - *a67
+      - *a68
+      - sha: dfd6932d06699817100d6bf94fb1e6dead427808
+        message: "fix(northstar): reopen News stories instantly from the tab's cache (#265)"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/dfd6932d06699817100d6bf94fb1e6dead427808
+        authoredAt: 2026-12-07T17:03:53Z
+        additions: 99
+        deletions: 9
+        filesChanged: 3
+        files:
+          - northstar/components/news-reader.tsx
+          - northstar/lib/news-api.test.ts
+          - northstar/lib/news-api.ts
+      - *a69
+      - *a70
+      - sha: dd8c9ca7b2892e1cd502bfab42424dea659eb862
+        message: "fix(northstar): keep News search hints out of interest checks (#266)"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/dd8c9ca7b2892e1cd502bfab42424dea659eb862
+        authoredAt: 2026-12-07T17:18:54Z
+        additions: 30
+        deletions: 5
+        filesChanged: 3
+        files:
+          - hub/functions/src/northstar-news-edition.test.ts
+          - hub/functions/src/northstar-news-edition.ts
+          - hub/functions/src/northstar-news-plan.ts
+      - *a71
+      - sha: de7eb550b43b3061ffef775967856f9c685d5e1f
+        message: "fix(northstar): reload News for a new day when a page was left open (#267)"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/de7eb550b43b3061ffef775967856f9c685d5e1f
+        authoredAt: 2026-12-07T17:40:11Z
+        additions: 51
+        deletions: 2
+        filesChanged: 3
+        files:
+          - northstar/components/news-workspace.tsx
+          - northstar/lib/news-edition-load.test.ts
+          - northstar/lib/news-edition-load.ts
+      - *a72
+      - *a73
+      - sha: 4322a040834af540c99cc79b0d5d10d83d8cfdbd
+        message: "fix(northstar): resume stalled News editions within the same day (#269)"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/4322a040834af540c99cc79b0d5d10d83d8cfdbd
+        authoredAt: 2026-12-07T19:55:36Z
+        additions: 312
+        deletions: 157
+        filesChanged: 9
+        files:
+          - hub/functions/src/northstar-news-edition.test.ts
+          - hub/functions/src/northstar-news-edition.ts
+          - hub/functions/src/northstar-news-plan.ts
+          - hub/functions/src/northstar-news-store.ts
+          - northstar/components/news-edition-view.tsx
+          - northstar/components/news-workspace.tsx
+          - northstar/lib/news-edition-load.test.ts
+          - northstar/lib/news-edition-load.ts
+          - packages/contracts/src/northstar-news.ts
+      - *a74
+      - sha: 8cc9c1cf410e30ffc857a70692853ea30bf34148
+        message: "fix(northstar): publish sourced News stories and report writer failures (#270)"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/8cc9c1cf410e30ffc857a70692853ea30bf34148
+        authoredAt: 2026-12-07T20:26:33Z
+        additions: 346
+        deletions: 217
+        filesChanged: 8
+        files:
+          - hub/functions/src/northstar-claude-brief.test.ts
+          - hub/functions/src/northstar-claude-brief.ts
+          - hub/functions/src/northstar-claude-stream.fixture.ts
+          - hub/functions/src/northstar-news-edition.test.ts
+          - hub/functions/src/northstar-news-edition.ts
+          - hub/functions/src/northstar-news-plan.ts
+          - hub/functions/src/northstar-news-store.ts
+          - packages/contracts/src/northstar-news.ts
+      - *a75
+      - sha: 5fbed524ad25996ca8e17775212481d63df5f16e
+        message: "docs: add PR review preflight guidance (#268)"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/5fbed524ad25996ca8e17775212481d63df5f16e
+        authoredAt: 2026-12-07T20:53:51Z
+        additions: 31
+        deletions: 0
+        filesChanged: 2
+        files:
+          - .agents/skills/pr-review-preflight/SKILL.md
+          - AGENTS.md
+releases:
+  - repo: Myriad-Advisor-Solutions/myriadas-apps
+    tag: staging-20261208T043456Z-8cc14db
+    name: staging-20261208T043456Z-8cc14db
+    body: |
+      Staging validation for [8cc14db49eb128d5158d2cba1bb65105e4a3e803](https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/8cc14db49eb128d5158d2cba1bb65105e4a3e803).
+
+      [Workflow run](https://github.com/Myriad-Advisor-Solutions/myriadas-apps/actions/runs/47987641840)
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/releases/tag/staging-20261208T043456Z-8cc14db
+    publishedAt: 2026-12-08T04:43:05Z
+externalContributions: []
+codeReviews:
+  - repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    prNumber: 265
+    prTitle: "fix(northstar): reopen News stories instantly from the tab's cache"
+    prUrl: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/265
+    state: commented
+    submittedAt: 2026-12-07T16:53:32Z
+    body: null
+  - repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    prNumber: 265
+    prTitle: "fix(northstar): reopen News stories instantly from the tab's cache"
+    prUrl: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/265
+    state: commented
+    submittedAt: 2026-12-07T16:53:35Z
+    body: null
+  - repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    prNumber: 264
+    prTitle: "fix(northstar): reconcile stalled News editions with the reader's visible count"
+    prUrl: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/264
+    state: commented
+    submittedAt: 2026-12-07T16:01:49Z
+    body: null
+  - repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    prNumber: 258
+    prTitle: "fix(northstar): News writes itself without Try again, 12 planned articles, local places, article pictures and
+      publisher logos"
+    prUrl: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/258
+    state: commented
+    submittedAt: 2026-12-07T05:28:25Z
+    body: null
+  - repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    prNumber: 258
+    prTitle: "fix(northstar): News writes itself without Try again, 12 planned articles, local places, article pictures and
+      publisher logos"
+    prUrl: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/258
+    state: commented
+    submittedAt: 2026-12-07T05:28:27Z
+    body: null
+reviewComments:
+  - repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    prNumber: 265
+    prUrl: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/265
+    prTitle: "fix(northstar): reopen News stories instantly from the tab's cache"
+    prLabels: []
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/265#discussion_r4828827033
+    body: Fixed in 8bc2dc0f. The cache now holds one advisor's stories at a time. `cachedNewsStory(owner, id)` empties it
+      when a different advisor reads. `fetchNewsStory` caches only while its owner is still the current one, so a
+      request that answers after a switch is dropped. A null owner (no signed-in stora...
+    path: northstar/lib/news-api.ts
+    createdAt: 2026-12-07T16:53:32Z
+  - repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    prNumber: 265
+    prUrl: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/265
+    prTitle: "fix(northstar): reopen News stories instantly from the tab's cache"
+    prLabels: []
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/265#discussion_r4828827728
+    body: Fixed in 8bc2dc0f. When the background refresh returns the same story as the cached copy, the reader keeps the
+      cached object, so `paragraphs` keeps its identity and read-aloud carries on. Only a changed story replaces the
+      state.
+    path: northstar/components/news-reader.tsx
+    createdAt: 2026-12-07T16:53:35Z
+  - repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    prNumber: 264
+    prUrl: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/264
+    prTitle: "fix(northstar): reconcile stalled News editions with the reader's visible count"
+    prLabels: []
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/264#discussion_r4828069788
+    body: Fixed in c1d8d24c. `loadNewsEdition` now counts today's automatic articles from the first read and reports that
+      count until the page's own count is known, so the initial write carries `visibleArticles`. Added a regression test
+      for a stalled edition opened fresh.
+    path: northstar/components/news-workspace.tsx
+    createdAt: 2026-12-07T16:01:49Z
+  - repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    prNumber: 258
+    prUrl: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/258
+    prTitle: "fix(northstar): News writes itself without Try again, 12 planned articles, local places, article pictures and
+      publisher logos"
+    prLabels: []
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/258#discussion_r4821243509
+    body: "[from Codex]: Fixed in da9933a5. When the planner reaches its daily cap, unresolved slots are abandoned and
+      accepted subjects keep their writer retries; a regression test confirms an accepted article can succeed on its
+      third attempt."
+    path: hub/functions/src/northstar-news-edition.ts
+    createdAt: 2026-12-07T05:28:25Z
+  - repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    prNumber: 258
+    prUrl: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/258
+    prTitle: "fix(northstar): News writes itself without Try again, 12 planned articles, local places, article pictures and
+      publisher logos"
+    prLabels: []
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/258#discussion_r4821243641
+    body: "[from Codex]: Fixed in 9d58107a. A write that finishes ready with no edition is now reported as failed, so the
+      page and Today widget show the single Try again instead of an endless skeleton; covered by loader, widget and
+      dashboard tests."
+    path: northstar/components/news-edition-view.tsx
+    createdAt: 2026-12-07T05:28:27Z
+aiReviews:
+  codex:
+    prsReviewed: 5
+    comments: 8
+    reviews: 6
+    fixed: 3
+  cursor:
+    prsReviewed: 0
+    comments: 0
+    reviews: 0
+    fixed: 0
+  prsReviewed: 5
+  comments: 8
+  reviews: 6
+  fixed: 3
+hoursInputs:
+  timestamps:
+    - 2026-12-07T16:23:24Z
+    - 2026-12-07T16:23:35Z
+    - 2026-12-07T16:40:34Z
+    - 2026-12-07T16:40:36Z
+    - 2026-12-07T17:01:56Z
+    - 2026-12-07T17:19:38Z
+    - 2026-12-07T17:19:49Z
+    - 2026-12-07T17:50:43Z
+    - 2026-12-07T17:50:54Z
+    - 2026-12-07T17:51:00Z
+    - 2026-12-07T17:52:07Z
+    - 2026-12-07T17:55:55Z
+    - 2026-12-07T17:55:55Z
+    - 2026-12-07T17:57:27Z
+    - 2026-12-07T17:58:17Z
+    - 2026-12-07T18:01:44Z
+    - 2026-12-07T18:02:34Z
+    - 2026-12-07T18:14:14Z
+    - 2026-12-07T18:22:10Z
+    - 2026-12-07T18:23:57Z
+    - 2026-12-07T18:28:03Z
+    - 2026-12-07T18:36:03Z
+    - 2026-12-07T18:37:53Z
+    - 2026-12-07T18:41:37Z
+    - 2026-12-07T18:41:56Z
+    - 2026-12-07T18:49:20Z
+    - 2026-12-07T18:58:15Z
+    - 2026-12-07T19:09:43Z
+    - 2026-12-07T19:10:04Z
+    - 2026-12-07T19:11:59Z
+    - 2026-12-07T19:12:35Z
+    - 2026-12-07T19:15:44Z
+    - 2026-12-07T19:59:57Z
+    - 2026-12-07T20:42:49Z
+    - 2026-12-07T20:49:01Z
+    - 2026-12-07T20:51:25Z
+    - 2026-12-07T21:53:58Z
+    - 2026-12-07T21:56:00Z
+    - 2026-12-07T22:00:54Z
+    - 2026-12-08T04:34:00Z
+    - 2026-12-08T04:55:08Z
+    - 2026-12-07T05:17:34Z
+    - 2026-12-07T05:25:09Z
+    - 2026-12-07T05:28:12Z
+    - 2026-12-07T05:43:40Z
+    - 2026-12-07T13:13:28Z
+    - 2026-12-07T13:17:04Z
+    - 2026-12-07T14:00:18Z
+    - 2026-12-07T14:11:25Z
+    - 2026-12-07T14:22:27Z
+    - 2026-12-07T14:37:16Z
+    - 2026-12-07T14:50:27Z
+    - 2026-12-07T14:52:32Z
+    - 2026-12-07T15:02:47Z
+    - 2026-12-07T15:04:18Z
+    - 2026-12-07T15:24:57Z
+    - 2026-12-07T15:35:15Z
+    - 2026-12-07T15:38:14Z
+    - 2026-12-07T15:57:01Z
+    - 2026-12-07T15:58:49Z
+    - 2026-12-07T16:01:40Z
+    - 2026-12-07T16:11:26Z
+    - 2026-12-07T16:48:14Z
+    - 2026-12-07T16:53:26Z
+    - 2026-12-07T17:03:53Z
+    - 2026-12-07T17:04:03Z
+    - 2026-12-07T17:12:21Z
+    - 2026-12-07T17:18:54Z
+    - 2026-12-07T17:29:59Z
+    - 2026-12-07T17:40:11Z
+    - 2026-12-07T19:09:50Z
+    - 2026-12-07T19:32:05Z
+    - 2026-12-07T19:55:36Z
+    - 2026-12-07T20:19:44Z
+    - 2026-12-07T20:26:33Z
+    - 2026-12-07T20:43:29Z
+    - 2026-12-07T20:53:51Z
+    - 2026-12-07T20:20:11Z
+    - 2026-12-07T20:26:33Z
+    - 2026-12-07T20:19:44Z
+    - 2026-12-07T17:30:07Z
+    - 2026-12-07T17:40:12Z
+    - 2026-12-07T17:29:59Z
+    - 2026-12-07T19:34:28Z
+    - 2026-12-07T19:55:37Z
+    - 2026-12-07T19:32:05Z
+    - 2026-12-07T17:04:38Z
+    - 2026-12-07T17:18:55Z
+    - 2026-12-07T17:04:03Z
+    - 2026-12-07T17:12:21Z
+    - 2026-12-07T19:11:16Z
+    - 2026-12-07T20:53:52Z
+    - 2026-12-07T19:09:50Z
+    - 2026-12-07T20:43:29Z
+    - 2026-12-07T15:25:42Z
+    - 2026-12-07T15:35:16Z
+    - 2026-12-07T15:24:57Z
+    - 2026-12-07T16:48:22Z
+    - 2026-12-07T17:03:53Z
+    - 2026-12-07T16:48:14Z
+    - 2026-12-07T16:53:26Z
+    - 2026-12-07T14:55:48Z
+    - 2026-12-07T15:02:48Z
+    - 2026-12-07T14:52:32Z
+    - 2026-12-07T15:58:58Z
+    - 2026-12-07T16:11:27Z
+    - 2026-12-07T15:57:01Z
+    - 2026-12-07T15:58:49Z
+    - 2026-12-07T16:01:40Z
+    - 2026-12-07T14:11:44Z
+    - 2026-12-07T14:22:28Z
+    - 2026-12-07T14:11:25Z
+    - 2026-12-07T13:17:25Z
+    - 2026-12-07T14:00:19Z
+    - 2026-12-07T13:17:04Z
+    - 2026-12-07T15:09:54Z
+    - 2026-12-07T13:13:28Z
+    - 2026-12-07T14:37:16Z
+    - 2026-12-07T14:50:27Z
+    - 2026-12-07T15:04:18Z
+    - 2026-12-07T15:38:14Z
+    - 2026-12-08T04:55:42Z
+    - 2026-12-08T04:55:08Z
+    - 2026-12-07T19:09:54Z
+    - 2026-12-07T20:42:49Z
+    - 2026-12-07T19:09:43Z
+    - 2026-12-07T19:12:09Z
+    - 2026-12-07T19:11:59Z
+    - 2026-12-07T21:54:13Z
+    - 2026-12-08T04:34:02Z
+    - 2026-12-07T21:53:58Z
+    - 2026-12-07T21:56:00Z
+    - 2026-12-07T22:00:54Z
+    - 2026-12-07T05:43:40Z
+    - 2026-12-07T05:17:34Z
+    - 2026-12-07T05:25:09Z
+    - 2026-12-07T05:28:12Z
+    - 2026-12-07T16:53:32Z
+    - 2026-12-07T16:53:35Z
+    - 2026-12-07T16:01:49Z
+    - 2026-12-07T05:28:25Z
+    - 2026-12-07T05:28:27Z
+    - 2026-12-07T16:53:32Z
+    - 2026-12-07T16:53:35Z
+    - 2026-12-07T16:01:49Z
+    - 2026-12-07T05:28:25Z
+    - 2026-12-07T05:28:27Z
+  volume:
+    pullRequests:
+      - additions: 346
+        deletions: 217
+        state: merged
+        dailyWork: true
+        filesChanged: 8
+        testFilesChanged: 2
+        commitCount: 1
+      - additions: 51
+        deletions: 2
+        state: merged
+        dailyWork: true
+        filesChanged: 3
+        testFilesChanged: 1
+        commitCount: 1
+      - additions: 312
+        deletions: 157
+        state: merged
+        dailyWork: true
+        filesChanged: 9
+        testFilesChanged: 2
+        commitCount: 1
+      - additions: 129
+        deletions: 14
+        state: merged
+        dailyWork: true
+        filesChanged: 6
+        testFilesChanged: 2
+        commitCount: 2
+      - additions: 849
+        deletions: 370
+        state: merged
+        dailyWork: true
+        filesChanged: 17
+        testFilesChanged: 4
+        commitCount: 2
+      - additions: 338
+        deletions: 33
+        state: merged
+        dailyWork: true
+        filesChanged: 5
+        testFilesChanged: 2
+        commitCount: 1
+      - additions: 114
+        deletions: 24
+        state: merged
+        dailyWork: true
+        filesChanged: 3
+        testFilesChanged: 1
+        commitCount: 2
+      - additions: 82
+        deletions: 22
+        state: merged
+        dailyWork: true
+        filesChanged: 6
+        testFilesChanged: 1
+        commitCount: 1
+      - additions: 239
+        deletions: 49
+        state: merged
+        dailyWork: true
+        filesChanged: 10
+        testFilesChanged: 3
+        commitCount: 3
+      - additions: 95
+        deletions: 36
+        state: merged
+        dailyWork: true
+        filesChanged: 4
+        testFilesChanged: 0
+        commitCount: 1
+      - additions: 34
+        deletions: 11
+        state: merged
+        dailyWork: true
+        filesChanged: 2
+        testFilesChanged: 1
+        commitCount: 1
+      - additions: 3535
+        deletions: 562
+        state: open
+        dailyWork: true
+        filesChanged: 53
+        testFilesChanged: 15
+        commitCount: 5
+      - additions: 82
+        deletions: 6
+        state: merged
+        dailyWork: true
+        filesChanged: 7
+        testFilesChanged: 4
+        commitCount: 3
+      - additions: 24
+        deletions: 3
+        state: merged
+        dailyWork: true
+        filesChanged: 3
+        testFilesChanged: 1
+        commitCount: 1
+      - additions: 32
+        deletions: 0
+        state: merged
+        dailyWork: true
+        filesChanged: 2
+        testFilesChanged: 0
+        commitCount: 1
+      - additions: 1151
+        deletions: 703
+        state: open
+        dailyWork: true
+        filesChanged: 7
+        testFilesChanged: 2
+        commitCount: 1
+      - additions: 1888
+        deletions: 20
+        state: merged
+        dailyWork: true
+        filesChanged: 36
+        testFilesChanged: 5
+        commitCount: 3
+      - additions: 12894
+        deletions: 751
+        state: open
+        dailyWork: true
+        filesChanged: 89
+        testFilesChanged: 21
+        commitCount: 33
+    reviewCount: 5
+    reviewCommentCount: 5
+    commitCount: 14
+    commitAdditions: 6620
+    commitDeletions: 1249
+    commitStatsCount: 14
+    commitUnits:
+      - additions: 32
+        deletions: 0
+        commitCount: 1
+        hasStats: true
+        filesChanged: 2
+      - additions: 1884
+        deletions: 16
+        commitCount: 1
+        hasStats: true
+        filesChanged: 36
+      - additions: 4673
+        deletions: 1233
+        commitCount: 11
+        hasStats: true
+        filesChanged: 84
+      - additions: 31
+        deletions: 0
+        commitCount: 1
+        hasStats: true
+        filesChanged: 2
+  options:
+    gapMinutes: 90
+    maxSessionHours: 6
+    minimumHours: 8
+hoursEstimate:
+  version: "2.3"
+  hours: 58.1
+  sessions: 3
+  sessionHours: 7
+  volumeHours: 160.3
+  compressedVolumeHours: 58.1
+  gapMinutes: 90
+  maxSessionHours: 6
+  note: "Estimated work delivered (manual engineering effort): a modeled estimate of the time one engineer would need to
+    deliver the same changes without AI assistance, based on PR scope, reviews, and commits. It is not actual hours
+    worked or measured time saved. Very busy days count with diminishing returns."
+stakeholderSummary: ""
