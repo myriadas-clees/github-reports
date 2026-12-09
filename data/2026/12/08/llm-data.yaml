@@ -1,0 +1,64 @@
+title: Dec 8
+subtitle: hub, desktop & isolate support
+overview: ""
+summaries:
+  - type: repo-summary
+    heading: Projects worked on
+    body: Activity spanned Myriad-Advisor-Solutions/myriadas-apps.
+    chips:
+      - label: Myriad-Advisor-Solutions/myriadas-apps
+        value: 2 PRs
+  - type: commit-summary
+    heading: Commits and line changes
+    body: 10 commits with +99 / −10 lines.
+    chips:
+      - label: Commits
+        value: "10"
+        color: green
+      - label: Additions
+        value: "+99"
+        color: green
+      - label: Deletions
+        value: −10
+        color: red
+  - type: activity-pattern
+    heading: Manual effort estimate
+    body: "Estimated work delivered (manual engineering effort): a modeled estimate of the time one engineer would need to
+      deliver the same changes without AI assistance, based on PR scope, reviews, and commits. It is not actual hours
+      worked or measured time saved. Very busy days count with diminishing returns."
+    chips:
+      - label: Manual effort estimate
+        value: ~3.5 engineer-days
+highlights:
+  - type: pr
+    title: Pin the CRM inbox calendar test clock
+    repo: Myriad-Advisor-Solutions/myriadas-apps
+    meta: integrated · +8 −2
+    body: The CRM inbox test failed on December 8 because it expected that date to be serialized, but the calendar
+      intentionally omits the date when it matches today. Set the test clock to December 7 for that a
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/346
+  - type: pr
+    title: Isolate the Support journal Cosmos credential
+    repo: Myriad-Advisor-Solutions/myriadas-apps
+    meta: integrated · +8 −2
+    body: The staging Hub uses a shared Cosmos key. The Support journal needs a dedicated Strong-consistency Cosmos account.
+      Give Support its own server-side key setting and preserve Azure identity for deployme
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/345
+  - type: pr
+    title: "feat(hub): refuse personal email domains on companies"
+    repo: Myriad-Advisor-Solutions/myriadas-apps
+    meta: in progress · +83 −6
+    body: Still open at the end of the reporting window.
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/347
+  - type: pr
+    title: "feat(desktop): add Myriad Support app"
+    repo: Myriad-Advisor-Solutions/myriadas-apps
+    meta: in progress · +31941 −1
+    body: Still open at the end of the reporting window.
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/294
+ticker:
+  - label: INTEGRATED
+    text: '@myriadas-clees completed "Pin the CRM inbox calendar test clock" in Myriad-Advisor-Solutions/myriadas-apps'
+  - label: INTEGRATED
+    text: '@myriadas-clees completed "Isolate the Support journal Cosmos credential" in
+      Myriad-Advisor-Solutions/myriadas-apps'

@@ -1,0 +1,749 @@
+username: myriadas-clees
+avatarUrl: https://avatars.githubusercontent.com/u/293971366?v=4
+profile:
+  name: Carleton "CJ" Lees
+  bio: ""
+  company: null
+  location: null
+  followers: 0
+  following: 0
+  publicRepos: 1
+dateRange:
+  from: 2026-12-08
+  to: 2026-12-08
+stats:
+  totalCommits: 10
+  totalAdditions: 99
+  totalDeletions: 10
+  prsOpened: 2
+  prsMerged: 2
+  prsInProgress: 2
+  prsReviewed: 0
+  reviewComments: 0
+  issuesOpened: 0
+  issuesClosed: 0
+  estimatedHours: 27.5
+dailyCommits:
+  - date: 2026-12-08
+    count: 10
+repositories:
+  - name: Myriad-Advisor-Solutions/myriadas-apps
+    commits: 10
+    prsOpened: 2
+    prsMerged: 2
+    issuesOpened: 0
+    issuesClosed: 0
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps
+pullRequests:
+  - title: "feat(hub): refuse personal email domains on companies"
+    body: >-
+      ## Why
+
+
+      Company access is resolved from the signed-in user's email domain. Nothing stopped an admin from mapping a
+      personal or shared mailbox provider such as `gmail.com` to a company in Hub Admin. That would place every user of
+      that provider who has app access into the company's bucket.
+
+
+      ## What ch...
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/347
+    repository: Myriad-Advisor-Solutions/myriadas-apps
+    state: open
+    labels: &a1
+      - "app: hub"
+      - platform
+    additions: 83
+    deletions: 6
+    changedFiles: 8
+    author: myriadas-clees
+    createdAt: 2026-12-08T15:25:25Z
+    updatedAt: 2026-12-08T15:37:43Z
+    closedAt: null
+    mergedAt: null
+    workCommits: &a2
+      - &a10
+        sha: 371fbf20107f7928ea96605213583f257c57b23a
+        message: "feat(hub): refuse personal email domains on companies"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/371fbf20107f7928ea96605213583f257c57b23a
+        authoredAt: 2026-12-08T15:24:56Z
+        additions: 83
+        deletions: 6
+        filesChanged: 8
+        files:
+          - hub/functions/src/company-admin.ts
+          - hub/functions/src/company-transfer.test.ts
+          - hub/lib/admin-api.test.ts
+          - hub/lib/admin-api.ts
+          - packages/contracts/src/company.test.ts
+          - packages/contracts/src/company.ts
+          - packages/db/src/company-registry.test.ts
+          - packages/db/src/company-registry.ts
+    workTimestamps: &a3
+      - 2026-12-08T15:24:56Z
+    workAdditions: 83
+    workDeletions: 6
+    workFiles: &a4
+      - hub/functions/src/company-admin.ts
+      - hub/functions/src/company-transfer.test.ts
+      - hub/lib/admin-api.test.ts
+      - hub/lib/admin-api.ts
+      - packages/contracts/src/company.test.ts
+      - packages/contracts/src/company.ts
+      - packages/db/src/company-registry.test.ts
+      - packages/db/src/company-registry.ts
+  - title: Pin the CRM inbox calendar test clock
+    body: >-
+      The CRM inbox test failed on December 8 because it expected that date to be serialized, but the calendar
+      intentionally omits the date when it matches today. Set the test clock to December 7 for that assertion and
+      restore it immediately afterward.
+
+
+      The original failure reproduces with CRM unchanged f...
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/346
+    repository: Myriad-Advisor-Solutions/myriadas-apps
+    state: merged
+    labels: []
+    additions: 8
+    deletions: 2
+    changedFiles: 1
+    author: myriadas-clees
+    createdAt: 2026-12-08T05:09:44Z
+    updatedAt: 2026-12-08T12:58:07Z
+    closedAt: 2026-12-08T12:58:07Z
+    mergedAt: 2026-12-08T12:58:07Z
+    workCommits:
+      - &a5
+        sha: ebb1c6a608d46596e40501bc6f83a4890826c03e
+        message: "test(crm): pin the notification calendar test clock"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/ebb1c6a608d46596e40501bc6f83a4890826c03e
+        authoredAt: 2026-12-08T05:09:24Z
+        additions: 8
+        deletions: 2
+        filesChanged: 1
+        files:
+          - crm/tests/ui/inbox.test.ts
+    workTimestamps:
+      - 2026-12-08T05:09:24Z
+    workAdditions: 8
+    workDeletions: 2
+    workFiles:
+      - crm/tests/ui/inbox.test.ts
+  - title: Isolate the Support journal Cosmos credential
+    body: >-
+      The staging Hub uses a shared Cosmos key. The Support journal needs a dedicated Strong-consistency Cosmos account.
+      Give Support its own server-side key setting and preserve Azure identity for deployments that leave it unset.
+      Other Hub apps continue using the existing shared client configuration.
+
+
+      ##...
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/345
+    repository: Myriad-Advisor-Solutions/myriadas-apps
+    state: merged
+    labels:
+      - documentation
+    additions: 8
+    deletions: 2
+    changedFiles: 3
+    author: myriadas-clees
+    createdAt: 2026-12-08T04:55:42Z
+    updatedAt: 2026-12-08T13:27:21Z
+    closedAt: 2026-12-08T13:27:21Z
+    mergedAt: 2026-12-08T13:27:21Z
+    workCommits:
+      - &a6
+        sha: dbd6d7372d891ba9f7a2a3262c668ec799eb32f9
+        message: Merge branch 'main' into clees/support-cosmos-credential
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/dbd6d7372d891ba9f7a2a3262c668ec799eb32f9
+        authoredAt: 2026-12-08T12:58:27Z
+        additions: 8
+        deletions: 2
+        filesChanged: 1
+        files:
+          - crm/tests/ui/inbox.test.ts
+    workTimestamps:
+      - 2026-12-08T12:58:27Z
+    workAdditions: 8
+    workDeletions: 2
+    workFiles:
+      - crm/tests/ui/inbox.test.ts
+prsInProgress:
+  - title: "feat(hub): refuse personal email domains on companies"
+    body: >-
+      ## Why
+
+
+      Company access is resolved from the signed-in user's email domain. Nothing stopped an admin from mapping a
+      personal or shared mailbox provider such as `gmail.com` to a company in Hub Admin. That would place every user of
+      that provider who has app access into the company's bucket.
+
+
+      ## What ch...
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/347
+    repository: Myriad-Advisor-Solutions/myriadas-apps
+    state: open
+    labels: *a1
+    additions: 83
+    deletions: 6
+    changedFiles: 8
+    author: myriadas-clees
+    createdAt: 2026-12-08T15:25:25Z
+    updatedAt: 2026-12-08T15:37:43Z
+    closedAt: null
+    mergedAt: null
+    workCommits: *a2
+    workTimestamps: *a3
+    workAdditions: 83
+    workDeletions: 6
+    workFiles: *a4
+  - title: "feat(desktop): add Myriad Support app"
+    body: >-
+      Adds Myriad Support, an Electron desktop app for guided IT troubleshooting and ticket review. The app uses local
+      Gemma inference and includes a browser pilot for testing the support workflow.
+
+
+      - Guides users through troubleshooting, collects consented device observations and accepts screenshots and ...
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/294
+    repository: Myriad-Advisor-Solutions/myriadas-apps
+    state: open
+    labels:
+      - documentation
+      - github-automation
+      - platform
+    additions: 31941
+    deletions: 1
+    changedFiles: 270
+    author: myriadas-clees
+    createdAt: 2026-11-24T19:53:15Z
+    updatedAt: 2026-12-08T20:43:21Z
+    closedAt: null
+    mergedAt: null
+    workCommits:
+      - &a7
+        sha: ff0aaa0316e8b528a107b0b6c7d75c5e069e8439
+        message: Fetch Keytar's Windows prebuild so Support's Windows sign-in broker loads with scripts disabled
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/ff0aaa0316e8b528a107b0b6c7d75c5e069e8439
+        authoredAt: 2026-12-08T14:26:20Z
+        additions: 123
+        deletions: 5
+        filesChanged: 7
+        files:
+          - .github/workflows/support-windows-release.yml
+          - support/ENTRA_SETUP.md
+          - support/README.md
+          - support/keytar-prebuild.test.ts
+          - support/package.json
+          - support/package.ts
+          - support/windows/keytar-prebuild.ts
+      - &a8
+        sha: fff8f470a049929fb35c325c0e8a3503e3745755
+        message: Stage and verify Keytar without changing host dependencies
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/fff8f470a049929fb35c325c0e8a3503e3745755
+        authoredAt: 2026-12-08T14:30:12Z
+        additions: 34
+        deletions: 43
+        filesChanged: 6
+        files:
+          - support/ENTRA_SETUP.md
+          - support/README.md
+          - support/keytar-prebuild.test.ts
+          - support/package.ts
+          - support/windows/keytar-prebuild.ts
+          - support/windows/test-installer.ps1
+      - &a9
+        sha: b91938ccf24ee18dac94c343d03f8c6d69ba6f4a
+        message: Sync Support pilot with main and retain staging API fixes
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/b91938ccf24ee18dac94c343d03f8c6d69ba6f4a
+        authoredAt: 2026-12-08T14:35:33Z
+        additions: 13971
+        deletions: 11861
+        filesChanged: 300
+      - &a11
+        sha: 7ff4e53d7c95b621c1182e56c5238b0222b4e83a
+        message: Fix Windows installer and taskbar shortcut icons
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/7ff4e53d7c95b621c1182e56c5238b0222b4e83a
+        authoredAt: 2026-12-08T20:36:39Z
+        additions: 28
+        deletions: 2
+        filesChanged: 4
+        files:
+          - support/main.ts
+          - support/package.json
+          - support/windows/installer.wxs
+          - support/windows/test-installer.ps1
+      - &a12
+        sha: b1fb0481feb9b3b019104ee9a07d5f82c03fc853
+        message: Verify the icon through Windows Installer ProductInfo
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/b1fb0481feb9b3b019104ee9a07d5f82c03fc853
+        authoredAt: 2026-12-08T20:43:10Z
+        additions: 5
+        deletions: 2
+        filesChanged: 1
+        files:
+          - support/windows/test-installer.ps1
+    workTimestamps:
+      - 2026-12-08T14:26:20Z
+      - 2026-12-08T14:30:12Z
+      - 2026-12-08T14:35:33Z
+      - 2026-12-08T20:36:39Z
+      - 2026-12-08T20:43:10Z
+    workAdditions: 14161
+    workDeletions: 11913
+    workFiles:
+      - .agents/skills/pr-delivery/SKILL.md
+      - .agents/skills/pr-format/SKILL.md
+      - .agents/skills/pr-review-preflight/SKILL.md
+      - .github/.betterleaksignore
+      - .github/actionlint.yaml
+      - .github/workflows/codeql.yml
+      - .github/workflows/promote-release.yml
+      - .github/workflows/staging.yml
+      - .github/workflows/support-windows-release.yml
+      - .github/workflows/verify.yml
+      - .gitignore
+      - AGENTS.md
+      - bun.lock
+      - compass/AGENTS.md
+      - compass/bunfig.toml
+      - compass/functions/bunfig.toml
+      - compass/functions/compliance-preload.ts
+      - compass/functions/host.json
+      - compass/functions/src/compass-audit.test.ts
+      - compass/functions/src/compass-chat-history.test.ts
+      - compass/functions/src/compass-claude-brief.ts
+      - compass/functions/src/compass-claude-files.ts
+      - compass/functions/src/compass-claude-integration.test.ts
+      - compass/functions/src/compass-copilot.ts
+      - compass/functions/src/compass-destruction-audit.test.ts
+      - compass/functions/src/compass-microsoft-deadline.test.ts
+      - compass/functions/src/compass-microsoft.test.ts
+      - compass/functions/src/compass-microsoft.ts
+      - compass/functions/src/compass-openai-integration.test.ts
+      - compass/functions/src/compass-stack-port.test.ts
+      - compass/functions/src/index.ts
+      - compass/functions/tsconfig.json
+      - compass/next-env.d.ts
+      - compass/next.config.ts
+      - compass/package.json
+      - compass/postcss.config.mjs
+      - compass/scripts/build-static.ts
+      - compass/src/app/ask.css
+      - compass/src/app/globals.css
+      - compass/src/app/icon.svg
+      - compass/src/app/pdf-editor.css
+      - compass/src/components/answer-markdown.test.tsx
+      - compass/src/components/answer-markdown.tsx
+      - compass/src/components/ask-compass-workspace.dom.test.tsx
+      - compass/src/components/ask-compass-workspace.tsx
+      - compass/src/components/ask/ask-chat-rail.dom.test.tsx
+      - compass/src/components/ask/ask-chat-rail.tsx
+      - compass/src/components/command-cards.dom.test.tsx
+      - compass/src/components/command-cards.tsx
+      - compass/src/components/command-palette.tsx
+      - compass/src/components/compass-dashboard-lifecycle.fixture.ts
+      - compass/src/components/compass-dashboard-lifecycle.test.ts
+      - compass/src/components/compass-fixture-app.tsx
+      - compass/src/components/compass-provider.tsx
+      - compass/src/components/compass-shell.tsx
+      - compass/src/components/compass-stability.fixture.tsx
+      - compass/src/components/open-outlook-dialog.tsx
+      - compass/src/components/pdf-draft-editor.test.tsx
+      - compass/src/components/pdf-draft-editor.tsx
+      - compass/src/components/pdf-editor-parts.tsx
+      - compass/src/components/settings-workspace.dom.test.tsx
+      - compass/src/components/settings-workspace.tsx
+      - compass/src/components/today/calendar-draft-dialog.dom.test.tsx
+      - compass/src/components/today/calendar-draft-dialog.tsx
+      - compass/src/components/ui/feedback.tsx
+      - compass/src/components/ui/layout.tsx
+      - compass/src/components/ui/search-field.tsx
+      - compass/src/components/ui/skeleton.tsx
+      - compass/src/components/ui/toggle-group.tsx
+      - compass/src/lib/at-commands.ts
+      - compass/src/lib/background-briefs.ts
+      - compass/src/lib/chat-history.ts
+      - compass/src/lib/command-cards.ts
+      - compass/src/lib/mail-priority.ts
+      - compass/src/lib/swa-session.ts
+      - compass/tsconfig.json
+      - crm/AGENTS.md
+      - crm/functions/host.json
+      - crm/functions/package.json
+      - crm/functions/scripts/build.ts
+      - crm/functions/tsconfig.json
+      - crm/next.config.ts
+      - crm/package.json
+      - crm/postcss.config.mjs
+      - crm/scripts/build-static.ts
+      - crm/src/app/globals.css
+      - crm/src/app/icon.svg
+      - crm/src/components/accounts.tsx
+      - crm/src/components/activity.tsx
+      - crm/src/components/checklist-action.tsx
+      - crm/src/components/contact-addresses.tsx
+      - crm/src/components/contact-methods.tsx
+      - crm/src/components/contact-views.css
+      - crm/src/components/contact-views.tsx
+      - crm/src/components/contact-workflows.tsx
+      - crm/src/components/csv-import-map.tsx
+      - crm/src/components/editors.tsx
+      - crm/src/components/global-search.tsx
+      - crm/src/components/list-page.tsx
+      - crm/src/components/motion.css
+      - crm/src/components/pickers.tsx
+      - crm/src/components/products-services.tsx
+      - crm/src/components/record-parts.tsx
+      - crm/src/components/representative-fields.css
+      - crm/src/components/representative-fields.tsx
+      - crm/src/components/task-assignee.tsx
+      - crm/src/components/task-board.tsx
+      - crm/src/components/task-drawer.css
+      - crm/src/components/task-drawer.tsx
+      - crm/src/components/task-extras.tsx
+      - crm/src/components/task-form.css
+      - crm/src/components/task-parts.tsx
+      - crm/src/components/task-templates.tsx
+      - crm/src/components/task-toolbar.css
+      - crm/src/components/task-toolbar.tsx
+      - crm/src/components/tasks.tsx
+      - crm/src/components/ui/copy-button.tsx
+      - crm/src/components/ui/inline-edit.tsx
+      - crm/src/components/ui/search-field.tsx
+      - crm/src/components/ui/select-field.tsx
+      - crm/src/components/ui/table-sort.tsx
+      - crm/src/components/workflow-editing.tsx
+      - crm/src/components/workflow-workspace.tsx
+      - crm/src/components/workflows.tsx
+      - crm/src/lib/contracts.ts
+      - crm/src/lib/features.ts
+      - crm/src/lib/lookup.ts
+      - crm/src/lib/records.ts
+      - crm/src/lib/task-subtypes.ts
+      - crm/src/lib/task-views.ts
+      - crm/tests/ui/inbox.test.ts
+      - crm/tsconfig.json
+      - docker/cosmos-init.ts
+      - docs/AGENTS.md
+      - docs/authorization-roles.md
+      - docs/azure-serverless-plan.md
+      - docs/deploy-asap.md
+      - docs/platform-cosmos-operations.md
+      - docs/repository-operations.md
+      - docs/staging-and-testing.md
+      - docs/transition/ui-patterns.md
+      - e2e/src/auth.ts
+      - e2e/tests/api.spec.ts
+      - e2e/tests/regression.spec.ts
+      - excelerate/AGENTS.md
+      - excelerate/functions/host.json
+      - excelerate/functions/package.json
+      - excelerate/functions/tsconfig.json
+      - excelerate/next-env.d.ts
+      - excelerate/next.config.ts
+      - excelerate/package.json
+      - excelerate/postcss.config.mjs
+      - excelerate/scripts/build-static.ts
+      - excelerate/src/app/globals.css
+      - excelerate/src/app/icon.svg
+      - excelerate/src/components/excelerate-client.queue.test.tsx
+      - excelerate/src/components/excelerate-client.tsx
+      - excelerate/src/lib/excelerate/processor.ts
+      - excelerate/src/lib/excelerate/zip.ts
+      - excelerate/tsconfig.json
+      - excelerate/vitest.config.ts
+      - hub/AGENTS.md
+      - hub/app/icon.svg
+      - hub/components/HubLauncher.test.tsx
+      - hub/components/HubLauncher.tsx
+      - hub/components/admin/AdminPage.tsx
+      - hub/components/admin/CompaniesPanel.test.tsx
+      - hub/components/admin/CompaniesPanel.tsx
+      - hub/components/admin/CompanyDrawer.test.tsx
+      - hub/components/admin/CompanyDrawer.tsx
+      - hub/components/admin/DomainChipsInput.tsx
+      - hub/components/admin/TransferComposer.test.tsx
+      - hub/components/admin/TransferComposer.tsx
+      - hub/components/admin/TransferDryRunReport.tsx
+      - hub/components/admin/TransferRunActions.test.tsx
+      - hub/components/admin/TransferRunView.tsx
+      - hub/components/admin/TransferRunsList.sort.test.tsx
+      - hub/components/admin/TransferRunsList.test.tsx
+      - hub/components/admin/TransferRunsList.tsx
+      - hub/functions/dist-entry.js
+      - hub/functions/host.json
+      - hub/functions/src/roles.test.ts
+      - hub/functions/src/roles.ts
+      - hub/functions/tsconfig.json
+      - hub/lib/admin-api.test.ts
+      - hub/lib/admin-api.ts
+      - hub/lib/compliance-api.ts
+      - hub/lib/local-dev.test.ts
+      - hub/lib/local-dev.ts
+      - hub/next-env.d.ts
+      - hub/next.config.ts
+      - hub/package.json
+      - hub/postcss.config.mjs
+      - hub/public/logo-m-color.png
+      - hub/tsconfig.json
+      - infra/AGENTS.md
+      - infra/azure/staging/README.md
+      - knip.json
+      - onboarding/AGENTS.md
+      - onboarding/README.md
+      - onboarding/apps/dashboard/next-env.d.ts
+      - onboarding/apps/dashboard/package.json
+      - package.json
+      - packages/AGENTS.md
+      - packages/auth/src/index.test.ts
+      - packages/auth/src/index.ts
+      - packages/brand/package.json
+      - packages/brand/src/controls.css
+      - packages/brand/src/page.css
+      - packages/brand/src/status-select.css
+      - packages/brand/src/styles.css
+      - packages/brand/src/table.css
+      - packages/build/functions-with-environment.ts
+      - packages/build/host.json
+      - packages/build/next-dev-origins.ts
+      - packages/build/next.ts
+      - packages/build/package.json
+      - packages/build/postcss.mjs
+      - packages/build/static-export.ts
+      - packages/build/tsconfig.functions.json
+      - packages/build/tsconfig.json
+      - packages/build/tsconfig.next.json
+      - packages/contracts/package.json
+      - packages/contracts/src/bucket-transfer.ts
+      - packages/contracts/src/proforma-model/pipeline-metrics.ts
+      - packages/contracts/src/pto.ts
+      - packages/db/package.json
+      - packages/db/src/bucket-transfer/index.ts
+      - packages/db/src/company-directory-source.test.ts
+      - packages/db/src/company-registry.ts
+      - packages/db/src/compliance-cosmos.test.ts
+      - packages/db/src/compliance-export-artifacts.ts
+      - packages/db/src/compliance.ts
+      - packages/db/src/seed.ts
+      - packages/db/src/start-date-reconciliation.ts
+      - packages/db/tsconfig.json
+      - packages/files/package.json
+      - packages/files/src/archive.ts
+      - packages/files/src/workbook.ts
+      - packages/files/tsconfig.json
+      - packages/sharepoint-mock/fixtures.ts
+      - packages/sharepoint-mock/src/documents.json
+      - packages/sharepoint-mock/src/index.ts
+      - packages/sharepoint-mock/tsconfig.json
+      - packages/ui/package.json
+      - packages/ui/src/browser/clipboard.test.ts
+      - packages/ui/src/browser/clipboard.ts
+      - packages/ui/src/browser/table-sort.test.ts
+      - packages/ui/src/browser/table-sort.ts
+      - packages/ui/src/browser/unsaved-guard.test.ts
+      - packages/ui/src/browser/unsaved-guard.ts
+      - packages/ui/src/browser/use-unsaved-changes.ts
+      - packages/ui/src/confirm-dialog.tsx
+      - packages/ui/src/copy-button.tsx
+      - packages/ui/src/index.ts
+      - packages/ui/src/inline-edit.tsx
+      - packages/ui/src/navigation/command-palette.test.ts
+      - packages/ui/src/navigation/command-palette.tsx
+      - packages/ui/src/navigation/index.ts
+      - packages/ui/src/page-kit.tsx
+      - packages/ui/src/search-field.tsx
+      - packages/ui/src/select-field.tsx
+      - packages/ui/src/select.tsx
+      - packages/ui/src/settings/settings-section.tsx
+      - packages/ui/src/skeleton-kit.tsx
+      - packages/ui/src/status-select.tsx
+      - packages/ui/src/table-sort.tsx
+      - packages/ui/src/unsaved-changes.tsx
+      - packages/ui/src/use-copy-state.ts
+      - platform/host.json
+      - platform/package.json
+      - platform/src/__tests__/runtime.test.ts
+      - platform/src/cosmos.ts
+      - platform/test-support.ts
+      - platform/tsconfig.json
+      - proforma/AGENTS.md
+      - proforma/functions/host.json
+      - proforma/functions/tsconfig.json
+      - proforma/next-env.d.ts
+      - proforma/next.config.ts
+      - proforma/package.json
+      - proforma/postcss.config.mjs
+      - proforma/scripts/build-static.ts
+      - proforma/src/app/globals.css
+      - proforma/src/app/icon.svg
+      - proforma/src/components/__tests__/archive-recruit-form.test.tsx
+      - proforma/src/components/__tests__/assumptions-tab.test.tsx
+      - proforma/src/components/__tests__/branded-date-field.test.tsx
+      - proforma/src/components/__tests__/branded-select.dom.test.tsx
+      - proforma/src/components/__tests__/branded-select.test.ts
+      - proforma/src/components/__tests__/custom-expense-fields.test.tsx
+      - proforma/src/components/__tests__/dataframe-table.test.tsx
+      - proforma/src/components/__tests__/delete-recruit-form.test.tsx
+      - proforma/src/components/__tests__/new-recruit-wizard.dom.test.tsx
+      - support/ENTRA_SETUP.md
+      - support/README.md
+      - support/keytar-prebuild.test.ts
+      - support/main.ts
+      - support/package.json
+      - support/package.ts
+      - support/windows/installer.wxs
+      - support/windows/keytar-prebuild.ts
+      - support/windows/test-installer.ps1
+issues: []
+events: []
+commitMessages:
+  - repo: Myriad-Advisor-Solutions/myriadas-apps
+    messages:
+      - "test(crm): pin the notification calendar test clock"
+      - "test(crm): pin the notification calendar test clock (#346)"
+      - Merge branch 'main' into clees/support-cosmos-credential
+      - "fix(support): isolate the staging Cosmos credential (#345)"
+      - Fetch Keytar's Windows prebuild so Support's Windows sign-in broker loads with scripts disabled
+      - Stage and verify Keytar without changing host dependencies
+      - Sync Support pilot with main and retain staging API fixes
+      - "feat(hub): refuse personal email domains on companies"
+      - Fix Windows installer and taskbar shortcut icons
+      - Verify the icon through Windows Installer ProductInfo
+    commits:
+      - *a5
+      - sha: 5cda7cf0bd04536807520d2206b91cf4f603e215
+        message: "test(crm): pin the notification calendar test clock (#346)"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/5cda7cf0bd04536807520d2206b91cf4f603e215
+        authoredAt: 2026-12-08T12:58:06Z
+        additions: 8
+        deletions: 2
+        filesChanged: 1
+        files:
+          - crm/tests/ui/inbox.test.ts
+      - *a6
+      - sha: b03e165cbc7e7ee603e6bb8e5c21df1b3726e0d9
+        message: "fix(support): isolate the staging Cosmos credential (#345)"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/b03e165cbc7e7ee603e6bb8e5c21df1b3726e0d9
+        authoredAt: 2026-12-08T13:27:20Z
+        additions: 24
+        deletions: 3
+        filesChanged: 3
+        files:
+          - docs/staging-and-testing.md
+          - support/functions/src/store.test.ts
+          - support/functions/src/store.ts
+      - *a7
+      - *a8
+      - *a9
+      - *a10
+      - *a11
+      - *a12
+releases:
+  - repo: Myriad-Advisor-Solutions/myriadas-apps
+    tag: staging-20261208T133129Z-b03e165
+    name: staging-20261208T133129Z-b03e165
+    body: |
+      Staging validation for [b03e165cbc7e7ee603e6bb8e5c21df1b3726e0d9](https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/b03e165cbc7e7ee603e6bb8e5c21df1b3726e0d9).
+
+      [Workflow run](https://github.com/Myriad-Advisor-Solutions/myriadas-apps/actions/runs/48071054752)
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/releases/tag/staging-20261208T133129Z-b03e165
+    publishedAt: 2026-12-08T13:39:33Z
+externalContributions: []
+codeReviews: []
+reviewComments: []
+aiReviews:
+  codex:
+    prsReviewed: 0
+    comments: 0
+    reviews: 0
+    fixed: 0
+  cursor:
+    prsReviewed: 0
+    comments: 0
+    reviews: 0
+    fixed: 0
+  prsReviewed: 0
+  comments: 0
+  reviews: 0
+  fixed: 0
+hoursInputs:
+  timestamps:
+    - 2026-12-08T05:09:24Z
+    - 2026-12-08T12:58:06Z
+    - 2026-12-08T12:58:27Z
+    - 2026-12-08T13:27:20Z
+    - 2026-12-08T14:26:20Z
+    - 2026-12-08T14:30:12Z
+    - 2026-12-08T14:35:33Z
+    - 2026-12-08T15:24:56Z
+    - 2026-12-08T20:36:39Z
+    - 2026-12-08T20:43:10Z
+    - 2026-12-08T15:25:25Z
+    - 2026-12-08T15:24:56Z
+    - 2026-12-08T05:09:44Z
+    - 2026-12-08T12:58:07Z
+    - 2026-12-08T05:09:24Z
+    - 2026-12-08T13:27:21Z
+    - 2026-12-08T12:58:27Z
+  volume:
+    pullRequests:
+      - additions: 83
+        deletions: 6
+        state: open
+        dailyWork: true
+        filesChanged: 8
+        testFilesChanged: 4
+        commitCount: 1
+      - additions: 8
+        deletions: 2
+        state: merged
+        dailyWork: true
+        filesChanged: 1
+        testFilesChanged: 1
+        commitCount: 1
+      - additions: 8
+        deletions: 2
+        state: merged
+        dailyWork: true
+        filesChanged: 1
+        testFilesChanged: 1
+        commitCount: 1
+      - additions: 14161
+        deletions: 11913
+        state: open
+        dailyWork: true
+        filesChanged: 303
+        testFilesChanged: 48
+        commitCount: 5
+    reviewCount: 0
+    reviewCommentCount: 0
+    commitCount: 2
+    commitAdditions: 32
+    commitDeletions: 5
+    commitStatsCount: 2
+    commitUnits:
+      - additions: 8
+        deletions: 2
+        commitCount: 1
+        hasStats: true
+        filesChanged: 1
+      - additions: 24
+        deletions: 3
+        commitCount: 1
+        hasStats: true
+        filesChanged: 3
+  options:
+    gapMinutes: 90
+    maxSessionHours: 6
+    minimumHours: 8
+hoursEstimate:
+  version: "2.3"
+  hours: 27.5
+  sessions: 3
+  sessionHours: 3.5
+  volumeHours: 39
+  compressedVolumeHours: 27.5
+  gapMinutes: 90
+  maxSessionHours: 6
+  note: "Estimated work delivered (manual engineering effort): a modeled estimate of the time one engineer would need to
+    deliver the same changes without AI assistance, based on PR scope, reviews, and commits. It is not actual hours
+    worked or measured time saved. Very busy days count with diminishing returns."
+stakeholderSummary: ""
