@@ -1,0 +1,102 @@
+title: Dec 9
+subtitle: pto, auth & db
+overview: ""
+summaries:
+  - type: repo-summary
+    heading: Projects worked on
+    body: Activity spanned Myriad-Advisor-Solutions/myriadas-apps and Myriad-Advisor-Solutions/ohcpwm-apps.
+    chips:
+      - label: Myriad-Advisor-Solutions/myriadas-apps
+        value: 15 PRs
+      - label: Myriad-Advisor-Solutions/ohcpwm-apps
+        value: 3 PRs
+  - type: commit-summary
+    heading: Commits and line changes
+    body: 59 commits with +12,141 / −8,439 lines.
+    chips:
+      - label: Commits
+        value: "59"
+        color: green
+      - label: Additions
+        value: +12,141
+        color: green
+      - label: Deletions
+        value: −8,439
+        color: red
+  - type: review-summary
+    heading: Reviews
+    body: 6 reviews with 6 comments.
+    chips:
+      - label: Reviews
+        value: "6"
+      - label: Comments
+        value: "6"
+  - type: review-summary
+    heading: AI code reviews
+    body: "Codex/Cursor reviews done today (from GitHub PR data): Codex: 7 reviews, 8 comments, 6 PRs."
+    chips:
+      - label: Codex
+        value: 7 reviews · 8 comments · 6 PRs
+  - type: activity-pattern
+    heading: Manual effort estimate
+    body: "Estimated work delivered (manual engineering effort): a modeled estimate of the time one engineer would need to
+      deliver the same changes without AI assistance, based on PR scope, reviews, and commits. It is not actual hours
+      worked or measured time saved. Very busy days count with diminishing returns."
+    chips:
+      - label: Manual effort estimate
+        value: ~10 engineer-days
+highlights:
+  - type: pr
+    title: "feat(northstar): let admins retry a stalled News edition without waiting for the next window"
+    repo: Myriad-Advisor-Solutions/ohcpwm-apps
+    meta: integrated · +42 −6
+    body: |-
+      Verifying a News writing fix meant waiting up to four hours for a stalled edition's next attempt window.
+
+      ## Change
+      - **`POST /api/northstar/news/edition` accepts `adminRetry: true`.** It reopens the 
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/273
+  - type: pr
+    title: "fix(northstar): give News writers enough output room to finish an article"
+    repo: Myriad-Advisor-Solutions/ohcpwm-apps
+    meta: integrated · +4 −2
+    body: >-
+      The production diagnostics added in #270 show the main cause of News write failures. For a Technology/AI station
+      on 2026-12-09, the first 18 attempts broke down as:
+
+
+      There were no timeouts, and the sl
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/272
+  - type: pr
+    title: "feat(northstar): hidden /northstar/admin page with News Retry writing"
+    repo: Myriad-Advisor-Solutions/ohcpwm-apps
+    meta: integrated · +257 −21
+    body: >-
+      Adds a hidden admin page at `/northstar/admin` with a **Retry writing** control for today's News edition. It calls
+      the admin retry API from #273.
+
+
+      - Nothing links to the page, and it doesn't appear in
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/274
+  - type: pr
+    title: "chore(tooling): enforce repository formatting"
+    repo: Myriad-Advisor-Solutions/myriadas-apps
+    meta: in progress · +189475 −55450
+    body: Still open at the end of the reporting window.
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/362
+  - type: pr
+    title: "test(auth): enforce suite company isolation contract"
+    repo: Myriad-Advisor-Solutions/myriadas-apps
+    meta: in progress · +1073 −647
+    body: Still open at the end of the reporting window.
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/361
+ticker:
+  - label: INTEGRATED
+    text: '@myriadas-clees completed "feat(northstar): let admins retry a stalled News edition without waiting for the next
+      window" in Myriad-Advisor-Solutions/ohcpwm-apps'
+  - label: INTEGRATED
+    text: '@myriadas-clees completed "fix(northstar): give News writers enough output room to finish an article" in
+      Myriad-Advisor-Solutions/ohcpwm-apps'
+  - label: INTEGRATED
+    text: '@myriadas-clees completed "feat(northstar): hidden /northstar/admin page with News Retry writing" in
+      Myriad-Advisor-Solutions/ohcpwm-apps'
