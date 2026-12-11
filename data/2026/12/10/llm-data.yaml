@@ -1,0 +1,137 @@
+title: Dec 10
+subtitle: compass, hub & pto
+overview: ""
+summaries:
+  - type: repo-summary
+    heading: Projects worked on
+    body: Activity spanned Myriad-Advisor-Solutions/myriadas-apps and Myriad-Advisor-Solutions/ohcpwm-apps.
+    chips:
+      - label: Myriad-Advisor-Solutions/myriadas-apps
+        value: 35 PRs
+      - label: Myriad-Advisor-Solutions/ohcpwm-apps
+        value: 5 PRs
+  - type: commit-summary
+    heading: Commits and line changes
+    body: 327 commits with +69,713 / −27,529 lines.
+    chips:
+      - label: Commits
+        value: "327"
+        color: green
+      - label: Additions
+        value: +69,713
+        color: green
+      - label: Deletions
+        value: −27,529
+        color: red
+  - type: review-summary
+    heading: Reviews
+    body: 73 reviews with 73 comments.
+    chips:
+      - label: Reviews
+        value: "73"
+      - label: Comments
+        value: "73"
+  - type: review-summary
+    heading: AI code reviews
+    body: "Codex/Cursor reviews done today (from GitHub PR data): Codex: 55 reviews, 75 comments, 22 PRs."
+    chips:
+      - label: Codex
+        value: 55 reviews · 75 comments · 22 PRs
+  - type: activity-pattern
+    heading: Manual effort estimate
+    body: "Estimated work delivered (manual engineering effort): a modeled estimate of the time one engineer would need to
+      deliver the same changes without AI assistance, based on PR scope, reviews, and commits. It is not actual hours
+      worked or measured time saved. Very busy days count with diminishing returns."
+    chips:
+      - label: Manual effort estimate
+        value: ~25 engineer-days
+highlights:
+  - type: pr
+    title: "chore(repo): untrack PLAN.md and fail on tracked plan files"
+    repo: Myriad-Advisor-Solutions/myriadas-apps
+    meta: integrated · +137 −813
+    body: >-
+      ## Why
+
+
+      `PLAN.md` files are meant for short, local plans and ideas, but two were tracked (`PLAN.md`,
+      `docs/transition/PLAN.md`) and `transition/README.md` linked to one of them.
+
+
+      ## What changed
+
+
+      - Re
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/408
+  - type: pr
+    title: "docs(agents): adopt shadcn/ui as the suite's UI authority"
+    repo: Myriad-Advisor-Solutions/myriadas-apps
+    meta: integrated · +110 −9
+    body: >+
+      ## Why
+
+
+      The repository's agent guidance still pointed at the retired custom design system (`GUI.md`, graphical skills).
+      With shadcn/ui as the UI system, instructions, skills and docs need one owner.
+
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/376
+  - type: pr
+    title: "fix(ui): show action failures as red toasts"
+    repo: Myriad-Advisor-Solutions/myriadas-apps
+    meta: integrated · +317 −134
+    body: >-
+      ## Why
+
+
+      Failed actions showed inline or technical error text, or nothing. People should see a plain-language red toast at
+      the bottom right when an action fails.
+
+
+      ## What changed
+
+
+      This is layer 7 of 8 
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/375
+  - type: pr
+    title: "feat(ui): require an icon on every shared button"
+    repo: Myriad-Advisor-Solutions/myriadas-apps
+    meta: integrated · +8 −4
+    body: >-
+      ## Why
+
+
+      Icons on actions were applied by convention and drifted. A mechanical check keeps new actions from shipping
+      without one.
+
+
+      ## What changed
+
+
+      This is layer 2 of 8 in the shadcn/ui stack, continui
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/371
+  - type: pr
+    title: "fix(apps): add icons to actions in CRM, Onboarding and Proforma"
+    repo: Myriad-Advisor-Solutions/myriadas-apps
+    meta: integrated · +0 −0
+    body: >-
+      ## Why
+
+
+      Every user-facing button and action carries a recognizable Lucide icon (see the UI system rules in `AGENTS.md`),
+      but the three record-keeping apps — CRM, Onboarding and Proforma — had many act
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/370
+ticker:
+  - label: INTEGRATED
+    text: '@myriadas-clees completed "chore(repo): untrack PLAN.md and fail on tracked plan files" in
+      Myriad-Advisor-Solutions/myriadas-apps'
+  - label: INTEGRATED
+    text: "@myriadas-clees completed \"docs(agents): adopt shadcn/ui as the suite's UI authority\" in
+      Myriad-Advisor-Solutions/myriadas-apps"
+  - label: INTEGRATED
+    text: '@myriadas-clees completed "fix(ui): show action failures as red toasts" in Myriad-Advisor-Solutions/myriadas-apps'
+  - label: INTEGRATED
+    text: '@myriadas-clees completed "feat(ui): require an icon on every shared button" in
+      Myriad-Advisor-Solutions/myriadas-apps'
+  - label: INTEGRATED
+    text: '@myriadas-clees completed "fix(apps): add icons to actions in CRM, Onboarding and Proforma" in
+      Myriad-Advisor-Solutions/myriadas-apps'
