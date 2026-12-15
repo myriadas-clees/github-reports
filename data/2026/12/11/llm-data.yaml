@@ -1,0 +1,108 @@
+title: Dec 11
+subtitle: compass, e2e & verify
+overview: ""
+summaries:
+  - type: repo-summary
+    heading: Projects worked on
+    body: Activity spanned Myriad-Advisor-Solutions/myriadas-apps.
+    chips:
+      - label: Myriad-Advisor-Solutions/myriadas-apps
+        value: 3 PRs
+  - type: commit-summary
+    heading: Commits and line changes
+    body: 31 commits with +870 / −132 lines.
+    chips:
+      - label: Commits
+        value: "31"
+        color: green
+      - label: Additions
+        value: "+870"
+        color: green
+      - label: Deletions
+        value: −132
+        color: red
+  - type: review-summary
+    heading: Reviews
+    body: 18 reviews with 18 comments.
+    chips:
+      - label: Reviews
+        value: "18"
+      - label: Comments
+        value: "18"
+  - type: review-summary
+    heading: AI code reviews
+    body: "Codex/Cursor reviews done today (from GitHub PR data): Codex: 20 reviews, 20 comments, 8 PRs."
+    chips:
+      - label: Codex
+        value: 20 reviews · 20 comments · 8 PRs
+  - type: activity-pattern
+    heading: Manual effort estimate
+    body: "Estimated work delivered (manual engineering effort): a modeled estimate of the time one engineer would need to
+      deliver the same changes without AI assistance, based on PR scope, reviews, and commits. It is not actual hours
+      worked or measured time saved. Very busy days count with diminishing returns."
+    chips:
+      - label: Manual effort estimate
+        value: ~5.5 engineer-days
+highlights:
+  - type: pr
+    title: "ci(triage): only triage issues opened from the bug or feature form"
+    repo: Myriad-Advisor-Solutions/myriadas-apps
+    meta: integrated · +26 −0
+    body: >-
+      ## Problem
+
+      `issue-triage.yml` ran on every opened or edited issue and failed (emailing the maintainer) whenever the issue
+      wasn't filed through the bug or feature form, because `triage-issue.ts` requir
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/420
+  - type: pr
+    title: "ci(verify): add shadow merge-verified check, cheap on lower stack layers"
+    repo: Myriad-Advisor-Solutions/myriadas-apps
+    meta: integrated · +655 −128
+    body: >-
+      ## Why
+
+
+      Since #417, only the top layer of a native stack runs CI. Lower layers report a skipped `verify` (example:
+      https://github.com/Myriad-Advisor-Solutions/myriadas-apps/actions/runs/48720222125), 
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/419
+  - type: pr
+    title: "ci: run pull request CI only on stack tops and PRs into main"
+    repo: Myriad-Advisor-Solutions/myriadas-apps
+    meta: integrated · +0 −0
+    body: >-
+      ## Why
+
+
+      GitHub evaluates every PR in a native stack as if it targets `main`, so each push to a stack re-ran full CI on
+      every layer. That multiplied Actions usage and exhausted the organization's budge
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/417
+  - type: pr
+    title: "ci(verify): add local CI runner for Actions outages"
+    repo: Myriad-Advisor-Solutions/myriadas-apps
+    meta: integrated · +0 −0
+    body: >-
+      ## Why
+
+
+      GitHub Actions in this organization cannot start jobs (billing block), so the required `verify` status never
+      reports and `main` cannot merge. The ruleset accepts any commit status with context
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/416
+  - type: pr
+    title: "perf(e2e): slim the local Hub image and time Bun setup"
+    repo: Myriad-Advisor-Solutions/myriadas-apps
+    meta: in progress · +189 −4
+    body: Still open at the end of the reporting window.
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/421
+ticker:
+  - label: INTEGRATED
+    text: '@myriadas-clees completed "ci(triage): only triage issues opened from the bug or feature form" in
+      Myriad-Advisor-Solutions/myriadas-apps'
+  - label: INTEGRATED
+    text: '@myriadas-clees completed "ci(verify): add shadow merge-verified check, cheap on lower stack layers" in
+      Myriad-Advisor-Solutions/myriadas-apps'
+  - label: INTEGRATED
+    text: '@myriadas-clees completed "ci: run pull request CI only on stack tops and PRs into main" in
+      Myriad-Advisor-Solutions/myriadas-apps'
+  - label: INTEGRATED
+    text: '@myriadas-clees completed "ci(verify): add local CI runner for Actions outages" in
+      Myriad-Advisor-Solutions/myriadas-apps'

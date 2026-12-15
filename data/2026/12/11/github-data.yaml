@@ -1,0 +1,1911 @@
+username: myriadas-clees
+avatarUrl: https://avatars.githubusercontent.com/u/293971366?v=4
+profile:
+  name: Carleton "CJ" Lees
+  bio: ""
+  company: null
+  location: null
+  followers: 0
+  following: 0
+  publicRepos: 1
+dateRange:
+  from: 2026-12-11
+  to: 2026-12-11
+stats:
+  totalCommits: 31
+  totalAdditions: 870
+  totalDeletions: 132
+  prsOpened: 3
+  prsMerged: 4
+  prsInProgress: 14
+  prsReviewed: 18
+  reviewComments: 18
+  issuesOpened: 0
+  issuesClosed: 0
+  estimatedHours: 42.3
+dailyCommits:
+  - date: 2026-12-11
+    count: 31
+repositories:
+  - name: Myriad-Advisor-Solutions/myriadas-apps
+    commits: 31
+    prsOpened: 3
+    prsMerged: 4
+    issuesOpened: 0
+    issuesClosed: 0
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps
+pullRequests:
+  - title: "ci(triage): only triage issues opened from the bug or feature form"
+    body: >-
+      ## Problem
+
+      `issue-triage.yml` ran on every opened or edited issue and failed (emailing the maintainer) whenever the issue
+      wasn't filed through the bug or feature form, because `triage-issue.ts` requires the form's `App` field.
+      Agent-filed tracking issues such as #418 failed on creation and again on ...
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/420
+    repository: Myriad-Advisor-Solutions/myriadas-apps
+    state: merged
+    labels:
+      - github-automation
+      - platform
+    additions: 26
+    deletions: 0
+    changedFiles: 2
+    author: myriadas-clees
+    createdAt: 2026-12-11T06:07:19Z
+    updatedAt: 2026-12-11T06:16:38Z
+    closedAt: 2026-12-11T06:16:38Z
+    mergedAt: 2026-12-11T06:16:38Z
+    workCommits:
+      - &a12
+        sha: a66233e5dd5f7da0ae592e065408e5fed3ae20eb
+        message: "ci(triage): only triage issues opened from the bug or feature form"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/a66233e5dd5f7da0ae592e065408e5fed3ae20eb
+        authoredAt: 2026-12-11T06:07:15Z
+        additions: 26
+        deletions: 0
+        filesChanged: 2
+        files:
+          - .github/workflows/issue-triage.yml
+          - scripts/tooling.test.ts
+    workTimestamps:
+      - 2026-12-11T06:07:15Z
+    workAdditions: 26
+    workDeletions: 0
+    workFiles:
+      - .github/workflows/issue-triage.yml
+      - scripts/tooling.test.ts
+  - title: "perf(e2e): slim the local Hub image and time Bun setup"
+    body: >-
+      ## Why
+
+
+      Verify and E2E drove about 83% of December's Actions increase. In a successful PR E2E job ([run
+      48650739786](https://github.com/Myriad-Advisor-Solutions/myriadas-apps/actions/runs/48650739786/job/149525410820))
+      the local Hub image took 123.7s to export and 72.5s to unpack (about 3.3 min), an...
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/421
+    repository: Myriad-Advisor-Solutions/myriadas-apps
+    state: open
+    labels: &a1
+      - documentation
+      - github-automation
+      - platform
+    additions: 189
+    deletions: 4
+    changedFiles: 6
+    author: myriadas-clees
+    createdAt: 2026-12-11T06:21:58Z
+    updatedAt: 2026-12-11T06:58:23Z
+    closedAt: null
+    mergedAt: null
+    workCommits: &a2
+      - &a19
+        sha: 93530eca900405cbf39c2717ec2e4b54c908675b
+        message: "perf(e2e): slim the local Hub image and time Bun setup"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/93530eca900405cbf39c2717ec2e4b54c908675b
+        authoredAt: 2026-12-11T06:21:18Z
+        additions: 132
+        deletions: 2
+        filesChanged: 5
+        files:
+          - .github/actions/setup-bun/action.yml
+          - docker/Dockerfile
+          - docker/README.md
+          - docs/repository-operations.md
+          - scripts/tooling.test.ts
+      - &a28
+        sha: 3a62c39d8d2182cf08d3a20d79228d867edb0a67
+        message: "perf(e2e): skip runner disk cleanup when enough space is free"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/3a62c39d8d2182cf08d3a20d79228d867edb0a67
+        authoredAt: 2026-12-11T06:50:33Z
+        additions: 57
+        deletions: 2
+        filesChanged: 3
+        files:
+          - .github/workflows/pr-e2e.yml
+          - docs/repository-operations.md
+          - scripts/tooling.test.ts
+    workTimestamps: &a3
+      - 2026-12-11T06:21:18Z
+      - 2026-12-11T06:50:33Z
+    workAdditions: 189
+    workDeletions: 4
+    workFiles: &a4
+      - .github/actions/setup-bun/action.yml
+      - .github/workflows/pr-e2e.yml
+      - docker/Dockerfile
+      - docker/README.md
+      - docs/repository-operations.md
+      - scripts/tooling.test.ts
+  - title: "ci(verify): add shadow merge-verified check, cheap on lower stack layers"
+    body: >-
+      ## Why
+
+
+      Since #417, only the top layer of a native stack runs CI. Lower layers report a skipped `verify` (example:
+      https://github.com/Myriad-Advisor-Solutions/myriadas-apps/actions/runs/48720222125), and the org ruleset counts
+      skipped as passing. So merging part of a stack can land a head nobody tes...
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/419
+    repository: Myriad-Advisor-Solutions/myriadas-apps
+    state: merged
+    labels:
+      - documentation
+      - github-automation
+      - platform
+    additions: 655
+    deletions: 128
+    changedFiles: 9
+    author: myriadas-clees
+    createdAt: 2026-12-11T05:46:34Z
+    updatedAt: 2026-12-11T06:48:41Z
+    closedAt: 2026-12-11T06:48:41Z
+    mergedAt: 2026-12-11T06:48:41Z
+    workCommits:
+      - &a11
+        sha: 892374615f320cf97f6dddd779deaab79b88c744
+        message: "ci(verify): report merge-verified cheaply on lower stack layers"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/892374615f320cf97f6dddd779deaab79b88c744
+        authoredAt: 2026-12-11T05:46:09Z
+        additions: 606
+        deletions: 120
+        filesChanged: 9
+        files:
+          - .github/workflows/pr-e2e.yml
+          - .github/workflows/verify.yml
+          - README.md
+          - docker/README.md
+          - docs/repository-operations.md
+          - docs/staging-and-testing.md
+          - scripts/affected-apps.ts
+          - scripts/merge-verified.ts
+          - scripts/tooling.test.ts
+      - &a16
+        sha: f20f1ed16f7a6ecc8b21b1bb885619a83b022dc1
+        message: "ci(verify): write merge-verified summary without single-quoted backticks"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/f20f1ed16f7a6ecc8b21b1bb885619a83b022dc1
+        authoredAt: 2026-12-11T06:14:36Z
+        additions: 4
+        deletions: 1
+        filesChanged: 1
+        files:
+          - .github/workflows/verify.yml
+      - &a18
+        sha: f0089d0f4282d24a13b4b723fd63343df4c64d47
+        message: "ci(verify): run every app's tests on a dispatched Verify"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/f0089d0f4282d24a13b4b723fd63343df4c64d47
+        authoredAt: 2026-12-11T06:19:23Z
+        additions: 14
+        deletions: 6
+        filesChanged: 3
+        files:
+          - .github/workflows/verify.yml
+          - docs/repository-operations.md
+          - scripts/tooling.test.ts
+      - &a20
+        sha: 0239d857571f4e321d146404ae5f830029f55e30
+        message: "ci(verify): let the merge-verified verdict read the pull request"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/0239d857571f4e321d146404ae5f830029f55e30
+        authoredAt: 2026-12-11T06:22:40Z
+        additions: 5
+        deletions: 1
+        filesChanged: 2
+        files:
+          - .github/workflows/verify.yml
+          - scripts/tooling.test.ts
+      - &a25
+        sha: 30016dca5e91d25a410b26bd39d9d971d98ff095
+        message: Merge remote-tracking branch 'origin/main' into HEAD
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/30016dca5e91d25a410b26bd39d9d971d98ff095
+        authoredAt: 2026-12-11T06:36:29Z
+        additions: 26
+        deletions: 0
+        filesChanged: 2
+        files:
+          - .github/workflows/issue-triage.yml
+          - scripts/tooling.test.ts
+    workTimestamps:
+      - 2026-12-11T05:46:09Z
+      - 2026-12-11T06:14:36Z
+      - 2026-12-11T06:19:23Z
+      - 2026-12-11T06:22:40Z
+      - 2026-12-11T06:36:29Z
+    workAdditions: 655
+    workDeletions: 128
+    workFiles:
+      - .github/workflows/issue-triage.yml
+      - .github/workflows/pr-e2e.yml
+      - .github/workflows/verify.yml
+      - README.md
+      - docker/README.md
+      - docs/repository-operations.md
+      - docs/staging-and-testing.md
+      - scripts/affected-apps.ts
+      - scripts/merge-verified.ts
+      - scripts/tooling.test.ts
+  - title: "ci: run pull request CI only on stack tops and PRs into main"
+    body: >-
+      ## Why
+
+
+      GitHub evaluates every PR in a native stack as if it targets `main`, so each push to a stack re-ran full CI on
+      every layer. That multiplied Actions usage and exhausted the organization's budget.
+
+
+      ## What changed
+
+
+      A `pull_request`-triggered job now runs only when the PR is not a draft and eit...
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/417
+    repository: Myriad-Advisor-Solutions/myriadas-apps
+    state: merged
+    labels: []
+    additions: 0
+    deletions: 0
+    changedFiles: 9
+    author: myriadas-clees
+    createdAt: 2026-12-11T03:45:41Z
+    updatedAt: 2026-12-11T05:07:49Z
+    closedAt: 2026-12-11T05:07:49Z
+    mergedAt: 2026-12-11T05:07:49Z
+    workCommits: []
+    workTimestamps: []
+    workAdditions: 0
+    workDeletions: 0
+    workFiles: []
+  - title: "ci(verify): add local CI runner for Actions outages"
+    body: >-
+      ## Why
+
+
+      GitHub Actions in this organization cannot start jobs (billing block), so the required `verify` status never
+      reports and `main` cannot merge. The ruleset accepts any commit status with context `verify`, so a local run of
+      the same checks can report honestly in the meantime.
+
+
+      ## What changed
+
+
+      ...
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/416
+    repository: Myriad-Advisor-Solutions/myriadas-apps
+    state: merged
+    labels:
+      - documentation
+      - platform
+    additions: 0
+    deletions: 0
+    changedFiles: 4
+    author: myriadas-clees
+    createdAt: 2026-12-11T00:03:47Z
+    updatedAt: 2026-12-11T05:15:06Z
+    closedAt: 2026-12-11T05:15:06Z
+    mergedAt: 2026-12-11T05:15:06Z
+    workCommits: []
+    workTimestamps: []
+    workAdditions: 0
+    workDeletions: 0
+    workFiles: []
+prsInProgress:
+  - title: "perf(e2e): slim the local Hub image and time Bun setup"
+    body: >-
+      ## Why
+
+
+      Verify and E2E drove about 83% of December's Actions increase. In a successful PR E2E job ([run
+      48650739786](https://github.com/Myriad-Advisor-Solutions/myriadas-apps/actions/runs/48650739786/job/149525410820))
+      the local Hub image took 123.7s to export and 72.5s to unpack (about 3.3 min), an...
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/421
+    repository: Myriad-Advisor-Solutions/myriadas-apps
+    state: open
+    labels: *a1
+    additions: 189
+    deletions: 4
+    changedFiles: 6
+    author: myriadas-clees
+    createdAt: 2026-12-11T06:21:58Z
+    updatedAt: 2026-12-11T06:58:23Z
+    closedAt: null
+    mergedAt: null
+    workCommits: *a2
+    workTimestamps: *a3
+    workAdditions: 189
+    workDeletions: 4
+    workFiles: *a4
+  - title: "feat(compass): generate Office files and add public web and Copilot consultations"
+    body: >-
+      ## Why
+
+
+      Supersedes #298. OpenAI users could ask for text but could not generate Office files, request an isolated public
+      search or approve Copilot lookups.
+
+
+      ## What changed
+
+
+      OpenAI can generate new Word, Excel and PowerPoint files, run public-only web searches, and propose read-only
+      Copilot consulta...
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/402
+    repository: Myriad-Advisor-Solutions/myriadas-apps
+    state: open
+    labels:
+      - documentation
+      - platform
+      - "app: compass"
+    additions: 1251
+    deletions: 347
+    changedFiles: 39
+    author: myriadas-clees
+    createdAt: 2026-12-10T14:06:47Z
+    updatedAt: 2026-12-11T06:58:07Z
+    closedAt: null
+    mergedAt: null
+    workCommits: []
+    workTimestamps: []
+    workAdditions: 0
+    workDeletions: 0
+    workFiles: []
+  - title: "feat(compass): show brief status and recovery actions in rows"
+    body: >-
+      ## Why
+
+
+      Supersedes #321. A disabled brief button left advisors guessing whether to wait, retry, reconnect or read a
+      partial result.
+
+
+      ## What changed
+
+
+      Today shows each brief’s status with a separate, right-aligned action when one is available. Retry, Settings,
+      Reconnect and Review have distinct icons...
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/400
+    repository: Myriad-Advisor-Solutions/myriadas-apps
+    state: open
+    labels:
+      - "app: compass"
+    additions: 98
+    deletions: 69
+    changedFiles: 7
+    author: myriadas-clees
+    createdAt: 2026-12-10T14:06:34Z
+    updatedAt: 2026-12-11T07:02:35Z
+    closedAt: null
+    mergedAt: null
+    workCommits: []
+    workTimestamps: []
+    workAdditions: 0
+    workDeletions: 0
+    workFiles: []
+  - title: "feat(compass): rank urgent email and undo changes"
+    body: >-
+      ## Why
+
+
+      Supersedes #327. Advisors needed a way to correct an urgent-mail ranking and reverse a mistaken correction.
+
+
+      ## What changed
+
+
+      An individual override wins over the bounded sender score. Ranking, reset and Undo apply to the current company,
+      user and Microsoft connection. The dashboard, widgets...
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/401
+    repository: Myriad-Advisor-Solutions/myriadas-apps
+    state: open
+    labels:
+      - platform
+      - "app: compass"
+    additions: 506
+    deletions: 46
+    changedFiles: 19
+    author: myriadas-clees
+    createdAt: 2026-12-10T14:06:40Z
+    updatedAt: 2026-12-11T06:58:10Z
+    closedAt: null
+    mergedAt: null
+    workCommits:
+      - &a5
+        sha: 883ae0736ad85394aa5b1b2ad2b41a601ac39ac0
+        message: "fix(compass): sync mail ranking across tabs and undo to the saved override"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/883ae0736ad85394aa5b1b2ad2b41a601ac39ac0
+        authoredAt: 2026-12-11T05:37:48Z
+        additions: 52
+        deletions: 4
+        filesChanged: 3
+        files:
+          - compass/src/components/compass-provider.tsx
+          - compass/src/lib/mail-ranking.test.ts
+          - compass/src/lib/mail-ranking.ts
+    workTimestamps:
+      - 2026-12-11T05:37:48Z
+    workAdditions: 52
+    workDeletions: 4
+    workFiles:
+      - compass/src/components/compass-provider.tsx
+      - compass/src/lib/mail-ranking.test.ts
+      - compass/src/lib/mail-ranking.ts
+  - title: "fix(compass): retry questions in place and clarify brief citations"
+    body: >-
+      ## Why
+
+
+      Supersedes #334. A failed answer could leave a second question or an extra answer on retry. Briefs and citations
+      also made the next action hard to find.
+
+
+      ## What changed
+
+
+      Retry reuses the visible question and its answer row, including answers saved under an older server turn ID.
+      Citations op...
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/399
+    repository: Myriad-Advisor-Solutions/myriadas-apps
+    state: open
+    labels:
+      - "app: compass"
+    additions: 369
+    deletions: 111
+    changedFiles: 23
+    author: myriadas-clees
+    createdAt: 2026-12-10T14:06:28Z
+    updatedAt: 2026-12-11T06:58:15Z
+    closedAt: null
+    mergedAt: null
+    workCommits: []
+    workTimestamps: []
+    workAdditions: 0
+    workDeletions: 0
+    workFiles: []
+  - title: "feat(compass): resize and reorder Today widgets"
+    body: |-
+      ## Why
+
+      Supersedes #342. Advisors need to resize Today widgets and arrange them without losing their saved dashboards.
+
+      ## What changed
+
+      - Migrated existing layout preferences to a twelve-column grid with constrained widget sizes.
+      - Added pointer and keyboard moves, resizing, and a shared size selec...
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/389
+    repository: Myriad-Advisor-Solutions/myriadas-apps
+    state: open
+    labels:
+      - "app: compass"
+    additions: 1136
+    deletions: 719
+    changedFiles: 9
+    author: myriadas-clees
+    createdAt: 2026-12-10T09:35:16Z
+    updatedAt: 2026-12-11T06:58:43Z
+    closedAt: null
+    mergedAt: null
+    workCommits: []
+    workTimestamps: []
+    workAdditions: 0
+    workDeletions: 0
+    workFiles: []
+  - title: "feat(compass): build and run reviewable advisor agents"
+    body: >-
+      ## Why
+
+
+      Supersedes #276. Advisors need to save reusable tasks, select the sources and model for each run, and review the
+      resulting drafts.
+
+
+      ## What changed
+
+
+      - Added templates, task and instruction editing, Skill import, provider and model selection, source and output
+      controls, recurring meeting sele...
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/392
+    repository: Myriad-Advisor-Solutions/myriadas-apps
+    state: open
+    labels:
+      - documentation
+      - "app: hub"
+      - platform
+      - "app: compass"
+    additions: 3008
+    deletions: 177
+    changedFiles: 42
+    author: myriadas-clees
+    createdAt: 2026-12-10T09:57:55Z
+    updatedAt: 2026-12-11T06:58:59Z
+    closedAt: null
+    mergedAt: null
+    workCommits:
+      - &a8
+        sha: 46f5082eada8c71494c01824101054409b30d772
+        message: "fix(compass): discard stale agent helper suggestions and place New agent in the page header"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/46f5082eada8c71494c01824101054409b30d772
+        authoredAt: 2026-12-11T05:40:26Z
+        additions: 56
+        deletions: 8
+        filesChanged: 2
+        files:
+          - compass/src/app/agents/page.dom.test.tsx
+          - compass/src/app/agents/page.tsx
+      - &a23
+        sha: 8fee000059e5f28569ec85ecc123704f623821b7
+        message: "fix(compass): arrange agent editor fields side by side on wide screens"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/8fee000059e5f28569ec85ecc123704f623821b7
+        authoredAt: 2026-12-11T06:32:46Z
+        additions: 17
+        deletions: 11
+        filesChanged: 1
+        files:
+          - compass/src/app/agents/page.tsx
+    workTimestamps:
+      - 2026-12-11T05:40:26Z
+      - 2026-12-11T06:32:46Z
+    workAdditions: 73
+    workDeletions: 19
+    workFiles:
+      - compass/src/app/agents/page.dom.test.tsx
+      - compass/src/app/agents/page.tsx
+  - title: "feat(compass): add local Ask and verify Microsoft account identity"
+    body: >-
+      ## Why
+
+
+      Supersedes #276. Local Ask needs an explicit model choice, and connecting Microsoft 365 must bind the
+      authenticated advisor to the selected Microsoft identity.
+
+
+      ## What changed
+
+
+      - Added an opt-in local model transport, an Ask selector, session-only local history, and bounded Microsoft
+      contex...
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/391
+    repository: Myriad-Advisor-Solutions/myriadas-apps
+    state: open
+    labels:
+      - documentation
+      - platform
+      - "app: compass"
+    additions: 1914
+    deletions: 62
+    changedFiles: 35
+    author: myriadas-clees
+    createdAt: 2026-12-10T09:53:14Z
+    updatedAt: 2026-12-11T06:59:06Z
+    closedAt: null
+    mergedAt: null
+    workCommits:
+      - &a7
+        sha: b7e0a8a42296b5beced26eb89890f582d096e3b9
+        message: "fix(auth): request identity scopes for Compass email matching and report missing email claims"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/b7e0a8a42296b5beced26eb89890f582d096e3b9
+        authoredAt: 2026-12-11T05:38:47Z
+        additions: 20
+        deletions: 4
+        filesChanged: 3
+        files:
+          - compass/src/components/compass-provider.tsx
+          - packages/auth/src/graph.guards.test.ts
+          - packages/auth/src/graph.ts
+      - &a14
+        sha: 2d192c213d0bd6e5f1720cb9b24a4def1168a646
+        message: "fix(compass): keep prior conversation in approved local consultation answers"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/2d192c213d0bd6e5f1720cb9b24a4def1168a646
+        authoredAt: 2026-12-11T06:12:56Z
+        additions: 22
+        deletions: 1
+        filesChanged: 2
+        files:
+          - compass/functions/src/compass-local-consultation.test.ts
+          - compass/functions/src/compass-local-consultation.ts
+      - &a30
+        sha: 52b8abd4828628ba8bcd44cf17c129296307dc59
+        message: "fix(compass): keep task progress in session memory for session-only local chats"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/52b8abd4828628ba8bcd44cf17c129296307dc59
+        authoredAt: 2026-12-11T06:52:05Z
+        additions: 54
+        deletions: 2
+        filesChanged: 2
+        files:
+          - compass/src/components/ask-compass-workspace.dom.test.tsx
+          - compass/src/components/ask-compass-workspace.tsx
+    workTimestamps:
+      - 2026-12-11T05:38:47Z
+      - 2026-12-11T06:12:56Z
+      - 2026-12-11T06:52:05Z
+    workAdditions: 96
+    workDeletions: 7
+    workFiles:
+      - compass/functions/src/compass-local-consultation.test.ts
+      - compass/functions/src/compass-local-consultation.ts
+      - compass/src/components/ask-compass-workspace.dom.test.tsx
+      - compass/src/components/ask-compass-workspace.tsx
+      - compass/src/components/compass-provider.tsx
+      - packages/auth/src/graph.guards.test.ts
+      - packages/auth/src/graph.ts
+  - title: "feat(compass): save and apply private advisor skills"
+    body: >-
+      ## Why
+
+
+      Supersedes #276. Advisors need reusable instructions they can select in Ask and save after reviewing a model
+      proposal.
+
+
+      ## What changed
+
+
+      - Added a private, company-scoped Skills library and server-side resolution of skill references in Ask.
+
+      - Added the Skills page, command picker entries, co...
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/390
+    repository: Myriad-Advisor-Solutions/myriadas-apps
+    state: open
+    labels:
+      - documentation
+      - platform
+      - "app: compass"
+    additions: 781
+    deletions: 31
+    changedFiles: 29
+    author: myriadas-clees
+    createdAt: 2026-12-10T09:37:15Z
+    updatedAt: 2026-12-11T06:57:59Z
+    closedAt: null
+    mergedAt: null
+    workCommits:
+      - &a22
+        sha: 1aa60656d340bff4d627d4ea9b4b91bc9785f166
+        message: "fix(compass): arrange skill editor fields side by side on wide screens"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/1aa60656d340bff4d627d4ea9b4b91bc9785f166
+        authoredAt: 2026-12-11T06:32:07Z
+        additions: 4
+        deletions: 4
+        filesChanged: 1
+        files:
+          - compass/src/app/skills/page.tsx
+      - &a26
+        sha: fe5c04aa0c1dabbe3341bf5281738fd9f98c3993
+        message: "fix(compass): keep composer sizing and mirror rules on the shared Textarea"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/fe5c04aa0c1dabbe3341bf5281738fd9f98c3993
+        authoredAt: 2026-12-11T06:42:54Z
+        additions: 45
+        deletions: 7
+        filesChanged: 2
+        files:
+          - compass/src/app/ask.css
+          - compass/src/components/ask/ask-composer.dom.test.tsx
+      - &a29
+        sha: f320ab9f2bd7e78c40eb9d76dbe462c1e4547439
+        message: "fix(compass): right-align the reviewed skill save action"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/f320ab9f2bd7e78c40eb9d76dbe462c1e4547439
+        authoredAt: 2026-12-11T06:50:34Z
+        additions: 1
+        deletions: 1
+        filesChanged: 1
+        files:
+          - compass/src/components/answer-markdown.tsx
+    workTimestamps:
+      - 2026-12-11T06:32:07Z
+      - 2026-12-11T06:42:54Z
+      - 2026-12-11T06:50:34Z
+    workAdditions: 50
+    workDeletions: 12
+    workFiles:
+      - compass/src/app/ask.css
+      - compass/src/app/skills/page.tsx
+      - compass/src/components/answer-markdown.tsx
+      - compass/src/components/ask/ask-composer.dom.test.tsx
+  - title: "feat(compass): render visuals in command cards and PDF exports"
+    body: >-
+      ## Why
+
+
+      Supersedes #301. Meeting, calendar, task and document outputs need to present the same grounded figures as the
+      visual answer, including after an advisor edits a draft.
+
+
+      ## What changed
+
+
+      - Applied the renderer to meeting agendas and follow-ups, calendar conflicts and coverage, To Do workloads...
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/381
+    repository: Myriad-Advisor-Solutions/myriadas-apps
+    state: open
+    labels:
+      - documentation
+      - "app: compass"
+    additions: 4394
+    deletions: 1374
+    changedFiles: 59
+    author: myriadas-clees
+    createdAt: 2026-12-10T08:48:59Z
+    updatedAt: 2026-12-11T07:11:28Z
+    closedAt: null
+    mergedAt: null
+    workCommits: []
+    workTimestamps: []
+    workAdditions: 0
+    workDeletions: 0
+    workFiles: []
+  - title: "feat(compass): restore advisor workflows and manual prospect agents"
+    body: >-
+      ## Why
+
+
+      Supersedes #257. Compass advisors need a company-scoped pipeline, household meeting preparation, and a way to run
+      prospect follow-up checks manually.
+
+
+      ## What changed
+
+
+      - Added Clients, Prospects, Opportunities, Meetings, and Agents workflows on the Vite app. The four new pages are
+      registered...
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/388
+    repository: Myriad-Advisor-Solutions/myriadas-apps
+    state: open
+    labels:
+      - documentation
+      - platform
+      - "app: transition"
+      - "app: compass"
+    additions: 1515
+    deletions: 43
+    changedFiles: 60
+    author: myriadas-clees
+    createdAt: 2026-12-10T09:28:50Z
+    updatedAt: 2026-12-11T06:58:24Z
+    closedAt: null
+    mergedAt: null
+    workCommits:
+      - &a6
+        sha: db7d1910d9de0d2c1d64d4fb887563ab9894b852
+        message: "fix(compass): place Add prospect in the page header actions"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/db7d1910d9de0d2c1d64d4fb887563ab9894b852
+        authoredAt: 2026-12-11T05:38:07Z
+        additions: 4
+        deletions: 3
+        filesChanged: 1
+        files:
+          - compass/src/app/prospects/page.tsx
+      - &a13
+        sha: d7586ec205dc0bebffb83a33b9f06ebdb2c18805
+        message: "fix(compass): embed a Unicode font for non-Latin PDF form text"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/d7586ec205dc0bebffb83a33b9f06ebdb2c18805
+        authoredAt: 2026-12-11T06:11:54Z
+        additions: 66
+        deletions: 3
+        filesChanged: 4
+        files:
+          - bun.lock
+          - compass/package.json
+          - compass/src/lib/household-form.test.ts
+          - compass/src/lib/household-form.ts
+      - &a21
+        sha: c575ded847397f0cd0d5393a10b82e1e1ffee8bf
+        message: "fix(compass): arrange prospect and agent editor fields side by side on wide screens"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/c575ded847397f0cd0d5393a10b82e1e1ffee8bf
+        authoredAt: 2026-12-11T06:31:51Z
+        additions: 12
+        deletions: 10
+        filesChanged: 2
+        files:
+          - compass/src/app/agents/page.tsx
+          - compass/src/app/prospects/page.tsx
+      - &a27
+        sha: 9a512a6976254882182598b619abe1534d7e91d2
+        message: "fix(compass): right-align household export actions with the primary last"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/9a512a6976254882182598b619abe1534d7e91d2
+        authoredAt: 2026-12-11T06:50:26Z
+        additions: 8
+        deletions: 4
+        filesChanged: 1
+        files:
+          - compass/src/components/client-intelligence-workspace.tsx
+    workTimestamps:
+      - 2026-12-11T05:38:07Z
+      - 2026-12-11T06:11:54Z
+      - 2026-12-11T06:31:51Z
+      - 2026-12-11T06:50:26Z
+    workAdditions: 90
+    workDeletions: 20
+    workFiles:
+      - bun.lock
+      - compass/package.json
+      - compass/src/app/agents/page.tsx
+      - compass/src/app/prospects/page.tsx
+      - compass/src/components/client-intelligence-workspace.tsx
+      - compass/src/lib/household-form.test.ts
+      - compass/src/lib/household-form.ts
+  - title: "feat(compass): gate visual commands and retry incomplete charts"
+    body: >-
+      ## Why
+
+
+      Supersedes #286. Advisors need a way to request a chart from their evidence and retry it when the answer omits a
+      renderable visual.
+
+
+      ## What changed
+
+
+      - Added the gated Visual command to the current composer and token icon map. Explicit requests and detected intent
+      share the existing command ...
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/379
+    repository: Myriad-Advisor-Solutions/myriadas-apps
+    state: open
+    labels:
+      - documentation
+      - "app: hub"
+      - platform
+      - "app: transition"
+      - "app: compass"
+    additions: 413
+    deletions: 73
+    changedFiles: 21
+    author: myriadas-clees
+    createdAt: 2026-12-10T08:48:31Z
+    updatedAt: 2026-12-11T06:58:25Z
+    closedAt: null
+    mergedAt: null
+    workCommits:
+      - &a9
+        sha: 4ea72648b1d27149e35ce2d852b407554c73ad82
+        message: "fix(compass): keep @visual off the local model, which cannot settle visual outputs"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/4ea72648b1d27149e35ce2d852b407554c73ad82
+        authoredAt: 2026-12-11T05:42:11Z
+        additions: 36
+        deletions: 7
+        filesChanged: 6
+        files:
+          - compass/functions/src/compass-local-model.test.ts
+          - compass/functions/src/compass-microsoft.ts
+          - compass/src/components/ask-compass-workspace.tsx
+          - compass/src/components/ask/ask-composer.tsx
+          - compass/src/lib/at-commands.test.ts
+          - compass/src/lib/at-commands.ts
+      - &a15
+        sha: 570c943e6cd35fc4b068391e4ced1886065578f9
+        message: "fix(compass): keep auto-detected @visual off the local model"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/570c943e6cd35fc4b068391e4ced1886065578f9
+        authoredAt: 2026-12-11T06:14:19Z
+        additions: 39
+        deletions: 20
+        filesChanged: 6
+        files:
+          - compass/src/components/ask-compass-workspace.test.tsx
+          - compass/src/components/ask-compass-workspace.tsx
+          - compass/src/components/ask/ask-composer.tsx
+          - compass/src/components/compass-provider.tsx
+          - compass/src/lib/at-commands.test.ts
+          - compass/src/lib/at-commands.ts
+    workTimestamps:
+      - 2026-12-11T05:42:11Z
+      - 2026-12-11T06:14:19Z
+    workAdditions: 75
+    workDeletions: 27
+    workFiles:
+      - compass/functions/src/compass-local-model.test.ts
+      - compass/functions/src/compass-microsoft.ts
+      - compass/src/components/ask-compass-workspace.test.tsx
+      - compass/src/components/ask-compass-workspace.tsx
+      - compass/src/components/ask/ask-composer.tsx
+      - compass/src/components/compass-provider.tsx
+      - compass/src/lib/at-commands.test.ts
+      - compass/src/lib/at-commands.ts
+  - title: "feat(compass): add interactive charts and bounded what-if inputs"
+    body: >-
+      ## Why
+
+
+      Supersedes #288. Advisors need to inspect chart values, compare changes over time, and try bounded assumptions
+      while keeping their source figures visible.
+
+
+      ## What changed
+
+
+      - Added area, waterfall, combo and KPI sparkline displays to the existing OpenUI renderer. Shared shadcn buttons,
+      input...
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/380
+    repository: Myriad-Advisor-Solutions/myriadas-apps
+    state: open
+    labels:
+      - documentation
+      - "app: compass"
+    additions: 3101
+    deletions: 347
+    changedFiles: 36
+    author: myriadas-clees
+    createdAt: 2026-12-10T08:48:57Z
+    updatedAt: 2026-12-11T06:58:20Z
+    closedAt: null
+    mergedAt: null
+    workCommits:
+      - &a10
+        sha: 6754b80203a7d9daed86ec421a66b3cbe16c542b
+        message: "fix(compass): keep a chart drag's value scale fixed from pointer-down"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/6754b80203a7d9daed86ec421a66b3cbe16c542b
+        authoredAt: 2026-12-11T05:42:53Z
+        additions: 25
+        deletions: 3
+        filesChanged: 2
+        files:
+          - compass/src/components/answer-interactive.test.tsx
+          - compass/src/components/answer-plot-interaction.tsx
+      - &a17
+        sha: 35a33d9f21c87229d4b526d2345ed8b04bb0b1af
+        message: "fix(compass): bound every expression result, including context values"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/35a33d9f21c87229d4b526d2345ed8b04bb0b1af
+        authoredAt: 2026-12-11T06:14:59Z
+        additions: 24
+        deletions: 9
+        filesChanged: 2
+        files:
+          - compass/src/lib/answer-openui-interactive.test.ts
+          - compass/src/lib/answer-openui-interactive.ts
+      - &a24
+        sha: 88ee014a176377ce74e48274c619dbfd23847e32
+        message: "fix(compass): clear nested chart what-if state when a Visual's inputs reset"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/88ee014a176377ce74e48274c619dbfd23847e32
+        authoredAt: 2026-12-11T06:33:38Z
+        additions: 45
+        deletions: 2
+        filesChanged: 3
+        files:
+          - compass/src/components/answer-chart.tsx
+          - compass/src/components/answer-interactive.test.tsx
+          - compass/src/components/answer-interactive.tsx
+    workTimestamps:
+      - 2026-12-11T05:42:53Z
+      - 2026-12-11T06:14:59Z
+      - 2026-12-11T06:33:38Z
+    workAdditions: 94
+    workDeletions: 14
+    workFiles:
+      - compass/src/components/answer-chart.tsx
+      - compass/src/components/answer-interactive.test.tsx
+      - compass/src/components/answer-interactive.tsx
+      - compass/src/components/answer-plot-interaction.tsx
+      - compass/src/lib/answer-openui-interactive.test.ts
+      - compass/src/lib/answer-openui-interactive.ts
+  - title: "feat(desktop): add Myriad Support app"
+    body: >-
+      Adds Myriad Support, an Electron desktop app for guided IT troubleshooting and ticket review. The app uses local
+      Gemma inference and includes a browser pilot for testing the support workflow.
+
+
+      - Guides users through troubleshooting, collects consented device observations and accepts screenshots and ...
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/294
+    repository: Myriad-Advisor-Solutions/myriadas-apps
+    state: merged
+    labels:
+      - documentation
+      - github-automation
+      - platform
+    additions: 36596
+    deletions: 15
+    changedFiles: 308
+    author: myriadas-clees
+    createdAt: 2026-11-24T19:53:15Z
+    updatedAt: 2026-12-15T00:01:46Z
+    closedAt: 2026-12-15T00:01:46Z
+    mergedAt: 2026-12-15T00:01:46Z
+    workCommits:
+      - &a31
+        sha: 666ab566cdebb9e3810e903f8b9bb5d401885e7f
+        message: "docs(support): add a changelog and the pilot release cycle [skip ci]"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/666ab566cdebb9e3810e903f8b9bb5d401885e7f
+        authoredAt: 2026-12-11T15:00:06Z
+        additions: 89
+        deletions: 0
+        filesChanged: 3
+        files:
+          - support/CHANGELOG.md
+          - support/README.md
+          - support/changelog.test.ts
+    workTimestamps:
+      - 2026-12-11T15:00:06Z
+    workAdditions: 89
+    workDeletions: 0
+    workFiles:
+      - support/CHANGELOG.md
+      - support/README.md
+      - support/changelog.test.ts
+issues: []
+events: []
+commitMessages:
+  - repo: Myriad-Advisor-Solutions/myriadas-apps
+    messages:
+      - "ci: run pull request CI only on stack tops and PRs into main (#417)"
+      - "ci(verify): add local CI runner for Actions outages (#416)"
+      - "fix(compass): sync mail ranking across tabs and undo to the saved override"
+      - "fix(compass): place Add prospect in the page header actions"
+      - "fix(auth): request identity scopes for Compass email matching and report missing email claims"
+      - "fix(compass): discard stale agent helper suggestions and place New agent in the page header"
+      - "fix(compass): keep @visual off the local model, which cannot settle visual outputs"
+      - "fix(compass): keep a chart drag's value scale fixed from pointer-down"
+      - "ci(verify): report merge-verified cheaply on lower stack layers"
+      - "ci(triage): only triage issues opened from the bug or feature form"
+      - "fix(compass): embed a Unicode font for non-Latin PDF form text"
+      - "fix(compass): keep prior conversation in approved local consultation answers"
+      - "fix(compass): keep auto-detected @visual off the local model"
+      - "ci(verify): write merge-verified summary without single-quoted backticks"
+      - "fix(compass): bound every expression result, including context values"
+      - "ci(triage): only triage issues opened from the bug or feature form (#420)"
+      - "ci(verify): run every app's tests on a dispatched Verify"
+      - "perf(e2e): slim the local Hub image and time Bun setup"
+      - "ci(verify): let the merge-verified verdict read the pull request"
+      - "fix(compass): arrange prospect and agent editor fields side by side on wide screens"
+      - "fix(compass): arrange skill editor fields side by side on wide screens"
+      - "fix(compass): arrange agent editor fields side by side on wide screens"
+      - "fix(compass): clear nested chart what-if state when a Visual's inputs reset"
+      - Merge remote-tracking branch 'origin/main' into HEAD
+      - "fix(compass): keep composer sizing and mirror rules on the shared Textarea"
+      - "ci(verify): add shadow merge-verified check, cheap on lower stack layers (#419)"
+      - "fix(compass): right-align household export actions with the primary last"
+      - "perf(e2e): skip runner disk cleanup when enough space is free"
+      - "fix(compass): right-align the reviewed skill save action"
+      - "fix(compass): keep task progress in session memory for session-only local chats"
+      - "docs(support): add a changelog and the pilot release cycle [skip ci]"
+    commits:
+      - sha: 63f04db4745bade6a689a2eed4d61588ed83e1e6
+        message: "ci: run pull request CI only on stack tops and PRs into main (#417)"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/63f04db4745bade6a689a2eed4d61588ed83e1e6
+        authoredAt: 2026-12-11T05:07:49Z
+        additions: 175
+        deletions: 14
+        filesChanged: 9
+        files:
+          - .github/workflows/codeql.yml
+          - .github/workflows/formal-models.yml
+          - .github/workflows/mutation.yml
+          - .github/workflows/platform-functions.yml
+          - .github/workflows/pr-e2e.yml
+          - .github/workflows/ui-upstream.yml
+          - .github/workflows/verify.yml
+          - docs/repository-operations.md
+          - scripts/tooling.test.ts
+      - sha: c61b0c2c3a6216832de1f5cce0d3ec519e325e8d
+        message: "ci(verify): add local CI runner for Actions outages (#416)"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/c61b0c2c3a6216832de1f5cce0d3ec519e325e8d
+        authoredAt: 2026-12-11T05:15:05Z
+        additions: 860
+        deletions: 1
+        filesChanged: 4
+        files:
+          - docs/repository-operations.md
+          - package.json
+          - scripts/ci-local.test.ts
+          - scripts/ci-local.ts
+      - *a5
+      - *a6
+      - *a7
+      - *a8
+      - *a9
+      - *a10
+      - *a11
+      - *a12
+      - *a13
+      - *a14
+      - *a15
+      - *a16
+      - *a17
+      - sha: efae3b42f68b1a29cd829aa9a1ea38cb80bb55aa
+        message: "ci(triage): only triage issues opened from the bug or feature form (#420)"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/efae3b42f68b1a29cd829aa9a1ea38cb80bb55aa
+        authoredAt: 2026-12-11T06:16:37Z
+        additions: 26
+        deletions: 0
+        filesChanged: 2
+        files:
+          - .github/workflows/issue-triage.yml
+          - scripts/tooling.test.ts
+      - *a18
+      - *a19
+      - *a20
+      - *a21
+      - *a22
+      - *a23
+      - *a24
+      - *a25
+      - *a26
+      - sha: 5025cc15af68f156885fc90a603f0ebaf48c6dd7
+        message: "ci(verify): add shadow merge-verified check, cheap on lower stack layers (#419)"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/5025cc15af68f156885fc90a603f0ebaf48c6dd7
+        authoredAt: 2026-12-11T06:48:40Z
+        additions: 622
+        deletions: 121
+        filesChanged: 9
+        files:
+          - .github/workflows/pr-e2e.yml
+          - .github/workflows/verify.yml
+          - README.md
+          - docker/README.md
+          - docs/repository-operations.md
+          - docs/staging-and-testing.md
+          - scripts/affected-apps.ts
+          - scripts/merge-verified.ts
+          - scripts/tooling.test.ts
+      - *a27
+      - *a28
+      - *a29
+      - *a30
+      - *a31
+releases:
+  - repo: Myriad-Advisor-Solutions/myriadas-apps
+    tag: staging-20261211T234423Z-5025cc1
+    name: staging-20261211T234423Z-5025cc1
+    body: |
+      Staging validation for [5025cc15af68f156885fc90a603f0ebaf48c6dd7](https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/5025cc15af68f156885fc90a603f0ebaf48c6dd7).
+
+      [Workflow run](https://github.com/Myriad-Advisor-Solutions/myriadas-apps/actions/runs/48900308428)
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/releases/tag/staging-20261211T234423Z-5025cc1
+    publishedAt: 2026-12-11T23:52:40Z
+  - repo: Myriad-Advisor-Solutions/myriadas-apps
+    tag: support-pilot-2026.12.5
+    name: Myriad Support 2026.12.5 (pilot, unsigned)
+    body: >-
+      This Windows pilot installer is unsigned. Windows SmartScreen will warn when it is opened.
+
+
+      Helpdesk sign-in is unavailable in this build because the `SUPPORT_CLIENT_ID`, `SUPPORT_API_SCOPE`, and
+      `SUPPORT_API_URL` repository variables are unset. Tickets stay on the computer.
+
+
+      ### What changed
+
+
+      - Double-clicking the MSI now shows a short, branded setup wizard: welcome, progress, and a finish page with
+      **Open Myriad Support** ticked. The setup window and taskbar show the Support icon.
+
+      - Support is...
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/releases/tag/support-pilot-2026.12.5
+    publishedAt: 2026-12-11T14:48:16Z
+  - repo: Myriad-Advisor-Solutions/myriadas-apps
+    tag: support-pilot-2026.12.3
+    name: Myriad Support 2026.12.3 (test build, no installer)
+    body: >-
+      No installer is attached. This was a VM test build, and its installer was not kept. Install a newer version.
+
+
+      ### What changed
+
+
+      - Updating no longer asks anyone to close Support or restart the PC. Setup closes Support for every signed-in user
+      (saving their chat), installs the update at once, and reopens Support for each person who had it open.
+
+      - Cleans up stale pending-restart entries left by earlier installs of the same folder.
+
+
+      Full history: [support/CHANGELOG.md](https://github.com/Myriad-Adv...
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/releases/tag/support-pilot-2026.12.3
+    publishedAt: 2026-12-11T15:00:36Z
+  - repo: Myriad-Advisor-Solutions/myriadas-apps
+    tag: support-pilot-2026.12.2
+    name: Myriad Support 2026.12.2 (test build, no installer)
+    body: >-
+      No installer is attached. This was a VM test build, and its installer was not kept. Install a newer version.
+
+
+      ### What changed
+
+
+      - Upgrades are guarded: installing over an older release replaces it in place, and installing an older version
+      over a newer one is blocked.
+
+      - The running app's version now shows quietly at the bottom of Settings.
+
+      - While Support is busy getting ready, checking or reconnecting, its progress note now appears in its own message
+      bubble instead of beside the typing dots.
+
+
+      Fu...
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/releases/tag/support-pilot-2026.12.2
+    publishedAt: 2026-12-11T15:00:35Z
+  - repo: Myriad-Advisor-Solutions/myriadas-apps
+    tag: support-pilot-2026.12.1
+    name: Myriad Support 2026.12.1 (test build, no installer)
+    body: >-
+      No installer is attached. This was a VM test build, and its installer was not kept. Install a newer version.
+
+
+      ### What changed
+
+
+      - Versions move to the calendar scheme (`2026.12.1`). Each release gets its own installer identity, so newer MSIs
+      upgrade older ones in place.
+
+      - Asking Support to write an email to the help desk (for example "help me email the help desk") now opens the
+      editable email draft, instead of starting a ticket or a plain reply.
+
+
+      Full history: [support/CHANGELOG.md](https://gith...
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/releases/tag/support-pilot-2026.12.1
+    publishedAt: 2026-12-11T15:00:34Z
+  - repo: Myriad-Advisor-Solutions/myriadas-apps
+    tag: support-pilot-0.1.2
+    name: Myriad Support 0.1.2 (test build, no installer)
+    body: |
+      No installer is attached. This was a VM test build, and its installer was not kept. Install a newer version.
+
+      ### What changed
+
+      - Email pilot polish: Support can draft an email to the IT help desk for you to review and edit before sending, with an Outlook icon on the action.
+      - Version bumped so this MSI upgrades the earlier pilot in place.
+
+      Full history: [support/CHANGELOG.md](https://github.com/Myriad-Advisor-Solutions/myriadas-apps/blob/feat/myriad-support-app/support/CHANGELOG.md)
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/releases/tag/support-pilot-0.1.2
+    publishedAt: 2026-12-11T15:00:33Z
+  - repo: Myriad-Advisor-Solutions/myriadas-apps
+    tag: support-pilot-0.1.1
+    name: Myriad Support 0.1.1 (pilot, unsigned)
+    body: >-
+      This Windows pilot installer is unsigned. Windows SmartScreen will warn when it is opened.
+
+
+      Helpdesk sign-in is unavailable in this build because the `SUPPORT_CLIENT_ID`, `SUPPORT_API_SCOPE`, and
+      `SUPPORT_API_URL` repository variables are unset. Tickets stay on the computer.
+
+
+      ### What changed
+
+
+      - The installer, Start menu entry and taskbar shortcut now show the Myriad Support icon.
+
+      - Windows groups the running app and its pinned shortcut under one taskbar icon.
+
+
+      Full history: [support/CHANGELOG.m...
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/releases/tag/support-pilot-0.1.1
+    publishedAt: 2026-12-11T15:00:32Z
+  - repo: Myriad-Advisor-Solutions/myriadas-apps
+    tag: support-pilot-0.1.0
+    name: Myriad Support 0.1.0 (pilot, unsigned)
+    body: >-
+      This Windows pilot installer is unsigned. Windows SmartScreen will warn when it is opened.
+
+
+      Helpdesk sign-in is unavailable in this build because the `SUPPORT_CLIENT_ID`, `SUPPORT_API_SCOPE`, and
+      `SUPPORT_API_URL` repository variables are unset. Tickets stay on the computer.
+
+
+      ### What changed
+
+
+      First pilot build of the desktop app, for Windows:
+
+
+      - A private IT support assistant that runs on the device: the assistant model is downloaded once and answers
+      locally, with replies checked before they ar...
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/releases/tag/support-pilot-0.1.0
+    publishedAt: 2026-12-11T15:00:23Z
+externalContributions: []
+codeReviews:
+  - repository: Myriad-Advisor-Solutions/myriadas-apps
+    prNumber: 419
+    prTitle: "ci(verify): add shadow merge-verified check, cheap on lower stack layers"
+    prUrl: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/419
+    state: commented
+    submittedAt: 2026-12-11T06:19:31Z
+    body: null
+  - repository: Myriad-Advisor-Solutions/myriadas-apps
+    prNumber: 419
+    prTitle: "ci(verify): add shadow merge-verified check, cheap on lower stack layers"
+    prUrl: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/419
+    state: commented
+    submittedAt: 2026-12-11T06:22:48Z
+    body: null
+  - repository: Myriad-Advisor-Solutions/myriadas-apps
+    prNumber: 419
+    prTitle: "ci(verify): add shadow merge-verified check, cheap on lower stack layers"
+    prUrl: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/419
+    state: commented
+    submittedAt: 2026-12-11T06:26:20Z
+    body: null
+  - repository: Myriad-Advisor-Solutions/myriadas-apps
+    prNumber: 401
+    prTitle: "feat(compass): rank urgent email and undo changes"
+    prUrl: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/401
+    state: commented
+    submittedAt: 2026-12-11T06:02:51Z
+    body: null
+  - repository: Myriad-Advisor-Solutions/myriadas-apps
+    prNumber: 392
+    prTitle: "feat(compass): build and run reviewable advisor agents"
+    prUrl: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/392
+    state: commented
+    submittedAt: 2026-12-11T06:02:59Z
+    body: null
+  - repository: Myriad-Advisor-Solutions/myriadas-apps
+    prNumber: 391
+    prTitle: "feat(compass): add local Ask and verify Microsoft account identity"
+    prUrl: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/391
+    state: commented
+    submittedAt: 2026-12-11T06:02:57Z
+    body: null
+  - repository: Myriad-Advisor-Solutions/myriadas-apps
+    prNumber: 391
+    prTitle: "feat(compass): add local Ask and verify Microsoft account identity"
+    prUrl: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/391
+    state: commented
+    submittedAt: 2026-12-11T06:28:19Z
+    body: null
+  - repository: Myriad-Advisor-Solutions/myriadas-apps
+    prNumber: 391
+    prTitle: "feat(compass): add local Ask and verify Microsoft account identity"
+    prUrl: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/391
+    state: commented
+    submittedAt: 2026-12-11T06:56:08Z
+    body: null
+  - repository: Myriad-Advisor-Solutions/myriadas-apps
+    prNumber: 390
+    prTitle: "feat(compass): save and apply private advisor skills"
+    prUrl: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/390
+    state: commented
+    submittedAt: 2026-12-11T06:56:05Z
+    body: null
+  - repository: Myriad-Advisor-Solutions/myriadas-apps
+    prNumber: 388
+    prTitle: "feat(compass): restore advisor workflows and manual prospect agents"
+    prUrl: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/388
+    state: commented
+    submittedAt: 2026-12-11T06:02:54Z
+    body: null
+  - repository: Myriad-Advisor-Solutions/myriadas-apps
+    prNumber: 388
+    prTitle: "feat(compass): restore advisor workflows and manual prospect agents"
+    prUrl: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/388
+    state: commented
+    submittedAt: 2026-12-11T06:28:17Z
+    body: null
+  - repository: Myriad-Advisor-Solutions/myriadas-apps
+    prNumber: 388
+    prTitle: "feat(compass): restore advisor workflows and manual prospect agents"
+    prUrl: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/388
+    state: commented
+    submittedAt: 2026-12-11T06:38:07Z
+    body: null
+  - repository: Myriad-Advisor-Solutions/myriadas-apps
+    prNumber: 388
+    prTitle: "feat(compass): restore advisor workflows and manual prospect agents"
+    prUrl: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/388
+    state: commented
+    submittedAt: 2026-12-11T06:56:07Z
+    body: null
+  - repository: Myriad-Advisor-Solutions/myriadas-apps
+    prNumber: 380
+    prTitle: "feat(compass): add interactive charts and bounded what-if inputs"
+    prUrl: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/380
+    state: commented
+    submittedAt: 2026-12-11T06:03:05Z
+    body: null
+  - repository: Myriad-Advisor-Solutions/myriadas-apps
+    prNumber: 380
+    prTitle: "feat(compass): add interactive charts and bounded what-if inputs"
+    prUrl: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/380
+    state: commented
+    submittedAt: 2026-12-11T06:28:22Z
+    body: null
+  - repository: Myriad-Advisor-Solutions/myriadas-apps
+    prNumber: 380
+    prTitle: "feat(compass): add interactive charts and bounded what-if inputs"
+    prUrl: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/380
+    state: commented
+    submittedAt: 2026-12-11T06:38:08Z
+    body: null
+  - repository: Myriad-Advisor-Solutions/myriadas-apps
+    prNumber: 379
+    prTitle: "feat(compass): gate visual commands and retry incomplete charts"
+    prUrl: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/379
+    state: commented
+    submittedAt: 2026-12-11T06:03:02Z
+    body: null
+  - repository: Myriad-Advisor-Solutions/myriadas-apps
+    prNumber: 379
+    prTitle: "feat(compass): gate visual commands and retry incomplete charts"
+    prUrl: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/379
+    state: commented
+    submittedAt: 2026-12-11T06:28:21Z
+    body: null
+reviewComments:
+  - repository: Myriad-Advisor-Solutions/myriadas-apps
+    prNumber: 419
+    prUrl: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/419
+    prTitle: "ci(verify): add shadow merge-verified check, cheap on lower stack layers"
+    prLabels:
+      - documentation
+      - github-automation
+      - platform
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/419#discussion_r4883982593
+    body: Fixed in f0089d0f4. A dispatch now computes impact from an unavailable diff, as main did before this PR, so it
+      selects every app, every suite and E2E. The `base` output keeps the live default-branch tip for the verdict. A
+      regression test in `scripts/tooling.test.ts` checks the arguments passed to af...
+    path: .github/workflows/verify.yml
+    createdAt: 2026-12-11T06:19:31Z
+  - repository: Myriad-Advisor-Solutions/myriadas-apps
+    prNumber: 419
+    prUrl: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/419
+    prTitle: "ci(verify): add shadow merge-verified check, cheap on lower stack layers"
+    prLabels:
+      - documentation
+      - github-automation
+      - platform
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/419#discussion_r4884006976
+    body: "Fixed in 0239d8575. `merge-verified` now has `pull-requests: read` alongside `contents: read` (still read-only,
+      so it works for Dependabot). The Dependabot test now asserts the permission and the `pulls/{n}` read, and it fails
+      without the permission."
+    path: .github/workflows/verify.yml
+    createdAt: 2026-12-11T06:22:48Z
+  - repository: Myriad-Advisor-Solutions/myriadas-apps
+    prNumber: 419
+    prUrl: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/419
+    prTitle: "ci(verify): add shadow merge-verified check, cheap on lower stack layers"
+    prLabels:
+      - documentation
+      - github-automation
+      - platform
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/419#discussion_r4884036284
+    body: "No longer applies: the rework (892374615) removed result reuse entirely, so there is no gate left. `Audit
+      dependencies` (`bun audit --audit-level=critical`) runs in `supplemental` on every full verification run,
+      unconditionally."
+    path: .github/workflows/verify.yml
+    createdAt: 2026-12-11T06:26:20Z
+  - repository: Myriad-Advisor-Solutions/myriadas-apps
+    prNumber: 401
+    prUrl: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/401
+    prTitle: "feat(compass): rank urgent email and undo changes"
+    prLabels:
+      - platform
+      - "app: compass"
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/401#discussion_r4883851194
+    body: Fixed in df5e03bf3. The provider now listens for `storage` events on its own scoped ranking key (and a cleared
+      store) and rereads the saved rankings, so a second tab's dashboard, widgets and Ask snapshot follow the first tab.
+      Undo now captures the previous override from the latest persisted rankings...
+    path: compass/src/components/compass-provider.tsx
+    createdAt: 2026-12-11T06:02:51Z
+  - repository: Myriad-Advisor-Solutions/myriadas-apps
+    prNumber: 392
+    prUrl: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/392
+    prTitle: "feat(compass): build and run reviewable advisor agents"
+    prLabels:
+      - documentation
+      - "app: hub"
+      - platform
+      - "app: compass"
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/392#discussion_r4883852057
+    body: "Fixed in 10db275cb. The editor now has a revision that changes whenever it opens, switches or closes (Edit, New
+      agent, template change, Cancel, save). Helper requests record the revision they started in and discard their
+      result if it has changed: proofread suggestions are not published into another ..."
+    path: compass/src/app/agents/page.tsx
+    createdAt: 2026-12-11T06:02:59Z
+  - repository: Myriad-Advisor-Solutions/myriadas-apps
+    prNumber: 391
+    prUrl: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/391
+    prTitle: "feat(compass): add local Ask and verify Microsoft account identity"
+    prLabels:
+      - documentation
+      - platform
+      - "app: compass"
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/391#discussion_r4883851792
+    body: Fixed in dd9c98b0f. `start()` now requests `profile` and `email` for Compass connections (Hub requests are
+      unchanged), so `preferred_username` and `email` are available to the fallback. When the SWA principal has no
+      stable account ids and the ID token carries neither address, the callback now redire...
+    path: packages/auth/src/graph.ts
+    createdAt: 2026-12-11T06:02:56Z
+  - repository: Myriad-Advisor-Solutions/myriadas-apps
+    prNumber: 391
+    prUrl: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/391
+    prTitle: "feat(compass): add local Ask and verify Microsoft account identity"
+    prLabels:
+      - documentation
+      - platform
+      - "app: compass"
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/391#discussion_r4884051038
+    body: "Fixed in d380c569b. The approved synthesis now sends the saved final user message again: the advisor's question
+      as its own message, and everything before it (the bounded prior conversation) as a separate reference-data message
+      marked as never instructions, with `@copilot` mentions stripped. Test: a ..."
+    path: compass/functions/src/compass-local-consultation.ts
+    createdAt: 2026-12-11T06:28:19Z
+  - repository: Myriad-Advisor-Solutions/myriadas-apps
+    prNumber: 391
+    prUrl: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/391
+    prTitle: "feat(compass): add local Ask and verify Microsoft account identity"
+    prLabels:
+      - documentation
+      - platform
+      - "app: compass"
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/391#discussion_r4884261095
+    body: "Fixed in 52b8abd48: in a session-only local chat there is no storage owner, so task progress is now kept in
+      session memory with the chat (never persisted) and the card is ready immediately, so tasks can be added.
+      Regression test: 'a session-only local chat can add tasks and keeps their progress in m..."
+    path: compass/src/components/compass-routes.tsx
+    createdAt: 2026-12-11T06:56:08Z
+  - repository: Myriad-Advisor-Solutions/myriadas-apps
+    prNumber: 390
+    prUrl: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/390
+    prTitle: "feat(compass): save and apply private advisor skills"
+    prLabels:
+      - documentation
+      - platform
+      - "app: compass"
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/390#discussion_r4884260738
+    body: 'Fixed in fe5c04aa0: the composer CSS now targets the shared Textarea (`[data-slot="textarea"]`) instead of
+      `.input-field`, and `ask-composer.dom.test.tsx` guards the sizing and mirror rules.'
+    path: compass/src/components/ask/ask-composer.tsx
+    createdAt: 2026-12-11T06:56:05Z
+  - repository: Myriad-Advisor-Solutions/myriadas-apps
+    prNumber: 388
+    prUrl: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/388
+    prTitle: "feat(compass): restore advisor workflows and manual prospect agents"
+    prLabels:
+      - documentation
+      - platform
+      - "app: transition"
+      - "app: compass"
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/388#discussion_r4883851546
+    body: "Fixed in 46a3d0350 for Add prospect: Reload and Add prospect now sit in the shared `PageHeader` actions slot
+      (right-aligned, primary last). New agent lives on the Agents page, which this PR does not contain, so it moved
+      into the same `PageHeader` actions slot in the #392 layer (10db275cb). This is a..."
+    path: compass/src/app/prospects/page.tsx
+    createdAt: 2026-12-11T06:02:54Z
+  - repository: Myriad-Advisor-Solutions/myriadas-apps
+    prNumber: 388
+    prUrl: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/388
+    prTitle: "feat(compass): restore advisor workflows and manual prospect agents"
+    prLabels:
+      - documentation
+      - platform
+      - "app: transition"
+      - "app: compass"
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/388#discussion_r4884050843
+    body: Fixed in df1ce36d5. When a changed text field holds characters Helvetica/WinAnsi cannot encode,
+      `fillHouseholdForm` now embeds the bundled Noto Sans CJK Regular (already in `public/pdf-fonts`) as a subset and
+      regenerates only those fields' appearances with it, so `李明` saves and reads back. The font ...
+    path: compass/src/lib/household-form.ts
+    createdAt: 2026-12-11T06:28:17Z
+  - repository: Myriad-Advisor-Solutions/myriadas-apps
+    prNumber: 388
+    prUrl: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/388
+    prTitle: "feat(compass): restore advisor workflows and manual prospect agents"
+    prLabels:
+      - documentation
+      - platform
+      - "app: transition"
+      - "app: compass"
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/388#discussion_r4884124776
+    body: Fixed in df73c0f60. The prospect and agent editors now use a two-column grid from the `sm` breakpoint (Name/Owner,
+      Stage/Due date, Next action full width; agent Name full width with Schedule, Time and Day in one row) and keep the
+      original single-column order on narrow screens. The footer spans the f...
+    path: compass/src/app/prospects/page.tsx
+    createdAt: 2026-12-11T06:38:06Z
+  - repository: Myriad-Advisor-Solutions/myriadas-apps
+    prNumber: 388
+    prUrl: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/388
+    prTitle: "feat(compass): restore advisor workflows and manual prospect agents"
+    prLabels:
+      - documentation
+      - platform
+      - "app: transition"
+      - "app: compass"
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/388#discussion_r4884260900
+    body: "Fixed in 9a512a697: the Summary downloads, Review deck exports and filled-PDF download now sit in a right-aligned
+      footer with the primary action last, stacking full width with the primary first on narrow screens (same pattern as
+      the prospect, agent and skills editors). The reviewed-skill save form i..."
+    path: compass/src/components/client-intelligence-workspace.tsx
+    createdAt: 2026-12-11T06:56:07Z
+  - repository: Myriad-Advisor-Solutions/myriadas-apps
+    prNumber: 380
+    prUrl: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/380
+    prTitle: "feat(compass): add interactive charts and bounded what-if inputs"
+    prLabels:
+      - documentation
+      - "app: compass"
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/380#discussion_r4883852731
+    body: "Fixed in 311606696. The coordinate-to-value mapping is captured at pointer-down and used for every move of that
+      drag, so a tried value that changes the axis no longer changes how later pointer positions map. Test:
+      `answer-interactive.test.tsx` drags a vertical bar of [100, 0] to mid-height and repea..."
+    path: compass/src/components/answer-plot-interaction.tsx
+    createdAt: 2026-12-11T06:03:05Z
+  - repository: Myriad-Advisor-Solutions/myriadas-apps
+    prNumber: 380
+    prUrl: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/380
+    prTitle: "feat(compass): add interactive charts and bounded what-if inputs"
+    prLabels:
+      - documentation
+      - "app: compass"
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/380#discussion_r4884051490
+    body: Fixed in ea2067216. The bound now wraps the evaluator itself, so every node result (literals, context values such
+      as `prev` and `value`, operators, and every function) passes the same 1e12 check; no branch can escape it
+      individually, and `prev`, `prev + 0` and `prev - prev + 1` now agree. The per-op...
+    path: compass/src/lib/answer-openui-interactive.ts
+    createdAt: 2026-12-11T06:28:22Z
+  - repository: Myriad-Advisor-Solutions/myriadas-apps
+    prNumber: 380
+    prUrl: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/380
+    prTitle: "feat(compass): add interactive charts and bounded what-if inputs"
+    prLabels:
+      - documentation
+      - "app: compass"
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/380#discussion_r4884124924
+    body: Fixed in 9cbb4f310. A Scope now counts its resets, and a nested chart clears its dragged overrides and selection
+      (and its own inputs) when the enclosing scope resets. Reset in the Visual's inputs banner now clears nested
+      charts, and Reset on one nested chart's banner clears its sibling charts too. T...
+    path: compass/src/components/answer-visual.tsx
+    createdAt: 2026-12-11T06:38:08Z
+  - repository: Myriad-Advisor-Solutions/myriadas-apps
+    prNumber: 379
+    prUrl: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/379
+    prTitle: "feat(compass): gate visual commands and retry incomplete charts"
+    prLabels:
+      - documentation
+      - "app: hub"
+      - platform
+      - "app: transition"
+      - "app: compass"
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/379#discussion_r4883852373
+    body: Fixed in 91ee4c712 by keeping @visual off the local model, the simpler option (local has no saved-turn retry path
+      to settle against). The picker no longer lists @visual when Local is selected, the composer blocks a request that
+      uses it with a clear message and sends nothing, and the Ask API rejects ...
+    path: compass/src/lib/at-commands.ts
+    createdAt: 2026-12-11T06:03:02Z
+  - repository: Myriad-Advisor-Solutions/myriadas-apps
+    prNumber: 379
+    prUrl: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/379
+    prTitle: "feat(compass): gate visual commands and retry incomplete charts"
+    prLabels:
+      - documentation
+      - "app: hub"
+      - platform
+      - "app: transition"
+      - "app: compass"
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/379#discussion_r4884051297
+    body: Fixed in c89964a9a. `detectAutoCommandMatch`, `detectAutoCommand` and `detectAutoCommandAmbiguity` take a `local`
+      flag that suppresses the Local-unavailable command (`@visual`). The composer, the edit-and-resend path
+      (`validatedEditRequest`, plus its spellcheck check) and the request expansion for l...
+    path: compass/src/lib/at-commands.ts
+    createdAt: 2026-12-11T06:28:21Z
+aiReviews:
+  codex:
+    prsReviewed: 8
+    comments: 20
+    reviews: 20
+    fixed: 17
+  cursor:
+    prsReviewed: 0
+    comments: 0
+    reviews: 0
+    fixed: 0
+  prsReviewed: 8
+  comments: 20
+  reviews: 20
+  fixed: 17
+hoursInputs:
+  timestamps:
+    - 2026-12-11T05:07:49Z
+    - 2026-12-11T05:15:05Z
+    - 2026-12-11T05:37:48Z
+    - 2026-12-11T05:38:07Z
+    - 2026-12-11T05:38:47Z
+    - 2026-12-11T05:40:26Z
+    - 2026-12-11T05:42:11Z
+    - 2026-12-11T05:42:53Z
+    - 2026-12-11T05:46:09Z
+    - 2026-12-11T06:07:15Z
+    - 2026-12-11T06:11:54Z
+    - 2026-12-11T06:12:56Z
+    - 2026-12-11T06:14:19Z
+    - 2026-12-11T06:14:36Z
+    - 2026-12-11T06:14:59Z
+    - 2026-12-11T06:16:37Z
+    - 2026-12-11T06:19:23Z
+    - 2026-12-11T06:21:18Z
+    - 2026-12-11T06:22:40Z
+    - 2026-12-11T06:31:51Z
+    - 2026-12-11T06:32:07Z
+    - 2026-12-11T06:32:46Z
+    - 2026-12-11T06:33:38Z
+    - 2026-12-11T06:36:29Z
+    - 2026-12-11T06:42:54Z
+    - 2026-12-11T06:48:40Z
+    - 2026-12-11T06:50:26Z
+    - 2026-12-11T06:50:33Z
+    - 2026-12-11T06:50:34Z
+    - 2026-12-11T06:52:05Z
+    - 2026-12-11T15:00:06Z
+    - 2026-12-11T06:07:19Z
+    - 2026-12-11T06:16:38Z
+    - 2026-12-11T06:07:15Z
+    - 2026-12-11T06:21:58Z
+    - 2026-12-11T06:21:18Z
+    - 2026-12-11T06:50:33Z
+    - 2026-12-11T05:46:34Z
+    - 2026-12-11T06:48:41Z
+    - 2026-12-11T05:46:09Z
+    - 2026-12-11T06:14:36Z
+    - 2026-12-11T06:19:23Z
+    - 2026-12-11T06:22:40Z
+    - 2026-12-11T06:36:29Z
+    - 2026-12-11T05:07:49Z
+    - 2026-12-11T05:15:06Z
+    - 2026-12-11T06:19:31Z
+    - 2026-12-11T06:22:48Z
+    - 2026-12-11T06:26:20Z
+    - 2026-12-11T06:02:51Z
+    - 2026-12-11T06:02:59Z
+    - 2026-12-11T06:02:57Z
+    - 2026-12-11T06:28:19Z
+    - 2026-12-11T06:56:08Z
+    - 2026-12-11T06:56:05Z
+    - 2026-12-11T06:02:54Z
+    - 2026-12-11T06:28:17Z
+    - 2026-12-11T06:38:07Z
+    - 2026-12-11T06:56:07Z
+    - 2026-12-11T06:03:05Z
+    - 2026-12-11T06:28:22Z
+    - 2026-12-11T06:38:08Z
+    - 2026-12-11T06:03:02Z
+    - 2026-12-11T06:28:21Z
+    - 2026-12-11T06:19:31Z
+    - 2026-12-11T06:22:48Z
+    - 2026-12-11T06:26:20Z
+    - 2026-12-11T06:02:51Z
+    - 2026-12-11T06:02:59Z
+    - 2026-12-11T06:02:56Z
+    - 2026-12-11T06:28:19Z
+    - 2026-12-11T06:56:08Z
+    - 2026-12-11T06:56:05Z
+    - 2026-12-11T06:02:54Z
+    - 2026-12-11T06:28:17Z
+    - 2026-12-11T06:38:06Z
+    - 2026-12-11T06:56:07Z
+    - 2026-12-11T06:03:05Z
+    - 2026-12-11T06:28:22Z
+    - 2026-12-11T06:38:08Z
+    - 2026-12-11T06:03:02Z
+    - 2026-12-11T06:28:21Z
+  volume:
+    pullRequests:
+      - additions: 26
+        deletions: 0
+        state: merged
+        dailyWork: true
+        filesChanged: 2
+        testFilesChanged: 1
+        commitCount: 1
+      - additions: 189
+        deletions: 4
+        state: open
+        dailyWork: true
+        filesChanged: 6
+        testFilesChanged: 1
+        commitCount: 2
+      - additions: 52
+        deletions: 4
+        state: open
+        dailyWork: true
+        filesChanged: 3
+        testFilesChanged: 1
+        commitCount: 1
+      - additions: 655
+        deletions: 128
+        state: merged
+        dailyWork: true
+        filesChanged: 10
+        testFilesChanged: 1
+        commitCount: 5
+      - additions: 73
+        deletions: 19
+        state: open
+        dailyWork: true
+        filesChanged: 2
+        testFilesChanged: 1
+        commitCount: 2
+      - additions: 96
+        deletions: 7
+        state: open
+        dailyWork: true
+        filesChanged: 7
+        testFilesChanged: 3
+        commitCount: 3
+      - additions: 50
+        deletions: 12
+        state: open
+        dailyWork: true
+        filesChanged: 4
+        testFilesChanged: 1
+        commitCount: 3
+      - additions: 90
+        deletions: 20
+        state: open
+        dailyWork: true
+        filesChanged: 7
+        testFilesChanged: 1
+        commitCount: 4
+      - additions: 75
+        deletions: 27
+        state: open
+        dailyWork: true
+        filesChanged: 8
+        testFilesChanged: 3
+        commitCount: 2
+      - additions: 94
+        deletions: 14
+        state: open
+        dailyWork: true
+        filesChanged: 6
+        testFilesChanged: 2
+        commitCount: 3
+      - additions: 89
+        deletions: 0
+        state: merged
+        dailyWork: true
+        filesChanged: 3
+        testFilesChanged: 1
+        commitCount: 1
+      - additions: 0
+        deletions: 0
+        state: merged
+      - additions: 0
+        deletions: 0
+        state: merged
+    reviewCount: 18
+    reviewCommentCount: 18
+    commitCount: 4
+    commitAdditions: 1683
+    commitDeletions: 136
+    commitStatsCount: 4
+    commitUnits:
+      - additions: 175
+        deletions: 14
+        commitCount: 1
+        hasStats: true
+        filesChanged: 9
+      - additions: 1482
+        deletions: 122
+        commitCount: 2
+        hasStats: true
+        filesChanged: 13
+      - additions: 26
+        deletions: 0
+        commitCount: 1
+        hasStats: true
+        filesChanged: 2
+  options:
+    gapMinutes: 90
+    maxSessionHours: 6
+    minimumHours: 8
+hoursEstimate:
+  version: "2.3"
+  hours: 42.3
+  sessions: 2
+  sessionHours: 2.3
+  volumeHours: 97.1
+  compressedVolumeHours: 42.3
+  gapMinutes: 90
+  maxSessionHours: 6
+  note: "Estimated work delivered (manual engineering effort): a modeled estimate of the time one engineer would need to
+    deliver the same changes without AI assistance, based on PR scope, reviews, and commits. It is not actual hours
+    worked or measured time saved. Very busy days count with diminishing returns."
+stakeholderSummary: ""
