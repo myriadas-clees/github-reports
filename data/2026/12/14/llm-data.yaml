@@ -1,0 +1,92 @@
+title: Dec 14
+subtitle: compass, support & desktop
+overview: ""
+summaries:
+  - type: repo-summary
+    heading: Projects worked on
+    body: Activity spanned Myriad-Advisor-Solutions/myriadas-apps.
+    chips:
+      - label: Myriad-Advisor-Solutions/myriadas-apps
+        value: 3 PRs
+  - type: commit-summary
+    heading: Commits and line changes
+    body: 22 commits with +36,780 / −81,988 lines.
+    chips:
+      - label: Commits
+        value: "22"
+        color: green
+      - label: Additions
+        value: +36,780
+        color: green
+      - label: Deletions
+        value: −81,988
+        color: red
+  - type: review-summary
+    heading: AI code reviews
+    body: "Codex/Cursor reviews done today (from GitHub PR data): Codex: 11 reviews, 12 comments, 2 PRs."
+    chips:
+      - label: Codex
+        value: 11 reviews · 12 comments · 2 PRs
+  - type: activity-pattern
+    heading: Manual effort estimate
+    body: "Estimated work delivered (manual engineering effort): a modeled estimate of the time one engineer would need to
+      deliver the same changes without AI assistance, based on PR scope, reviews, and commits. It is not actual hours
+      worked or measured time saved. Very busy days count with diminishing returns."
+    chips:
+      - label: Manual effort estimate
+        value: ~4.5 engineer-days
+highlights:
+  - type: pr
+    title: "fix(support): package only Windows x64 signing inputs"
+    repo: Myriad-Advisor-Solutions/myriadas-apps
+    meta: integrated · +80 −3
+    body: >-
+      ## Why
+
+
+      [Release run 49426830655](https://github.com/Myriad-Advisor-Solutions/myriadas-apps/actions/runs/49426830655)
+      passed installer tests and Azure login. SignTool then rejected five macOS and Linu
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/424
+  - type: pr
+    title: "chore(support): prepare Windows beta 2026.12.7 for signing"
+    repo: Myriad-Advisor-Solutions/myriadas-apps
+    meta: integrated · +16 −4
+    body: >-
+      ## Why
+
+
+      The squash commit for #294 inherited CI skip instructions. The protected 2026.12.6 tag did not start signing and
+      cannot be moved.
+
+
+      ## What changed
+
+
+      Advance the Windows beta to 2026.12.7, mark 
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/423
+  - type: pr
+    title: "feat(desktop): add Myriad Support app"
+    repo: Myriad-Advisor-Solutions/myriadas-apps
+    meta: integrated · +35816 −81652
+    body: >-
+      Adds Myriad Support, an Electron desktop app for guided IT troubleshooting and ticket review. The app uses local
+      Gemma inference and includes a browser pilot for testing the support workflow.
+
+
+      - Guide
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/294
+  - type: pr
+    title: "feat(compass): discover provider models and support OpenAI web search"
+    repo: Myriad-Advisor-Solutions/myriadas-apps
+    meta: in progress · +959 −338
+    body: Still open at the end of the reporting window.
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/422
+ticker:
+  - label: INTEGRATED
+    text: '@myriadas-clees completed "fix(support): package only Windows x64 signing inputs" in
+      Myriad-Advisor-Solutions/myriadas-apps'
+  - label: INTEGRATED
+    text: '@myriadas-clees completed "chore(support): prepare Windows beta 2026.12.7 for signing" in
+      Myriad-Advisor-Solutions/myriadas-apps'
+  - label: INTEGRATED
+    text: '@myriadas-clees completed "feat(desktop): add Myriad Support app" in Myriad-Advisor-Solutions/myriadas-apps'

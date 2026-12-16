@@ -1,0 +1,1273 @@
+username: myriadas-clees
+avatarUrl: https://avatars.githubusercontent.com/u/293971366?v=4
+profile:
+  name: Carleton "CJ" Lees
+  bio: ""
+  company: null
+  location: null
+  followers: 0
+  following: 0
+  publicRepos: 1
+dateRange:
+  from: 2026-12-14
+  to: 2026-12-14
+stats:
+  totalCommits: 22
+  totalAdditions: 36780
+  totalDeletions: 81988
+  prsOpened: 3
+  prsMerged: 3
+  prsInProgress: 1
+  prsReviewed: 0
+  reviewComments: 0
+  issuesOpened: 0
+  issuesClosed: 0
+  estimatedHours: 36.5
+dailyCommits:
+  - date: 2026-12-14
+    count: 22
+repositories:
+  - name: Myriad-Advisor-Solutions/myriadas-apps
+    commits: 22
+    prsOpened: 3
+    prsMerged: 3
+    issuesOpened: 0
+    issuesClosed: 0
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps
+pullRequests:
+  - title: "fix(support): package only Windows x64 signing inputs"
+    body: >-
+      ## Why
+
+
+      [Release run 49426830655](https://github.com/Myriad-Advisor-Solutions/myriadas-apps/actions/runs/49426830655)
+      passed installer tests and Azure login. SignTool then rejected five macOS and Linux native modules included by
+      MSAL. No installer was published.
+
+
+      ## What changed
+
+
+      Filter incompatible...
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/424
+    repository: Myriad-Advisor-Solutions/myriadas-apps
+    state: merged
+    labels:
+      - documentation
+    additions: 80
+    deletions: 3
+    changedFiles: 6
+    author: myriadas-clees
+    createdAt: 2026-12-15T00:23:50Z
+    updatedAt: 2026-12-15T00:29:22Z
+    closedAt: 2026-12-15T00:29:22Z
+    mergedAt: 2026-12-15T00:29:22Z
+    workCommits:
+      - &a23
+        sha: 6a224b67f213f5d3f546f83c76d004da87bb6741
+        message: "fix(support): package only Windows x64 signing inputs"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/6a224b67f213f5d3f546f83c76d004da87bb6741
+        authoredAt: 2026-12-15T00:23:34Z
+        additions: 80
+        deletions: 3
+        filesChanged: 6
+        files:
+          - support/CHANGELOG.md
+          - support/package.json
+          - support/package.ts
+          - support/signing-payload.test.ts
+          - support/windows/RELEASES.md
+          - support/windows/signing-payload.ts
+    workTimestamps:
+      - 2026-12-15T00:23:34Z
+    workAdditions: 80
+    workDeletions: 3
+    workFiles:
+      - support/CHANGELOG.md
+      - support/package.json
+      - support/package.ts
+      - support/signing-payload.test.ts
+      - support/windows/RELEASES.md
+      - support/windows/signing-payload.ts
+  - title: "chore(support): prepare Windows beta 2026.12.7 for signing"
+    body: >-
+      ## Why
+
+
+      The squash commit for #294 inherited CI skip instructions. The protected 2026.12.6 tag did not start signing and
+      cannot be moved.
+
+
+      ## What changed
+
+
+      Advance the Windows beta to 2026.12.7, mark the previous candidate unpublished and document a pre-tag commit
+      message check. The application code...
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/423
+    repository: Myriad-Advisor-Solutions/myriadas-apps
+    state: merged
+    labels:
+      - documentation
+    additions: 16
+    deletions: 4
+    changedFiles: 3
+    author: myriadas-clees
+    createdAt: 2026-12-15T00:04:31Z
+    updatedAt: 2026-12-15T00:09:46Z
+    closedAt: 2026-12-15T00:09:46Z
+    mergedAt: 2026-12-15T00:09:45Z
+    workCommits:
+      - &a22
+        sha: db8fc48cd47bfd0f677a608dab235983f7de67dd
+        message: "chore(support): prepare Windows beta 2026.12.7 for signing"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/db8fc48cd47bfd0f677a608dab235983f7de67dd
+        authoredAt: 2026-12-15T00:03:48Z
+        additions: 16
+        deletions: 4
+        filesChanged: 3
+        files:
+          - support/CHANGELOG.md
+          - support/package.json
+          - support/windows/RELEASES.md
+    workTimestamps:
+      - 2026-12-15T00:03:48Z
+    workAdditions: 16
+    workDeletions: 4
+    workFiles:
+      - support/CHANGELOG.md
+      - support/package.json
+      - support/windows/RELEASES.md
+  - title: "feat(compass): discover provider models and support OpenAI web search"
+    body: >-
+      ## Why
+
+
+      Compass maintained a fixed model list, which could omit models available to an advisor’s provider key and show
+      models that key could not use. OpenAI web search was also incorrectly unavailable in Compass despite provider
+      support. Connecting a personal key without encryption configured could ...
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/422
+    repository: Myriad-Advisor-Solutions/myriadas-apps
+    state: open
+    labels: &a1
+      - documentation
+      - "app: compass"
+    additions: 868
+    deletions: 329
+    changedFiles: 35
+    author: myriadas-clees
+    createdAt: 2026-12-14T16:14:43Z
+    updatedAt: 2026-12-15T19:27:15Z
+    closedAt: 2026-12-15T19:27:15Z
+    mergedAt: 2026-12-15T19:27:15Z
+    workCommits: &a2
+      - &a5
+        sha: ea9c8c209e53296886c1f0288f33e538cf903042
+        message: "feat(compass): discover provider models and support web search"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/ea9c8c209e53296886c1f0288f33e538cf903042
+        authoredAt: 2026-12-14T16:14:29Z
+        additions: 868
+        deletions: 329
+        filesChanged: 35
+        files:
+          - compass/README.md
+          - compass/functions/src/compass-claude-brief.ts
+          - compass/functions/src/compass-claude-credentials.test.ts
+          - compass/functions/src/compass-claude-credentials.ts
+          - compass/functions/src/compass-claude-integration.test.ts
+          - compass/functions/src/compass-claude-preferences.ts
+          - compass/functions/src/compass-consultation.ts
+          - compass/functions/src/compass-microsoft.ts
+          - compass/functions/src/compass-model-catalog.test.ts
+          - compass/functions/src/compass-model-catalog.ts
+          - compass/functions/src/compass-models.ts
+          - compass/functions/src/compass-openai-credentials.test.ts
+          - compass/functions/src/compass-openai-credentials.ts
+          - compass/functions/src/compass-openai-integration.test.ts
+          - compass/functions/src/compass-openai-preferences.ts
+          - compass/functions/src/compass-openai.ts
+          - compass/functions/src/compass-storage-preferences.test.ts
+          - compass/shared/models.ts
+          - compass/src/app/ai-services.css
+          - compass/src/components/ask-compass-workspace.dom.test.tsx
+          - compass/src/components/ask-compass-workspace.tsx
+          - compass/src/components/ask/composer-model-picker.tsx
+          - compass/src/components/claude-manage-dialog.tsx
+          - compass/src/components/compass-provider.tsx
+          - compass/src/components/compass-routes.tsx
+          - compass/src/components/compass-stability.fixture.tsx
+          - compass/src/components/openai-manage-dialog.tsx
+          - compass/src/components/provider-logos.tsx
+          - compass/src/components/settings-workspace.dom.test.tsx
+          - compass/src/components/settings-workspace.tsx
+          - compass/src/lib/claude-settings.test.ts
+          - compass/src/lib/claude-settings.ts
+          - compass/src/lib/openai-settings.test.ts
+          - compass/src/lib/openai-settings.ts
+          - docs/deploy-asap.md
+    workTimestamps: &a3
+      - 2026-12-14T16:14:29Z
+    workAdditions: 868
+    workDeletions: 329
+    workFiles: &a4
+      - compass/README.md
+      - compass/functions/src/compass-claude-brief.ts
+      - compass/functions/src/compass-claude-credentials.test.ts
+      - compass/functions/src/compass-claude-credentials.ts
+      - compass/functions/src/compass-claude-integration.test.ts
+      - compass/functions/src/compass-claude-preferences.ts
+      - compass/functions/src/compass-consultation.ts
+      - compass/functions/src/compass-microsoft.ts
+      - compass/functions/src/compass-model-catalog.test.ts
+      - compass/functions/src/compass-model-catalog.ts
+      - compass/functions/src/compass-models.ts
+      - compass/functions/src/compass-openai-credentials.test.ts
+      - compass/functions/src/compass-openai-credentials.ts
+      - compass/functions/src/compass-openai-integration.test.ts
+      - compass/functions/src/compass-openai-preferences.ts
+      - compass/functions/src/compass-openai.ts
+      - compass/functions/src/compass-storage-preferences.test.ts
+      - compass/shared/models.ts
+      - compass/src/app/ai-services.css
+      - compass/src/components/ask-compass-workspace.dom.test.tsx
+      - compass/src/components/ask-compass-workspace.tsx
+      - compass/src/components/ask/composer-model-picker.tsx
+      - compass/src/components/claude-manage-dialog.tsx
+      - compass/src/components/compass-provider.tsx
+      - compass/src/components/compass-routes.tsx
+      - compass/src/components/compass-stability.fixture.tsx
+      - compass/src/components/openai-manage-dialog.tsx
+      - compass/src/components/provider-logos.tsx
+      - compass/src/components/settings-workspace.dom.test.tsx
+      - compass/src/components/settings-workspace.tsx
+      - compass/src/lib/claude-settings.test.ts
+      - compass/src/lib/claude-settings.ts
+      - compass/src/lib/openai-settings.test.ts
+      - compass/src/lib/openai-settings.ts
+      - docs/deploy-asap.md
+  - title: "feat(desktop): add Myriad Support app"
+    body: >-
+      Adds Myriad Support, an Electron desktop app for guided IT troubleshooting and ticket review. The app uses local
+      Gemma inference and includes a browser pilot for testing the support workflow.
+
+
+      - Guides users through troubleshooting, collects consented device observations and accepts screenshots and ...
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/294
+    repository: Myriad-Advisor-Solutions/myriadas-apps
+    state: merged
+    labels:
+      - documentation
+      - github-automation
+      - platform
+    additions: 35816
+    deletions: 81652
+    changedFiles: 308
+    author: myriadas-clees
+    createdAt: 2026-11-24T19:53:15Z
+    updatedAt: 2026-12-15T00:01:46Z
+    closedAt: 2026-12-15T00:01:46Z
+    mergedAt: 2026-12-15T00:01:46Z
+    workCommits:
+      - &a6
+        sha: 979f76b5632c85a74f4cb6efa6c857b9b121a6fe
+        message: "feat(support): sign Windows builds independently of ticketing and publish approved installers"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/979f76b5632c85a74f4cb6efa6c857b9b121a6fe
+        authoredAt: 2026-12-14T21:21:07Z
+        additions: 870
+        deletions: 30
+        filesChanged: 16
+        files:
+          - .github/workflows/support-windows-release.yml
+          - support/AZURE_SETUP.md
+          - support/CHANGELOG.md
+          - support/README.md
+          - support/build-ticket-config.test.ts
+          - support/package.json
+          - support/release-channels.test.ts
+          - support/release-store.test.ts
+          - support/signing-source.test.ts
+          - support/windows/RELEASES.md
+          - support/windows/build-ticket-config.ts
+          - support/windows/publish-release.ts
+          - support/windows/release-channels.ts
+          - support/windows/release-store.ts
+          - support/windows/signing-source.ts
+          - support/windows/verify-release.ps1
+      - &a7
+        sha: 5d4f787bb040a785648e841769e6ff6c30e371d2
+        message: "fix(ci): record reviewed Support fixture and checksum fingerprints"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/5d4f787bb040a785648e841769e6ff6c30e371d2
+        authoredAt: 2026-12-14T21:24:46Z
+        additions: 10
+        deletions: 0
+        filesChanged: 1
+        files:
+          - .github/.betterleaksignore
+      - &a8
+        sha: 59fb54df0aa37b5a38620f095b8b5a1697dd03b3
+        message: "ci(support): sync staging tooling for Windows release checks"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/59fb54df0aa37b5a38620f095b8b5a1697dd03b3
+        authoredAt: 2026-12-14T21:28:15Z
+        additions: 32283
+        deletions: 80199
+        filesChanged: 300
+      - &a9
+        sha: d641fc7d07337b23eb4fd269d8539ced2b9cc3f5
+        message: "fix(support): isolate ticket retries and chat exports and pass desktop tooling checks"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/d641fc7d07337b23eb4fd269d8539ced2b9cc3f5
+        authoredAt: 2026-12-14T21:38:51Z
+        additions: 1510
+        deletions: 1174
+        filesChanged: 85
+        files:
+          - knip.json
+          - support/ENTRA_SETUP.md
+          - support/acceptance/harness.ts
+          - support/acceptance/helpdesk-shots.ts
+          - support/acceptance/lib.ts
+          - support/acceptance/run.ts
+          - support/acceptance/stub-model.ts
+          - support/acceptance/ticket-api-mock.ts
+          - support/app-log.test.ts
+          - support/attachments.test.ts
+          - support/background-inference.test.ts
+          - support/benchmark-api.test.ts
+          - support/browser-bridge.ts
+          - support/browser-close-regression.test.ts
+          - support/browser-server.ts
+          - support/browser-sessions.ts
+          - support/build-output.test.ts
+          - support/build-ticket-config.test.ts
+          - support/bun.lock
+          - support/changelog.test.ts
+          - support/chat-export.test.ts
+          - support/chat-history.test.ts
+          - support/conversation.test.ts
+          - support/dev-mode.test.ts
+          - support/dictation.test.ts
+          - support/dictation.ts
+          - support/entra-auth.test.ts
+          - support/entra-auth.ts
+          - support/entra-mock.ts
+          - support/entra-msal.ts
+          - support/evidence.test.ts
+          - support/fast-decisions.test.ts
+          - support/flow.test.ts
+          - support/flow.ts
+          - support/help-desk-draft.test.ts
+          - support/help-desk-email.test.ts
+          - support/history.test.ts
+          - support/inference-backend.test.ts
+          - support/keytar-prebuild.test.ts
+          - support/log-export-ui.test.ts
+          - support/log-export.test.ts
+          - support/main.ts
+          - support/markdown.test.ts
+          - support/model-context.test.ts
+          - support/model-readiness.ts
+          - support/model-setup.ts
+          - support/ocr.test.ts
+          - support/ocr.ts
+          - support/onboarding-ui.ts
+          - support/onboarding.test.ts
+          - support/package.json
+          - support/preload-history.test.ts
+          - support/progress-pacing.test.ts
+          - support/release-channels.test.ts
+          - support/release-store.test.ts
+          - support/renderer-integration.test.ts
+          - support/renderer.ts
+          - support/reply-quality.test.ts
+          - support/runtime-discovery.test.ts
+          - support/runtime.test.ts
+          - support/scenarios/conversation-qa.ts
+          - support/scenarios/harness.test.ts
+          - support/scenarios/harness.ts
+          - support/scenarios/image-reading/run.ts
+          - support/scenarios/inference-pipe-transport.test.ts
+          - support/scenarios/inference-pipe.test.mjs
+          - support/scenarios/replay.ts
+          - support/secrets.test.ts
+          - support/settings.test.ts
+          - support/settings.ts
+          - support/signing-source.test.ts
+          - support/speech-engine.test.ts
+          - support/speech-stream.test.ts
+          - support/speech-worker.ts
+          - support/test-dom.ts
+          - support/theme.test.ts
+          - support/thinking-route.test.ts
+          - support/ticket-fields.test.ts
+          - support/ticket-match.ts
+          - support/ticket-store.ts
+          - support/ticket-submission.test.ts
+          - support/ticket-submission.ts
+          - support/window-bounds.test.ts
+          - support/windows-installer.test.ts
+          - support/windows/release-store.ts
+      - &a10
+        sha: 6a65296f62102603457931f5a62553e7b62332b0
+        message: "ci(support): run Windows PR builds only on ready top-level changes"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/6a65296f62102603457931f5a62553e7b62332b0
+        authoredAt: 2026-12-14T21:40:38Z
+        additions: 5
+        deletions: 4
+        filesChanged: 3
+        files:
+          - .github/workflows/support-windows-release.yml
+          - support/AZURE_SETUP.md
+          - support/README.md
+      - &a11
+        sha: 21d2407b06a5b034ce2e2624f2c3783e8ee7c2bc
+        message: "fix(support): handle async desktop callbacks explicitly"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/21d2407b06a5b034ce2e2624f2c3783e8ee7c2bc
+        authoredAt: 2026-12-14T21:45:23Z
+        additions: 30
+        deletions: 27
+        filesChanged: 2
+        files:
+          - support/onboarding.ts
+          - support/renderer.ts
+      - &a12
+        sha: 43a8e23458b8f43ca5ba38a16aa6ca5f851f9fc3
+        message: "fix(support): reopen saved chats after a linked ticket is deleted"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/43a8e23458b8f43ca5ba38a16aa6ca5f851f9fc3
+        authoredAt: 2026-12-14T21:53:52Z
+        additions: 79
+        deletions: 9
+        filesChanged: 6
+        files:
+          - support/README.md
+          - support/browser-bridge.ts
+          - support/chat-history.test.ts
+          - support/main.ts
+          - support/ticket-store.ts
+          - support/ticket-workspace.ts
+      - &a13
+        sha: 722457311b98a939e70f85a110e79f29df530d09
+        message: "fix(support): resume linked ticket conversations after history switches"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/722457311b98a939e70f85a110e79f29df530d09
+        authoredAt: 2026-12-14T22:01:23Z
+        additions: 34
+        deletions: 2
+        filesChanged: 3
+        files:
+          - support/README.md
+          - support/flow.test.ts
+          - support/flow.ts
+      - &a14
+        sha: b97dfa37376bf368401aa09296c18c55106e291f
+        message: "fix(support): allow one user-requested email screenshot after declining identity"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/b97dfa37376bf368401aa09296c18c55106e291f
+        authoredAt: 2026-12-14T22:12:17Z
+        additions: 148
+        deletions: 16
+        filesChanged: 10
+        files:
+          - support/CHANGELOG.md
+          - support/README.md
+          - support/main.ts
+          - support/preload-history.test.ts
+          - support/preload.ts
+          - support/renderer-integration.test.ts
+          - support/renderer.ts
+          - support/runtime.test.ts
+          - support/session.ts
+          - support/support-api.ts
+      - &a15
+        sha: a3389ae9d277356712ba042e1cb649bba79c8ec2
+        message: "fix(support): keep late autosaves from redirecting chat evidence"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/a3389ae9d277356712ba042e1cb649bba79c8ec2
+        authoredAt: 2026-12-14T22:34:11Z
+        additions: 16
+        deletions: 6
+        filesChanged: 3
+        files:
+          - support/browser-bridge.ts
+          - support/chat-history.test.ts
+          - support/main.ts
+      - &a16
+        sha: 47c4f603f82e7c620c4a700ab771f568f5ce3190
+        message: "fix(support): preserve unsent text during delayed chat switches"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/47c4f603f82e7c620c4a700ab771f568f5ce3190
+        authoredAt: 2026-12-14T22:41:25Z
+        additions: 126
+        deletions: 7
+        filesChanged: 2
+        files:
+          - support/renderer-integration.test.ts
+          - support/renderer.ts
+      - &a17
+        sha: 75c3ea792279c54d000e2c1341a744cb7e585cb8
+        message: "refactor(support): use shared shadcn controls for desktop settings"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/75c3ea792279c54d000e2c1341a744cb7e585cb8
+        authoredAt: 2026-12-14T23:05:12Z
+        additions: 388
+        deletions: 132
+        filesChanged: 27
+        files:
+          - .github/workflows/support-windows-release.yml
+          - knip.json
+          - packages/ui/package.json
+          - packages/ui/src/components/theme-settings-card.tsx
+          - packages/ui/src/settings/appearance-settings.tsx
+          - packages/ui/src/settings/settings-dom.test.tsx
+          - packages/ui/src/settings/settings-dom.tsx
+          - packages/ui/src/settings/theme-mode-icons.ts
+          - support/.gitignore
+          - support/README.md
+          - support/acceptance/harness.ts
+          - support/browser-server.ts
+          - support/build.ts
+          - support/bun.lock
+          - support/developer-settings.ts
+          - support/index.html
+          - support/log-export-settings.ts
+          - support/log-export-ui.test.ts
+          - support/package.json
+          - support/package.ts
+          - support/renderer-integration.test.ts
+          - support/renderer.css
+          - support/settings-ui.d.ts
+          - support/settings-ui.src.css
+          - support/settings.ts
+          - support/test-dom.ts
+          - support/tsconfig.json
+      - &a18
+        sha: 7119d44ae607d5bfb224cb8e30860a3415b8bc70
+        message: "fix(support): pin Windows release actions to verified commits"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/7119d44ae607d5bfb224cb8e30860a3415b8bc70
+        authoredAt: 2026-12-14T23:14:43Z
+        additions: 39
+        deletions: 15
+        filesChanged: 3
+        files:
+          - .github/workflows/support-windows-release.yml
+          - scripts/github/support-release.test.ts
+          - support/windows/RELEASES.md
+      - &a19
+        sha: bb5e8f56a1c786d0b670649f90faad1536a04b29
+        message: "fix(support): realign abandoned startup restores before sending"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/bb5e8f56a1c786d0b670649f90faad1536a04b29
+        authoredAt: 2026-12-14T23:29:08Z
+        additions: 120
+        deletions: 22
+        filesChanged: 9
+        files:
+          - support/README.md
+          - support/browser-bridge.ts
+          - support/chat-history.test.ts
+          - support/history.ts
+          - support/main.ts
+          - support/preload.ts
+          - support/renderer-integration.test.ts
+          - support/renderer.ts
+          - support/support-api.ts
+      - &a20
+        sha: b161c0af8fe4e5262dd252537f6d18e597f19957
+        message: "fix(support): restore the saved developer chat mode on history switches"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/b161c0af8fe4e5262dd252537f6d18e597f19957
+        authoredAt: 2026-12-14T23:34:42Z
+        additions: 65
+        deletions: 6
+        filesChanged: 8
+        files:
+          - support/README.md
+          - support/chat-history.ts
+          - support/dev-mode.test.ts
+          - support/flow.test.ts
+          - support/flow.ts
+          - support/main.ts
+          - support/resume.ts
+          - support/support-api.ts
+      - &a21
+        sha: 7fe4399e57e462f0feef195225a211490fdc5986
+        message: "fix(support): preserve draft edits while switching to a new chat"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/7fe4399e57e462f0feef195225a211490fdc5986
+        authoredAt: 2026-12-14T23:49:51Z
+        additions: 93
+        deletions: 3
+        filesChanged: 5
+        files:
+          - support/README.md
+          - support/history.test.ts
+          - support/history.ts
+          - support/renderer-integration.test.ts
+          - support/renderer.ts
+    workTimestamps:
+      - 2026-12-14T21:21:07Z
+      - 2026-12-14T21:24:46Z
+      - 2026-12-14T21:28:15Z
+      - 2026-12-14T21:38:51Z
+      - 2026-12-14T21:40:38Z
+      - 2026-12-14T21:45:23Z
+      - 2026-12-14T21:53:52Z
+      - 2026-12-14T22:01:23Z
+      - 2026-12-14T22:12:17Z
+      - 2026-12-14T22:34:11Z
+      - 2026-12-14T22:41:25Z
+      - 2026-12-14T23:05:12Z
+      - 2026-12-14T23:14:43Z
+      - 2026-12-14T23:29:08Z
+      - 2026-12-14T23:34:42Z
+      - 2026-12-14T23:49:51Z
+    workAdditions: 35816
+    workDeletions: 81652
+    workFiles:
+      - .agents/skills/better-layout/LICENSE
+      - .agents/skills/better-layout/SKILL.md
+      - .agents/skills/better-layout/grouping-and-alignment.md
+      - .agents/skills/better-layout/reporting.md
+      - .agents/skills/better-layout/spacing-and-adaptivity.md
+      - .agents/skills/graphical-audit/SKILL.md
+      - .agents/skills/graphical-audit/references/drift-rules.md
+      - .agents/skills/graphical-audit/references/report-format.md
+      - .agents/skills/graphical-convert/SKILL.md
+      - .agents/skills/graphical-convert/references/mapping-examples.md
+      - .agents/skills/graphical-ui/SKILL.md
+      - .agents/skills/myriad-branding/SKILL.md
+      - .agents/skills/myriad-branding/references/digital-product-brand.md
+      - .agents/skills/shadcn/SKILL.md
+      - .agents/skills/shadcn/agents/openai.yml
+      - .agents/skills/shadcn/assets/shadcn-small.png
+      - .agents/skills/shadcn/assets/shadcn.png
+      - .agents/skills/shadcn/assets/showcase/color-pair.tsx
+      - .agents/skills/shadcn/assets/showcase/preview-states.css
+      - .agents/skills/shadcn/assets/showcase/state-matrix.tsx
+      - .agents/skills/shadcn/cli.md
+      - .agents/skills/shadcn/customization.md
+      - .agents/skills/shadcn/design-system-page.md
+      - .agents/skills/shadcn/design-system.md
+      - .agents/skills/shadcn/evals/evals.json
+      - .agents/skills/shadcn/mcp.md
+      - .agents/skills/shadcn/registry.md
+      - .agents/skills/shadcn/rules/base-vs-radix.md
+      - .agents/skills/shadcn/rules/chat.md
+      - .agents/skills/shadcn/rules/composition.md
+      - .agents/skills/shadcn/rules/forms.md
+      - .agents/skills/shadcn/rules/icons.md
+      - .agents/skills/shadcn/rules/styling.md
+      - .agents/skills/shadcn/rules/ui-sdk.md
+      - .agents/skills/shadcn/scripts/showcase-coverage.mjs
+      - .agents/skills/ui-ux-pro-max/SKILL.md
+      - .agents/skills/ui-ux-pro-max/data/app-interface.csv
+      - .agents/skills/ui-ux-pro-max/data/catalog-summary.json
+      - .agents/skills/ui-ux-pro-max/data/charts.csv
+      - .agents/skills/ui-ux-pro-max/data/colors.csv
+      - .agents/skills/ui-ux-pro-max/data/data-provenance.json
+      - .agents/skills/ui-ux-pro-max/data/google-font-licenses.json
+      - .agents/skills/ui-ux-pro-max/data/google-fonts.csv
+      - .agents/skills/ui-ux-pro-max/data/icons.csv
+      - .agents/skills/ui-ux-pro-max/data/landing.csv
+      - .agents/skills/ui-ux-pro-max/data/motion.csv
+      - .agents/skills/ui-ux-pro-max/data/phosphor-icons-upstream.json
+      - .agents/skills/ui-ux-pro-max/data/products.csv
+      - .agents/skills/ui-ux-pro-max/data/react-performance.csv
+      - .agents/skills/ui-ux-pro-max/data/stacks/angular.csv
+      - .agents/skills/ui-ux-pro-max/data/stacks/astro.csv
+      - .agents/skills/ui-ux-pro-max/data/stacks/avalonia.csv
+      - .agents/skills/ui-ux-pro-max/data/stacks/flutter.csv
+      - .agents/skills/ui-ux-pro-max/data/stacks/html-tailwind.csv
+      - .agents/skills/ui-ux-pro-max/data/stacks/javafx.csv
+      - .agents/skills/ui-ux-pro-max/data/stacks/jetpack-compose.csv
+      - .agents/skills/ui-ux-pro-max/data/stacks/laravel.csv
+      - .agents/skills/ui-ux-pro-max/data/stacks/nextjs.csv
+      - .agents/skills/ui-ux-pro-max/data/stacks/nuxt-ui.csv
+      - .agents/skills/ui-ux-pro-max/data/stacks/nuxtjs.csv
+      - .agents/skills/ui-ux-pro-max/data/stacks/react-native.csv
+      - .agents/skills/ui-ux-pro-max/data/stacks/react.csv
+      - .agents/skills/ui-ux-pro-max/data/stacks/shadcn.csv
+      - .agents/skills/ui-ux-pro-max/data/stacks/svelte.csv
+      - .agents/skills/ui-ux-pro-max/data/stacks/swiftui.csv
+      - .agents/skills/ui-ux-pro-max/data/stacks/threejs.csv
+      - .agents/skills/ui-ux-pro-max/data/stacks/uno.csv
+      - .agents/skills/ui-ux-pro-max/data/stacks/uwp.csv
+      - .agents/skills/ui-ux-pro-max/data/stacks/vue.csv
+      - .agents/skills/ui-ux-pro-max/data/stacks/winui.csv
+      - .agents/skills/ui-ux-pro-max/data/stacks/wpf.csv
+      - .agents/skills/ui-ux-pro-max/data/styles.csv
+      - .agents/skills/ui-ux-pro-max/data/typography.csv
+      - .agents/skills/ui-ux-pro-max/data/ui-reasoning.csv
+      - .agents/skills/ui-ux-pro-max/data/ux-guidelines.csv
+      - .agents/skills/ui-ux-pro-max/references/pro-rules.md
+      - .agents/skills/ui-ux-pro-max/references/quick-reference.md
+      - .agents/skills/ui-ux-pro-max/scripts/core.py
+      - .agents/skills/ui-ux-pro-max/scripts/design_system.py
+      - .agents/skills/ui-ux-pro-max/scripts/reasoning_contract.py
+      - .agents/skills/ui-ux-pro-max/scripts/search.py
+      - .agents/skills/ui-ux-pro-max/scripts/tests/test_catalog_refresh.py
+      - .agents/skills/ui-ux-pro-max/scripts/tests/test_catalog_summary_line_endings.py
+      - .agents/skills/ui-ux-pro-max/scripts/tests/test_core.py
+      - .agents/skills/ui-ux-pro-max/scripts/tests/test_core_data_quality.py
+      - .agents/skills/ui-ux-pro-max/scripts/tests/test_data_contracts.py
+      - .agents/skills/ui-ux-pro-max/scripts/tests/test_design_system_mode.py
+      - .agents/skills/ui-ux-pro-max/scripts/tests/test_design_system_stack.py
+      - .agents/skills/ui-ux-pro-max/scripts/tests/test_native_desktop_stack_freshness.py
+      - .agents/skills/ui-ux-pro-max/scripts/tests/test_relevance_evaluator.py
+      - .agents/skills/ui-ux-pro-max/scripts/tests/test_rtl_support.py
+      - .agents/skills/ui-ux-pro-max/scripts/tests/test_skill_script_paths.py
+      - .agents/skills/ui-ux-pro-max/scripts/tests/test_style_taxonomy.py
+      - .agents/skills/ui-ux-pro-max/scripts/tests/test_text_layout_resilience.py
+      - .agents/skills/ui-ux-pro-max/scripts/tests/test_web_stack_freshness.py
+      - .agents/skills/ui-ux-pro-max/scripts/validate_data.py
+      - .claude/skills/myriad-branding
+      - .claude/skills/pr-delivery
+      - .claude/skills/pr-format
+      - .claude/skills/pr-review-preflight
+      - .claude/skills/review-ci-triage
+      - .claude/skills/scoped-issue
+      - .claude/skills/shadcn
+      - .claude/skills/ui-ux-pro-max
+      - .claude/skills/untangle-codebase
+      - .codex/config.toml
+      - .github/.betterleaksignore
+      - .github/dependabot.yml
+      - .github/workflows/azure-static-web-apps-products.yml
+      - .github/workflows/codeql.yml
+      - .github/workflows/dependabot-auto-merge.yml
+      - .github/workflows/formal-models.yml
+      - .github/workflows/issue-triage.yml
+      - .github/workflows/mutation.yml
+      - .github/workflows/platform-functions.yml
+      - .github/workflows/pr-e2e.yml
+      - .github/workflows/staging.yml
+      - .github/workflows/support-windows-release.yml
+      - .github/workflows/ui-upstream.yml
+      - .github/workflows/verify.yml
+      - .gitignore
+      - .mcp.json
+      - .oxlintrc.json
+      - AGENTS.md
+      - CLAUDE.md
+      - GUI.md
+      - PLAN.md
+      - README.md
+      - bun.lock
+      - compass/CLAUDE.md
+      - compass/README.md
+      - compass/functions/src/company-http.test.ts
+      - compass/functions/src/company-isolation.test.ts
+      - compass/functions/src/company-routes.test.ts
+      - compass/functions/src/compass-microsoft.ts
+      - compass/functions/tsconfig.json
+      - compass/index.html
+      - compass/next-env.d.ts
+      - compass/next.config.ts
+      - compass/package.json
+      - compass/postcss.config.mjs
+      - compass/src/app/api/compass/health/route.ts
+      - compass/src/app/api/demo/company/me/route.ts
+      - compass/src/app/ask.css
+      - compass/src/app/globals.css
+      - compass/src/app/layout.tsx
+      - compass/src/app/manifest.ts
+      - compass/src/app/root.tsx
+      - compass/src/components/answer-markdown.tsx
+      - compass/src/components/ask-compass-workspace.dom.test.tsx
+      - compass/src/components/ask-compass-workspace.tsx
+      - compass/src/components/ask/ask-chat-picker.tsx
+      - compass/src/components/ask/ask-chat-rail.tsx
+      - compass/src/components/ask/ask-composer.tsx
+      - compass/src/components/ask/at-command-token.tsx
+      - compass/src/components/brief-effort-confirm.tsx
+      - compass/src/components/claude-manage-dialog.tsx
+      - compass/src/components/command-cards.tsx
+      - compass/src/components/command-palette.tsx
+      - compass/src/components/compass-dashboard-lifecycle.fixture.ts
+      - compass/src/components/compass-dashboard.tsx
+      - compass/src/components/compass-fixture-app.tsx
+      - compass/src/components/compass-provider.tsx
+      - compass/src/components/compass-shell.tsx
+      - compass/src/components/compass-stability.fixture.tsx
+      - compass/src/components/copilot-consultation-card.tsx
+      - compass/src/components/date-picker.tsx
+      - compass/src/components/microsoft-app-icon.tsx
+      - compass/src/components/microsoft-todo-panel.tsx
+      - compass/src/components/open-outlook-dialog.tsx
+      - compass/src/components/openai-manage-dialog.tsx
+      - compass/src/components/pdf-draft-editor.tsx
+      - compass/src/components/provider-logos.tsx
+      - compass/src/components/settings-workspace.dom.test.tsx
+      - compass/src/components/settings-workspace.tsx
+      - compass/src/components/today/calendar-draft-dialog.tsx
+      - compass/src/components/today/calendar.tsx
+      - compass/src/components/today/mail-list.tsx
+      - compass/src/components/ui/skeleton.tsx
+      - compass/src/components/widget-card.tsx
+      - compass/src/lib/api/dev-handler.test.ts
+      - compass/src/lib/api/dev-handler.ts
+      - compass/src/lib/navigation.ts
+      - compass/src/lib/swa-session.ts
+      - compass/src/main.tsx
+      - compass/src/router.test.ts
+      - compass/src/router.tsx
+      - compass/src/vite-env.d.ts
+      - compass/staticwebapp.config.json
+      - compass/tsconfig.json
+      - compass/vite.config.ts
+      - crm/AGENTS.md
+      - crm/CLAUDE.md
+      - crm/DESIGN.md
+      - crm/functions/package.json
+      - crm/functions/src/company-isolation.test.ts
+      - crm/functions/tsconfig.json
+      - crm/next.config.ts
+      - crm/package.json
+      - crm/postcss.config.mjs
+      - crm/src/app/globals.css
+      - crm/src/app/layout.tsx
+      - crm/src/components/activity.tsx
+      - crm/src/components/checklist-action.tsx
+      - crm/src/components/contact-methods.tsx
+      - crm/src/components/contact-relationship.tsx
+      - crm/src/components/contact-workflows.tsx
+      - crm/src/components/crm-settings.tsx
+      - crm/src/components/crm-shell.tsx
+      - crm/src/components/csv-import-map.tsx
+      - crm/src/components/csv-import-review.tsx
+      - crm/src/components/csv-import.tsx
+      - crm/src/components/editors.tsx
+      - crm/src/components/feedback.tsx
+      - crm/src/components/global-search.tsx
+      - crm/src/components/home.tsx
+      - crm/src/components/inbox.tsx
+      - crm/src/components/link-dialogs.tsx
+      - crm/src/components/list-page.tsx
+      - crm/src/components/outreach-context.tsx
+      - crm/src/components/phone-nav.tsx
+      - crm/src/components/pickers.tsx
+      - crm/src/components/record-parts.tsx
+      - crm/src/components/record-tasks.tsx
+      - crm/src/components/record-views.css
+      - crm/src/components/task-board.tsx
+      - crm/src/components/task-calendar.tsx
+      - crm/src/components/task-checklist.tsx
+      - crm/src/components/task-parts.tsx
+      - crm/src/components/task-priorities.tsx
+      - crm/src/components/task-templates.tsx
+      - crm/src/components/task-toolbar.tsx
+      - crm/src/components/tasks.tsx
+      - crm/src/components/timeline.tsx
+      - crm/src/components/ui/fields.tsx
+      - crm/src/components/ui/index-rail.tsx
+      - crm/src/components/ui/layout.tsx
+      - crm/src/components/ui/list-pager.tsx
+      - crm/src/components/ui/undo-toast.tsx
+      - crm/src/components/workflow-diagram.css
+      - crm/src/components/workflow-diagram.tsx
+      - crm/src/components/workflow-editing.tsx
+      - crm/src/components/workflow-workspace.tsx
+      - crm/src/lib/palette.ts
+      - crm/tsconfig.json
+      - design-qa.md
+      - docker/README.md
+      - docs/CLAUDE.md
+      - docs/authorization-roles.md
+      - docs/azure-serverless-plan.md
+      - docs/compliance-api.md
+      - docs/repository-operations.md
+      - docs/staging-and-testing.md
+      - docs/transition/PLAN.md
+      - docs/transition/ui-patterns.md
+      - docs/ui-system.md
+      - docs/ui-upkeep.md
+      - e2e/playwright.entra.config.ts
+      - e2e/src/sidebar.ts
+      - e2e/tests/browser.spec.ts
+      - e2e/tests/layout.spec.ts
+      - e2e/tests/regression.spec.ts
+      - e2e/tests/shell.spec.ts
+      - e2e/tests/staging.entra.ts
+      - excelerate/.env.example
+      - excelerate/AGENTS.md
+      - excelerate/CLAUDE.md
+      - excelerate/README.md
+      - excelerate/functions/src/company-isolation.test.ts
+      - excelerate/functions/tsconfig.json
+      - excelerate/index.html
+      - excelerate/next-env.d.ts
+      - excelerate/next.config.ts
+      - excelerate/package.json
+      - excelerate/postcss.config.mjs
+      - excelerate/src/app/api/[...path]/route.ts
+      - excelerate/src/app/globals.css
+      - excelerate/src/app/layout.tsx
+      - excelerate/src/app/manifest.ts
+      - excelerate/src/app/root.tsx
+      - excelerate/src/components/excelerate-client.tsx
+      - excelerate/src/components/excelerate-shell.tsx
+      - excelerate/src/lib/api/company-isolation.test.ts
+      - excelerate/src/lib/api/dev-handler.test.ts
+      - excelerate/src/lib/api/dev-handler.ts
+      - excelerate/src/main.tsx
+      - excelerate/src/router.test.tsx
+      - excelerate/src/router.tsx
+      - excelerate/src/vite-env.d.ts
+      - excelerate/staticwebapp.config.json
+      - excelerate/tsconfig.json
+      - excelerate/vite.config.ts
+      - excelerate/vitest.config.ts
+      - gui/base-ui.md
+      - gui/custom-components.md
+      - gui/foundations.md
+      - gui/interface-judgment.md
+      - gui/theme-contract.md
+      - gui/themes.md
+      - gui/themes/myriad-advisor-solutions-components.md
+      - gui/themes/myriad-advisor-solutions.md
+      - gui/verification.md
+      - knip.json
+      - packages/ui/package.json
+      - packages/ui/src/components/theme-settings-card.tsx
+      - packages/ui/src/settings/appearance-settings.tsx
+      - packages/ui/src/settings/settings-dom.test.tsx
+      - packages/ui/src/settings/settings-dom.tsx
+      - packages/ui/src/settings/theme-mode-icons.ts
+      - scripts/github/support-release.test.ts
+      - support/.gitignore
+      - support/AZURE_SETUP.md
+      - support/CHANGELOG.md
+      - support/ENTRA_SETUP.md
+      - support/README.md
+      - support/acceptance/harness.ts
+      - support/acceptance/helpdesk-shots.ts
+      - support/acceptance/lib.ts
+      - support/acceptance/run.ts
+      - support/acceptance/stub-model.ts
+      - support/acceptance/ticket-api-mock.ts
+      - support/app-log.test.ts
+      - support/attachments.test.ts
+      - support/background-inference.test.ts
+      - support/benchmark-api.test.ts
+      - support/browser-bridge.ts
+      - support/browser-close-regression.test.ts
+      - support/browser-server.ts
+      - support/browser-sessions.ts
+      - support/build-output.test.ts
+      - support/build-ticket-config.test.ts
+      - support/build.ts
+      - support/bun.lock
+      - support/changelog.test.ts
+      - support/chat-export.test.ts
+      - support/chat-history.test.ts
+      - support/chat-history.ts
+      - support/conversation.test.ts
+      - support/dev-mode.test.ts
+      - support/developer-settings.ts
+      - support/dictation.test.ts
+      - support/dictation.ts
+      - support/entra-auth.test.ts
+      - support/entra-auth.ts
+      - support/entra-mock.ts
+      - support/entra-msal.ts
+      - support/evidence.test.ts
+      - support/fast-decisions.test.ts
+      - support/flow.test.ts
+      - support/flow.ts
+      - support/help-desk-draft.test.ts
+      - support/help-desk-email.test.ts
+      - support/history.test.ts
+      - support/history.ts
+      - support/index.html
+      - support/inference-backend.test.ts
+      - support/keytar-prebuild.test.ts
+      - support/log-export-settings.ts
+      - support/log-export-ui.test.ts
+      - support/log-export.test.ts
+      - support/main.ts
+      - support/markdown.test.ts
+      - support/model-context.test.ts
+      - support/model-readiness.ts
+      - support/model-setup.ts
+      - support/ocr.test.ts
+      - support/ocr.ts
+      - support/onboarding-ui.ts
+      - support/onboarding.test.ts
+      - support/onboarding.ts
+      - support/package.json
+      - support/package.ts
+      - support/preload-history.test.ts
+      - support/preload.ts
+      - support/progress-pacing.test.ts
+      - support/release-channels.test.ts
+      - support/release-store.test.ts
+      - support/renderer-integration.test.ts
+      - support/renderer.css
+      - support/renderer.ts
+      - support/reply-quality.test.ts
+      - support/resume.ts
+      - support/runtime-discovery.test.ts
+      - support/runtime.test.ts
+      - support/scenarios/conversation-qa.ts
+      - support/scenarios/harness.test.ts
+      - support/scenarios/harness.ts
+      - support/scenarios/image-reading/run.ts
+      - support/scenarios/inference-pipe-transport.test.ts
+      - support/scenarios/inference-pipe.test.mjs
+      - support/scenarios/replay.ts
+      - support/secrets.test.ts
+      - support/session.ts
+      - support/settings-ui.d.ts
+      - support/settings-ui.src.css
+      - support/settings.test.ts
+      - support/settings.ts
+      - support/signing-source.test.ts
+      - support/speech-engine.test.ts
+      - support/speech-stream.test.ts
+      - support/speech-worker.ts
+      - support/support-api.ts
+      - support/test-dom.ts
+      - support/theme.test.ts
+      - support/thinking-route.test.ts
+      - support/ticket-fields.test.ts
+      - support/ticket-match.ts
+      - support/ticket-store.ts
+      - support/ticket-submission.test.ts
+      - support/ticket-submission.ts
+      - support/ticket-workspace.ts
+      - support/tsconfig.json
+      - support/window-bounds.test.ts
+      - support/windows-installer.test.ts
+      - support/windows/RELEASES.md
+      - support/windows/build-ticket-config.ts
+      - support/windows/publish-release.ts
+      - support/windows/release-channels.ts
+      - support/windows/release-store.ts
+      - support/windows/signing-source.ts
+      - support/windows/verify-release.ps1
+prsInProgress:
+  - title: "feat(compass): discover provider models and support OpenAI web search"
+    body: >-
+      ## Why
+
+
+      Compass maintained a fixed model list, which could omit models available to an advisor’s provider key and show
+      models that key could not use. OpenAI web search was also incorrectly unavailable in Compass despite provider
+      support. Connecting a personal key without encryption configured could ...
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/422
+    repository: Myriad-Advisor-Solutions/myriadas-apps
+    state: merged
+    labels: *a1
+    additions: 959
+    deletions: 338
+    changedFiles: 35
+    author: myriadas-clees
+    createdAt: 2026-12-14T16:14:43Z
+    updatedAt: 2026-12-15T19:27:15Z
+    closedAt: 2026-12-15T19:27:15Z
+    mergedAt: 2026-12-15T19:27:15Z
+    workCommits: *a2
+    workTimestamps: *a3
+    workAdditions: 868
+    workDeletions: 329
+    workFiles: *a4
+issues: []
+events: []
+commitMessages:
+  - repo: Myriad-Advisor-Solutions/myriadas-apps
+    messages:
+      - "feat(compass): discover provider models and support web search"
+      - "feat(support): sign Windows builds independently of ticketing and publish approved installers"
+      - "fix(ci): record reviewed Support fixture and checksum fingerprints"
+      - "ci(support): sync staging tooling for Windows release checks"
+      - "fix(support): isolate ticket retries and chat exports and pass desktop tooling checks"
+      - "ci(support): run Windows PR builds only on ready top-level changes"
+      - "fix(support): handle async desktop callbacks explicitly"
+      - "fix(support): reopen saved chats after a linked ticket is deleted"
+      - "fix(support): resume linked ticket conversations after history switches"
+      - "fix(support): allow one user-requested email screenshot after declining identity"
+      - "fix(support): keep late autosaves from redirecting chat evidence"
+      - "fix(support): preserve unsent text during delayed chat switches"
+      - "refactor(support): use shared shadcn controls for desktop settings"
+      - "fix(support): pin Windows release actions to verified commits"
+      - "fix(support): realign abandoned startup restores before sending"
+      - "fix(support): restore the saved developer chat mode on history switches"
+      - "fix(support): preserve draft edits while switching to a new chat"
+      - "feat(desktop): add Myriad Support app (#294)"
+      - "chore(support): prepare Windows beta 2026.12.7 for signing"
+      - "chore(support): prepare Windows beta 2026.12.7 for signing (#423)"
+      - "fix(support): package only Windows x64 signing inputs"
+      - "fix(support): package only Windows x64 signing inputs (#424)"
+    commits:
+      - *a5
+      - *a6
+      - *a7
+      - *a8
+      - *a9
+      - *a10
+      - *a11
+      - *a12
+      - *a13
+      - *a14
+      - *a15
+      - *a16
+      - *a17
+      - *a18
+      - *a19
+      - *a20
+      - *a21
+      - sha: 66bcbadc58539161d3ecb88448b7beec69483a08
+        message: "feat(desktop): add Myriad Support app (#294)"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/66bcbadc58539161d3ecb88448b7beec69483a08
+        authoredAt: 2026-12-15T00:01:45Z
+        additions: 36596
+        deletions: 15
+        filesChanged: 300
+      - *a22
+      - sha: 11fe83919e8afb20b88bc891cdd59638292dddd3
+        message: "chore(support): prepare Windows beta 2026.12.7 for signing (#423)"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/11fe83919e8afb20b88bc891cdd59638292dddd3
+        authoredAt: 2026-12-15T00:09:45Z
+        additions: 16
+        deletions: 4
+        filesChanged: 3
+        files:
+          - support/CHANGELOG.md
+          - support/package.json
+          - support/windows/RELEASES.md
+      - *a23
+      - sha: 493deed552f5fd309faf1bc3d42d8b14cf104733
+        message: "fix(support): package only Windows x64 signing inputs (#424)"
+        url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/commit/493deed552f5fd309faf1bc3d42d8b14cf104733
+        authoredAt: 2026-12-15T00:29:21Z
+        additions: 80
+        deletions: 3
+        filesChanged: 6
+        files:
+          - support/CHANGELOG.md
+          - support/package.json
+          - support/package.ts
+          - support/signing-payload.test.ts
+          - support/windows/RELEASES.md
+          - support/windows/signing-payload.ts
+releases: []
+externalContributions: []
+codeReviews: []
+reviewComments: []
+aiReviews:
+  codex:
+    prsReviewed: 2
+    comments: 12
+    reviews: 11
+    fixed: 0
+  cursor:
+    prsReviewed: 0
+    comments: 0
+    reviews: 0
+    fixed: 0
+  prsReviewed: 2
+  comments: 12
+  reviews: 11
+  fixed: 0
+hoursInputs:
+  timestamps:
+    - 2026-12-14T16:14:29Z
+    - 2026-12-14T21:21:07Z
+    - 2026-12-14T21:24:46Z
+    - 2026-12-14T21:28:15Z
+    - 2026-12-14T21:38:51Z
+    - 2026-12-14T21:40:38Z
+    - 2026-12-14T21:45:23Z
+    - 2026-12-14T21:53:52Z
+    - 2026-12-14T22:01:23Z
+    - 2026-12-14T22:12:17Z
+    - 2026-12-14T22:34:11Z
+    - 2026-12-14T22:41:25Z
+    - 2026-12-14T23:05:12Z
+    - 2026-12-14T23:14:43Z
+    - 2026-12-14T23:29:08Z
+    - 2026-12-14T23:34:42Z
+    - 2026-12-14T23:49:51Z
+    - 2026-12-15T00:01:45Z
+    - 2026-12-15T00:03:48Z
+    - 2026-12-15T00:09:45Z
+    - 2026-12-15T00:23:34Z
+    - 2026-12-15T00:29:21Z
+    - 2026-12-15T00:23:50Z
+    - 2026-12-15T00:29:22Z
+    - 2026-12-15T00:23:34Z
+    - 2026-12-15T00:04:31Z
+    - 2026-12-15T00:09:45Z
+    - 2026-12-15T00:03:48Z
+    - 2026-12-14T16:14:43Z
+    - 2026-12-14T16:14:29Z
+    - 2026-12-15T00:01:46Z
+    - 2026-12-14T21:21:07Z
+    - 2026-12-14T21:24:46Z
+    - 2026-12-14T21:28:15Z
+    - 2026-12-14T21:38:51Z
+    - 2026-12-14T21:40:38Z
+    - 2026-12-14T21:45:23Z
+    - 2026-12-14T21:53:52Z
+    - 2026-12-14T22:01:23Z
+    - 2026-12-14T22:12:17Z
+    - 2026-12-14T22:34:11Z
+    - 2026-12-14T22:41:25Z
+    - 2026-12-14T23:05:12Z
+    - 2026-12-14T23:14:43Z
+    - 2026-12-14T23:29:08Z
+    - 2026-12-14T23:34:42Z
+    - 2026-12-14T23:49:51Z
+  volume:
+    pullRequests:
+      - additions: 80
+        deletions: 3
+        state: merged
+        dailyWork: true
+        filesChanged: 6
+        testFilesChanged: 1
+        commitCount: 1
+      - additions: 16
+        deletions: 4
+        state: merged
+        dailyWork: true
+        filesChanged: 3
+        testFilesChanged: 0
+        commitCount: 1
+      - additions: 868
+        deletions: 329
+        state: merged
+        dailyWork: true
+        filesChanged: 35
+        testFilesChanged: 10
+        commitCount: 1
+      - additions: 35816
+        deletions: 81652
+        state: merged
+        dailyWork: true
+        filesChanged: 421
+        testFilesChanged: 83
+        commitCount: 16
+    reviewCount: 0
+    reviewCommentCount: 0
+    commitCount: 3
+    commitAdditions: 36692
+    commitDeletions: 22
+    commitStatsCount: 3
+    commitUnits:
+      - additions: 36596
+        deletions: 15
+        commitCount: 1
+        hasStats: true
+        filesChanged: 300
+      - additions: 96
+        deletions: 7
+        commitCount: 2
+        hasStats: true
+        filesChanged: 9
+  options:
+    gapMinutes: 90
+    maxSessionHours: 6
+    minimumHours: 8
+hoursEstimate:
+  version: "2.3"
+  hours: 36.5
+  sessions: 2
+  sessionHours: 3.6
+  volumeHours: 74.1
+  compressedVolumeHours: 36.5
+  gapMinutes: 90
+  maxSessionHours: 6
+  note: "Estimated work delivered (manual engineering effort): a modeled estimate of the time one engineer would need to
+    deliver the same changes without AI assistance, based on PR scope, reviews, and commits. It is not actual hours
+    worked or measured time saved. Very busy days count with diminishing returns."
+stakeholderSummary: ""
