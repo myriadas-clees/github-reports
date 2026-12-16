@@ -1,0 +1,120 @@
+title: Dec 15
+subtitle: compass, ofac & actions
+overview: ""
+summaries:
+  - type: repo-summary
+    heading: Projects worked on
+    body: Activity spanned Myriad-Advisor-Solutions/myriadas-apps and Myriad-Advisor-Solutions/ohcpwm-apps.
+    chips:
+      - label: Myriad-Advisor-Solutions/myriadas-apps
+        value: 4 PRs
+      - label: Myriad-Advisor-Solutions/ohcpwm-apps
+        value: 4 PRs
+  - type: commit-summary
+    heading: Commits and line changes
+    body: 34 commits with +98,205 / −1,634 lines.
+    chips:
+      - label: Commits
+        value: "34"
+        color: green
+      - label: Additions
+        value: +98,205
+        color: green
+      - label: Deletions
+        value: −1,634
+        color: red
+  - type: review-summary
+    heading: Reviews
+    body: 9 reviews with 9 comments.
+    chips:
+      - label: Reviews
+        value: "9"
+      - label: Comments
+        value: "9"
+  - type: review-summary
+    heading: AI code reviews
+    body: "Codex/Cursor reviews done today (from GitHub PR data): Codex: 8 reviews, 12 comments, 3 PRs."
+    chips:
+      - label: Codex
+        value: 8 reviews · 12 comments · 3 PRs
+  - type: activity-pattern
+    heading: Manual effort estimate
+    body: "Estimated work delivered (manual engineering effort): a modeled estimate of the time one engineer would need to
+      deliver the same changes without AI assistance, based on PR scope, reviews, and commits. It is not actual hours
+      worked or measured time saved. Very busy days count with diminishing returns."
+    chips:
+      - label: Manual effort estimate
+        value: ~7.5 engineer-days
+highlights:
+  - type: pr
+    title: "fix(northstar): print complete briefs and retry temporary PDF archive failures"
+    repo: Myriad-Advisor-Solutions/ohcpwm-apps
+    meta: integrated · +140 −9
+    body: >-
+      ## Problem
+
+      Browser printing captured only the visible portion of a scrolled brief, including unrelated chats and composer
+      text. A transient failure during the separate archive upload also prevented PD
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/281
+  - type: pr
+    title: "ci: deploy the validated suite without GitHub artifact storage"
+    repo: Myriad-Advisor-Solutions/ohcpwm-apps
+    meta: integrated · +65 −108
+    body: "[Production run 49551893973](https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/actions/runs/49551893973)
+      built the complete suite on the Mac and passed validation. GitHub rejected the artifact u"
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/283
+  - type: pr
+    title: "ci: run verification and Azure releases on the Mac’s disposable Linux runner"
+    repo: Myriad-Advisor-Solutions/ohcpwm-apps
+    meta: integrated · +176 −62
+    body: |-
+      ## Purpose
+      Restore CI and deploy the merged NorthStar brief printing fix without using GitHub-hosted runner minutes.
+
+      ## Changes
+      - Route all repository workflow jobs to the labeled ARM64 runner. Test 
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/282
+  - type: pr
+    title: "ci(actions): run Linux workflows and Azure deployments on the Mac"
+    repo: Myriad-Advisor-Solutions/myriadas-apps
+    meta: integrated · +408 −135
+    body: >-
+      ## Why
+
+
+      The hosted Actions budget blocks automation and release jobs. The existing Mac queue covers PR verification and
+      Docker E2E only.
+
+
+      ## What changed
+
+
+      - Route 27 Linux jobs across 13 workflows to 
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/426
+  - type: pr
+    title: "feat(hub): add company branding and admin-only company settings"
+    repo: Myriad-Advisor-Solutions/myriadas-apps
+    meta: integrated · +953 −230
+    body: >-
+      ## Why
+
+
+      Companies had separate data but shared the same Myriad identity. People also needed a clear distinction between
+      personal preferences and company-wide changes. The sidebar flip exposed a relate
+    url: https://github.com/Myriad-Advisor-Solutions/myriadas-apps/pull/427
+ticker:
+  - label: INTEGRATED
+    text: '@myriadas-clees completed "fix(northstar): print complete briefs and retry temporary PDF archive failures" in
+      Myriad-Advisor-Solutions/ohcpwm-apps'
+  - label: INTEGRATED
+    text: '@myriadas-clees completed "ci: deploy the validated suite without GitHub artifact storage" in
+      Myriad-Advisor-Solutions/ohcpwm-apps'
+  - label: INTEGRATED
+    text: '@myriadas-clees completed "ci: run verification and Azure releases on the Mac’s disposable Linux runner" in
+      Myriad-Advisor-Solutions/ohcpwm-apps'
+  - label: INTEGRATED
+    text: '@myriadas-clees completed "ci(actions): run Linux workflows and Azure deployments on the Mac" in
+      Myriad-Advisor-Solutions/myriadas-apps'
+  - label: INTEGRATED
+    text: '@myriadas-clees completed "feat(hub): add company branding and admin-only company settings" in
+      Myriad-Advisor-Solutions/myriadas-apps'
