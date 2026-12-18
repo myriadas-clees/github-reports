@@ -1,0 +1,89 @@
+title: Dec 17
+subtitle: auth, northstar & downloadable admin
+overview: ""
+summaries:
+  - type: repo-summary
+    heading: Projects worked on
+    body: Activity spanned Myriad-Advisor-Solutions/ohcpwm-apps.
+    chips:
+      - label: Myriad-Advisor-Solutions/ohcpwm-apps
+        value: 1 PRs
+  - type: commit-summary
+    heading: Commits and line changes
+    body: 9 commits with +3,985 / −323 lines.
+    chips:
+      - label: Commits
+        value: "9"
+        color: green
+      - label: Additions
+        value: +3,985
+        color: green
+      - label: Deletions
+        value: −323
+        color: red
+  - type: activity-pattern
+    heading: Manual effort estimate
+    body: "Estimated work delivered (manual engineering effort): a modeled estimate of the time one engineer would need to
+      deliver the same changes without AI assistance, based on PR scope, reviews, and commits. It is not actual hours
+      worked or measured time saved. Very busy days count with diminishing returns."
+    chips:
+      - label: Manual effort estimate
+        value: ~4 engineer-days
+highlights:
+  - type: pr
+    title: "feat(ofac): add API imports and admin screening removal"
+    repo: Myriad-Advisor-Solutions/ohcpwm-apps
+    meta: integrated · +0 −0
+    body: >-
+      - Add unattended OFAC client imports through a source-scoped API key, with automatic screening, duplicate
+      prevention, and recovery for interrupted imports.
+
+      - Add import history, filtering, timestamps,
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/284
+  - type: pr
+    title: "fix(northstar): make printable briefs and @pdf drafts carry the actual content"
+    repo: Myriad-Advisor-Solutions/ohcpwm-apps
+    meta: integrated · +0 −0
+    body: >-
+      ## Problem
+
+      A printed Daily Work Brief contained a list of promised topics and a download link. The screenshot is consistent
+      with a PDF draft export, but it does not identify the model or original requ
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/285
+  - type: pr
+    title: "docs: add downloadable admin guide for giving someone access to OHCPWM apps"
+    repo: Myriad-Advisor-Solutions/ohcpwm-apps
+    meta: integrated · +1 −1
+    body: Adds a 4-page PDF guide, *Giving Someone Access to Our Apps*, and a README section near the top with a **Download
+      the PDF** link. People who can see the repo but don't know the code can find and downl
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/278
+  - type: pr
+    title: "fix(northstar): recover article chat suggestions"
+    repo: Myriad-Advisor-Solutions/ohcpwm-apps
+    meta: integrated · +0 −0
+    body: >-
+      ## Problem
+
+
+      A failed or empty article-suggestion response was retained as a completed request for the life of the tab. Mini
+      Northstar kept showing the same default questions on later opens, even when 
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/275
+  - type: pr
+    title: "fix(auth): validate Static Web Apps principals in one shared parser"
+    repo: Myriad-Advisor-Solutions/ohcpwm-apps
+    meta: in progress · +198 −87
+    body: Still open at the end of the reporting window.
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/287
+ticker:
+  - label: INTEGRATED
+    text: '@myriadas-clees completed "feat(ofac): add API imports and admin screening removal" in
+      Myriad-Advisor-Solutions/ohcpwm-apps'
+  - label: INTEGRATED
+    text: '@myriadas-clees completed "fix(northstar): make printable briefs and @pdf drafts carry the actual content" in
+      Myriad-Advisor-Solutions/ohcpwm-apps'
+  - label: INTEGRATED
+    text: '@myriadas-clees completed "docs: add downloadable admin guide for giving someone access to OHCPWM apps" in
+      Myriad-Advisor-Solutions/ohcpwm-apps'
+  - label: INTEGRATED
+    text: '@myriadas-clees completed "fix(northstar): recover article chat suggestions" in
+      Myriad-Advisor-Solutions/ohcpwm-apps'

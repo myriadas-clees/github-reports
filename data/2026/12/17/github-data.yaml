@@ -1,0 +1,841 @@
+username: myriadas-clees
+avatarUrl: https://avatars.githubusercontent.com/u/293971366?v=4
+profile:
+  name: Carleton "CJ" Lees
+  bio: ""
+  company: null
+  location: null
+  followers: 0
+  following: 0
+  publicRepos: 1
+dateRange:
+  from: 2026-12-17
+  to: 2026-12-17
+stats:
+  totalCommits: 9
+  totalAdditions: 3985
+  totalDeletions: 323
+  prsOpened: 1
+  prsMerged: 4
+  prsInProgress: 2
+  prsReviewed: 0
+  reviewComments: 0
+  issuesOpened: 0
+  issuesClosed: 0
+  estimatedHours: 31.9
+dailyCommits:
+  - date: 2026-12-17
+    count: 9
+repositories:
+  - name: Myriad-Advisor-Solutions/ohcpwm-apps
+    commits: 9
+    prsOpened: 1
+    prsMerged: 4
+    issuesOpened: 0
+    issuesClosed: 0
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps
+pullRequests:
+  - title: "fix(auth): validate Static Web Apps principals in one shared parser"
+    body: >-
+      The Functions read and decode the `x-ms-client-principal` header in one shared parser,
+      `@ohpwm/auth/static-web-apps`. It replaces four separate copies.
+
+
+      - **Security fix (Pricing):** `pricing/functions/src/index.ts` cast the decoded JSON without validating it. A
+      principal with a string `userRoles` s...
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/287
+    repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    state: open
+    labels: &a1 []
+    additions: 3984
+    deletions: 322
+    changedFiles: 15
+    author: myriadas-clees
+    createdAt: 2026-12-18T01:44:39Z
+    updatedAt: 2026-12-18T01:58:22Z
+    closedAt: null
+    mergedAt: null
+    workCommits: &a2
+      - &a7
+        sha: f3fa9beee4c65ec0563976d66ce274893ee5fbf5
+        message: "fix(auth): validate Static Web Apps principals in one shared parser"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/f3fa9beee4c65ec0563976d66ce274893ee5fbf5
+        authoredAt: 2026-12-18T01:44:26Z
+        additions: 197
+        deletions: 86
+        filesChanged: 14
+        files:
+          - bun.lock
+          - docs/advisor-pricing-architecture.md
+          - docs/shared-product-platform.md
+          - hub/functions/package.json
+          - hub/functions/src/northstar-microsoft.ts
+          - hub/functions/src/roles.ts
+          - ofac/functions/src/iframe-auth.test.ts
+          - ofac/functions/src/iframe-auth.ts
+          - packages/auth/package.json
+          - packages/auth/src/index.ts
+          - packages/auth/src/static-web-apps.test.ts
+          - packages/auth/src/static-web-apps.ts
+          - pricing/functions/src/index.ts
+          - pricing/src/lib/__tests__/pricing-functions-access.test.ts
+      - &a8
+        sha: 422ff3f06c826336d89d08e28b14d2add1dfdb35
+        message: Merge remote-tracking branch 'origin/main' into fix/swa-principal-parser
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/422ff3f06c826336d89d08e28b14d2add1dfdb35
+        authoredAt: 2026-12-18T01:50:34Z
+        additions: 3786
+        deletions: 235
+        filesChanged: 70
+        files:
+          - .gitignore
+          - README.md
+          - bun.lock
+          - docs/guides/adding-users-to-ohcpwm-apps.html
+          - docs/guides/adding-users-to-ohcpwm-apps.pdf
+          - docs/guides/ofac-api-integration.html
+          - docs/guides/ofac-api-integration.pdf
+          - docs/northstar-news.md
+          - docs/ofac-inbound-imports.md
+          - docs/ofac-operations.md
+          - docs/swa-group-managed-access.md
+          - hub/functions/src/northstar-brief-journeys.test.ts
+          - hub/functions/src/northstar-copilot.test.ts
+          - hub/functions/src/northstar-copilot.ts
+          - hub/functions/src/northstar-microsoft.ts
+          - hub/functions/src/northstar-news-questions.test.ts
+          - hub/functions/src/northstar-news-questions.ts
+          - hub/functions/src/northstar-outputs.test.ts
+          - hub/functions/src/northstar-outputs.ts
+          - hub/functions/src/northstar-scheduled-brief.test.ts
+          - hub/functions/src/northstar-scheduled-brief.ts
+          - northstar/components/news-dashboard.dom.test.ts
+          - northstar/components/news-dashboard.fixture.tsx
+          - northstar/components/northstar-dashboard.tsx
+          - northstar/lib/at-commands.test.ts
+          - northstar/lib/at-commands.ts
+          - northstar/lib/news-api.ts
+          - ofac/functions/OPERATIONS.md
+          - ofac/functions/src/iframe-auth.test.ts
+          - ofac/functions/src/iframe-auth.ts
+          - ofac/functions/src/import-handlers.ts
+          - ofac/functions/src/imports.test.ts
+          - ofac/functions/src/imports.ts
+          - ofac/functions/src/index.ts
+          - ofac/functions/src/ofac-repository.ts
+          - ofac/functions/src/removal.ts
+          - ofac/package.json
+          - ofac/src/app/api/ofac/export/__tests__/import-filters.test.ts
+          - ofac/src/app/api/ofac/export/route.ts
+          - ofac/src/app/api/ofac/export/workbook-preview/route.ts
+          - ofac/src/app/api/ofac/imports/route.ts
+          - ofac/src/app/api/ofac/screenings/route.ts
+          - ofac/src/app/api/ofac/search/route.ts
+          - ofac/src/app/api/ofac/v1/imports/route.ts
+          - ofac/src/app/imports/page.tsx
+          - ofac/src/app/screenings/page.tsx
+          - ofac/src/app/search/page.tsx
+          - ofac/src/components/api-key-settings.tsx
+          - ofac/src/components/ofac-app-shell.tsx
+          - ofac/src/components/ofac-session.tsx
+          - ofac/src/components/ofac-settings-page.tsx
+          - ofac/src/components/ofac-user-menu.tsx
+          - ofac/src/components/screening-detail.tsx
+          - ofac/src/components/screening-filter-form.tsx
+          - ofac/src/components/screening-removal.tsx
+          - ofac/src/lib/__tests__/ofac-api-client.test.ts
+          - ofac/src/lib/__tests__/report.test.ts
+          - ofac/src/lib/import-http.ts
+          - ofac/src/lib/import-key-cli.ts
+          - ofac/src/lib/import-service.ts
+          - ofac/src/lib/local-screening-filters.ts
+          - ofac/src/lib/ofac-api-client.ts
+          - ofac/src/lib/ofac-nav.ts
+          - ofac/src/lib/report/excel.ts
+          - ofac/src/lib/report/model.ts
+          - ofac/src/lib/report/pdf.tsx
+          - ofac/staticwebapp.config.json
+          - packages/contracts/src/ofac.ts
+          - packages/db/src/ofac.test.ts
+          - packages/db/src/ofac.ts
+      - &a9
+        sha: 888727b4d22488ec8c34f18a1df7f7170860dfd4
+        message: "test(ofac): give import API test principals a Static Web Apps userId"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/888727b4d22488ec8c34f18a1df7f7170860dfd4
+        authoredAt: 2026-12-18T01:57:13Z
+        additions: 1
+        deletions: 1
+        filesChanged: 1
+        files:
+          - ofac/functions/src/imports.test.ts
+    workTimestamps: &a3
+      - 2026-12-18T01:44:26Z
+      - 2026-12-18T01:50:34Z
+      - 2026-12-18T01:57:13Z
+    workAdditions: 3984
+    workDeletions: 322
+    workFiles: &a4
+      - .gitignore
+      - README.md
+      - bun.lock
+      - docs/advisor-pricing-architecture.md
+      - docs/guides/adding-users-to-ohcpwm-apps.html
+      - docs/guides/adding-users-to-ohcpwm-apps.pdf
+      - docs/guides/ofac-api-integration.html
+      - docs/guides/ofac-api-integration.pdf
+      - docs/northstar-news.md
+      - docs/ofac-inbound-imports.md
+      - docs/ofac-operations.md
+      - docs/shared-product-platform.md
+      - docs/swa-group-managed-access.md
+      - hub/functions/package.json
+      - hub/functions/src/northstar-brief-journeys.test.ts
+      - hub/functions/src/northstar-copilot.test.ts
+      - hub/functions/src/northstar-copilot.ts
+      - hub/functions/src/northstar-microsoft.ts
+      - hub/functions/src/northstar-news-questions.test.ts
+      - hub/functions/src/northstar-news-questions.ts
+      - hub/functions/src/northstar-outputs.test.ts
+      - hub/functions/src/northstar-outputs.ts
+      - hub/functions/src/northstar-scheduled-brief.test.ts
+      - hub/functions/src/northstar-scheduled-brief.ts
+      - hub/functions/src/roles.ts
+      - northstar/components/news-dashboard.dom.test.ts
+      - northstar/components/news-dashboard.fixture.tsx
+      - northstar/components/northstar-dashboard.tsx
+      - northstar/lib/at-commands.test.ts
+      - northstar/lib/at-commands.ts
+      - northstar/lib/news-api.ts
+      - ofac/functions/OPERATIONS.md
+      - ofac/functions/src/iframe-auth.test.ts
+      - ofac/functions/src/iframe-auth.ts
+      - ofac/functions/src/import-handlers.ts
+      - ofac/functions/src/imports.test.ts
+      - ofac/functions/src/imports.ts
+      - ofac/functions/src/index.ts
+      - ofac/functions/src/ofac-repository.ts
+      - ofac/functions/src/removal.ts
+      - ofac/package.json
+      - ofac/src/app/api/ofac/export/__tests__/import-filters.test.ts
+      - ofac/src/app/api/ofac/export/route.ts
+      - ofac/src/app/api/ofac/export/workbook-preview/route.ts
+      - ofac/src/app/api/ofac/imports/route.ts
+      - ofac/src/app/api/ofac/screenings/route.ts
+      - ofac/src/app/api/ofac/search/route.ts
+      - ofac/src/app/api/ofac/v1/imports/route.ts
+      - ofac/src/app/imports/page.tsx
+      - ofac/src/app/screenings/page.tsx
+      - ofac/src/app/search/page.tsx
+      - ofac/src/components/api-key-settings.tsx
+      - ofac/src/components/ofac-app-shell.tsx
+      - ofac/src/components/ofac-session.tsx
+      - ofac/src/components/ofac-settings-page.tsx
+      - ofac/src/components/ofac-user-menu.tsx
+      - ofac/src/components/screening-detail.tsx
+      - ofac/src/components/screening-filter-form.tsx
+      - ofac/src/components/screening-removal.tsx
+      - ofac/src/lib/__tests__/ofac-api-client.test.ts
+      - ofac/src/lib/__tests__/report.test.ts
+      - ofac/src/lib/import-http.ts
+      - ofac/src/lib/import-key-cli.ts
+      - ofac/src/lib/import-service.ts
+      - ofac/src/lib/local-screening-filters.ts
+      - ofac/src/lib/ofac-api-client.ts
+      - ofac/src/lib/ofac-nav.ts
+      - ofac/src/lib/report/excel.ts
+      - ofac/src/lib/report/model.ts
+      - ofac/src/lib/report/pdf.tsx
+      - ofac/staticwebapp.config.json
+      - packages/auth/package.json
+      - packages/auth/src/index.ts
+      - packages/auth/src/static-web-apps.test.ts
+      - packages/auth/src/static-web-apps.ts
+      - packages/contracts/src/ofac.ts
+      - packages/db/src/ofac.test.ts
+      - packages/db/src/ofac.ts
+      - pricing/functions/src/index.ts
+      - pricing/src/lib/__tests__/pricing-functions-access.test.ts
+  - title: "feat(ofac): add API imports and admin screening removal"
+    body: >-
+      - Add unattended OFAC client imports through a source-scoped API key, with automatic screening, duplicate
+      prevention, and recovery for interrupted imports.
+
+      - Add import history, filtering, timestamps, source metadata, and import details to PDF, CSV, and Excel reports;
+      document setup and integration....
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/284
+    repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    state: merged
+    labels: []
+    additions: 0
+    deletions: 0
+    changedFiles: 49
+    author: myriadas-clees
+    createdAt: 2026-12-15T18:09:17Z
+    updatedAt: 2026-12-18T01:42:21Z
+    closedAt: 2026-12-18T01:42:21Z
+    mergedAt: 2026-12-18T01:42:21Z
+    workCommits: []
+    workTimestamps: []
+    workAdditions: 0
+    workDeletions: 0
+    workFiles: []
+  - title: "fix(northstar): make printable briefs and @pdf drafts carry the actual content"
+    body: >-
+      ## Problem
+
+      A printed Daily Work Brief contained a list of promised topics and a download link. The screenshot is consistent
+      with a PDF draft export, but it does not identify the model or original request.
+
+
+      ## Cause
+
+      NorthStar accepted any nonempty, closed PDF draft as ready. In a custom scheduled bri...
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/285
+    repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    state: merged
+    labels: []
+    additions: 0
+    deletions: 0
+    changedFiles: 11
+    author: myriadas-clees
+    createdAt: 2026-12-16T18:15:19Z
+    updatedAt: 2026-12-18T01:42:20Z
+    closedAt: 2026-12-18T01:42:20Z
+    mergedAt: 2026-12-18T01:42:20Z
+    workCommits: []
+    workTimestamps: []
+    workAdditions: 0
+    workDeletions: 0
+    workFiles: []
+  - title: "docs: add downloadable admin guide for giving someone access to OHCPWM apps"
+    body: >-
+      Adds a 4-page PDF guide, *Giving Someone Access to Our Apps*, and a README section near the top with a **Download
+      the PDF** link. People who can see the repo but don't know the code can find and download it without digging
+      through it.
+
+
+      - `docs/guides/adding-users-to-ohcpwm-apps.pdf`: the guide, styl...
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/278
+    repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    state: merged
+    labels: []
+    additions: 1
+    deletions: 1
+    changedFiles: 5
+    author: myriadas-clees
+    createdAt: 2026-12-10T18:32:47Z
+    updatedAt: 2026-12-18T01:42:18Z
+    closedAt: 2026-12-18T01:42:18Z
+    mergedAt: 2026-12-18T01:42:18Z
+    workCommits:
+      - &a5
+        sha: 29899a3a0a4fbae5301af2b12ba8858229ec73e9
+        message: "fix(ci): patch transitive Vite to 7.3.8 for the critical audit"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/29899a3a0a4fbae5301af2b12ba8858229ec73e9
+        authoredAt: 2026-12-18T01:30:19Z
+        additions: 1
+        deletions: 1
+        filesChanged: 1
+        files:
+          - bun.lock
+    workTimestamps:
+      - 2026-12-18T01:30:19Z
+    workAdditions: 1
+    workDeletions: 1
+    workFiles:
+      - bun.lock
+  - title: "fix(northstar): recover article chat suggestions"
+    body: >-
+      ## Problem
+
+
+      A failed or empty article-suggestion response was retained as a completed request for the life of the tab. Mini
+      Northstar kept showing the same default questions on later opens, even when Haiku recovered. The provider call
+      also had an eight-second timeout and no retry for transient error...
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/275
+    repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    state: merged
+    labels: []
+    additions: 0
+    deletions: 0
+    changedFiles: 7
+    author: myriadas-clees
+    createdAt: 2026-12-10T15:19:26Z
+    updatedAt: 2026-12-18T01:42:19Z
+    closedAt: 2026-12-18T01:42:19Z
+    mergedAt: 2026-12-18T01:42:19Z
+    workCommits: []
+    workTimestamps: []
+    workAdditions: 0
+    workDeletions: 0
+    workFiles: []
+prsInProgress:
+  - title: "fix(auth): validate Static Web Apps principals in one shared parser"
+    body: >-
+      The Functions read and decode the `x-ms-client-principal` header in one shared parser,
+      `@ohpwm/auth/static-web-apps`. It replaces four separate copies.
+
+
+      - **Security fix (Pricing):** `pricing/functions/src/index.ts` cast the decoded JSON without validating it. A
+      principal with a string `userRoles` s...
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/287
+    repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    state: open
+    labels: *a1
+    additions: 198
+    deletions: 87
+    changedFiles: 15
+    author: myriadas-clees
+    createdAt: 2026-12-18T01:44:39Z
+    updatedAt: 2026-12-18T01:58:22Z
+    closedAt: null
+    mergedAt: null
+    workCommits: *a2
+    workTimestamps: *a3
+    workAdditions: 3984
+    workDeletions: 322
+    workFiles: *a4
+  - title: Let advisors pin their own Northstar News topics
+    body: >-
+      ## What changes
+
+
+      - Advisors can pin their own topics in Tune my station and News Preferences alongside followed categories. Both
+      kinds share the three slots. Every advisor can still select up to 12 articles.
+
+      - By topic gives each pin its own article and puts the remaining stories under Today. The pr...
+    url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/pull/279
+    repository: Myriad-Advisor-Solutions/ohcpwm-apps
+    state: open
+    labels: []
+    additions: 493
+    deletions: 137
+    changedFiles: 22
+    author: myriadas-clees
+    createdAt: 2026-12-10T18:50:33Z
+    updatedAt: 2026-12-18T01:49:18Z
+    closedAt: null
+    mergedAt: null
+    workCommits:
+      - &a6
+        sha: 1177b9a80294a75e94c964bce5c80f327170a475
+        message: Merge remote-tracking branch 'origin/main' into clees/northstar-custom-topic-pins
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/1177b9a80294a75e94c964bce5c80f327170a475
+        authoredAt: 2026-12-18T01:43:18Z
+        additions: 4159
+        deletions: 406
+        filesChanged: 87
+        files:
+          - .github/actionlint.yaml
+          - .github/workflows/azure-static-web-apps.yml
+          - .github/workflows/issue-project-triage.yml
+          - .github/workflows/verify.yml
+          - .gitignore
+          - README.md
+          - bun.lock
+          - docs/deploy-asap.md
+          - docs/guides/adding-users-to-ohcpwm-apps.html
+          - docs/guides/adding-users-to-ohcpwm-apps.pdf
+          - docs/guides/ofac-api-integration.html
+          - docs/guides/ofac-api-integration.pdf
+          - docs/northstar-news.md
+          - docs/ofac-inbound-imports.md
+          - docs/ofac-operations.md
+          - docs/swa-group-managed-access.md
+          - hub/functions/src/northstar-brief-journeys.test.ts
+          - hub/functions/src/northstar-copilot.test.ts
+          - hub/functions/src/northstar-copilot.ts
+          - hub/functions/src/northstar-microsoft.ts
+          - hub/functions/src/northstar-news-questions.test.ts
+          - hub/functions/src/northstar-news-questions.ts
+          - hub/functions/src/northstar-outputs.test.ts
+          - hub/functions/src/northstar-outputs.ts
+          - hub/functions/src/northstar-scheduled-brief.test.ts
+          - hub/functions/src/northstar-scheduled-brief.ts
+          - hub/functions/src/swa-auth-activation.test.ts
+          - northstar/app/globals.css
+          - northstar/components/ask-northstar-workspace.tsx
+          - northstar/components/news-dashboard.dom.test.ts
+          - northstar/components/news-dashboard.fixture.tsx
+          - northstar/components/northstar-dashboard.tsx
+          - northstar/lib/at-commands.test.ts
+          - northstar/lib/at-commands.ts
+          - northstar/lib/chat-pdf.tsx
+          - northstar/lib/news-api.ts
+          - northstar/lib/pdf-archive.test.ts
+          - northstar/lib/pdf-archive.ts
+          - ofac/functions/OPERATIONS.md
+          - ofac/functions/src/iframe-auth.test.ts
+          - ofac/functions/src/iframe-auth.ts
+          - ofac/functions/src/import-handlers.ts
+          - ofac/functions/src/imports.test.ts
+          - ofac/functions/src/imports.ts
+          - ofac/functions/src/index.ts
+          - ofac/functions/src/ofac-repository.ts
+          - ofac/functions/src/removal.ts
+          - ofac/package.json
+          - ofac/src/app/api/ofac/export/__tests__/import-filters.test.ts
+          - ofac/src/app/api/ofac/export/route.ts
+          - ofac/src/app/api/ofac/export/workbook-preview/route.ts
+          - ofac/src/app/api/ofac/imports/route.ts
+          - ofac/src/app/api/ofac/screenings/route.ts
+          - ofac/src/app/api/ofac/search/route.ts
+          - ofac/src/app/api/ofac/v1/imports/route.ts
+          - ofac/src/app/imports/page.tsx
+          - ofac/src/app/screenings/page.tsx
+          - ofac/src/app/search/page.tsx
+          - ofac/src/components/api-key-settings.tsx
+          - ofac/src/components/ofac-app-shell.tsx
+          - ofac/src/components/ofac-session.tsx
+          - ofac/src/components/ofac-settings-page.tsx
+          - ofac/src/components/ofac-user-menu.tsx
+          - ofac/src/components/screening-detail.tsx
+          - ofac/src/components/screening-filter-form.tsx
+          - ofac/src/components/screening-removal.tsx
+          - ofac/src/lib/__tests__/ofac-api-client.test.ts
+          - ofac/src/lib/__tests__/report.test.ts
+          - ofac/src/lib/import-http.ts
+          - ofac/src/lib/import-key-cli.ts
+          - ofac/src/lib/import-service.ts
+          - ofac/src/lib/local-screening-filters.ts
+          - ofac/src/lib/ofac-api-client.ts
+          - ofac/src/lib/ofac-nav.ts
+          - ofac/src/lib/report/excel.ts
+          - ofac/src/lib/report/model.ts
+          - ofac/src/lib/report/pdf.tsx
+          - ofac/staticwebapp.config.json
+          - packages/contracts/src/ofac.ts
+          - packages/db/src/ofac.test.ts
+          - packages/db/src/ofac.ts
+          - scripts/ci-tooling.test.ts
+          - scripts/mac-runner/Dockerfile
+          - scripts/mac-runner/install.sh
+          - scripts/mac-runner/run.sh
+          - scripts/smoke-readiness.test.ts
+          - scripts/typecheck-ci.test.ts
+    workTimestamps:
+      - 2026-12-18T01:43:18Z
+    workAdditions: 4159
+    workDeletions: 406
+    workFiles:
+      - .github/actionlint.yaml
+      - .github/workflows/azure-static-web-apps.yml
+      - .github/workflows/issue-project-triage.yml
+      - .github/workflows/verify.yml
+      - .gitignore
+      - README.md
+      - bun.lock
+      - docs/deploy-asap.md
+      - docs/guides/adding-users-to-ohcpwm-apps.html
+      - docs/guides/adding-users-to-ohcpwm-apps.pdf
+      - docs/guides/ofac-api-integration.html
+      - docs/guides/ofac-api-integration.pdf
+      - docs/northstar-news.md
+      - docs/ofac-inbound-imports.md
+      - docs/ofac-operations.md
+      - docs/swa-group-managed-access.md
+      - hub/functions/src/northstar-brief-journeys.test.ts
+      - hub/functions/src/northstar-copilot.test.ts
+      - hub/functions/src/northstar-copilot.ts
+      - hub/functions/src/northstar-microsoft.ts
+      - hub/functions/src/northstar-news-questions.test.ts
+      - hub/functions/src/northstar-news-questions.ts
+      - hub/functions/src/northstar-outputs.test.ts
+      - hub/functions/src/northstar-outputs.ts
+      - hub/functions/src/northstar-scheduled-brief.test.ts
+      - hub/functions/src/northstar-scheduled-brief.ts
+      - hub/functions/src/swa-auth-activation.test.ts
+      - northstar/app/globals.css
+      - northstar/components/ask-northstar-workspace.tsx
+      - northstar/components/news-dashboard.dom.test.ts
+      - northstar/components/news-dashboard.fixture.tsx
+      - northstar/components/northstar-dashboard.tsx
+      - northstar/lib/at-commands.test.ts
+      - northstar/lib/at-commands.ts
+      - northstar/lib/chat-pdf.tsx
+      - northstar/lib/news-api.ts
+      - northstar/lib/pdf-archive.test.ts
+      - northstar/lib/pdf-archive.ts
+      - ofac/functions/OPERATIONS.md
+      - ofac/functions/src/iframe-auth.test.ts
+      - ofac/functions/src/iframe-auth.ts
+      - ofac/functions/src/import-handlers.ts
+      - ofac/functions/src/imports.test.ts
+      - ofac/functions/src/imports.ts
+      - ofac/functions/src/index.ts
+      - ofac/functions/src/ofac-repository.ts
+      - ofac/functions/src/removal.ts
+      - ofac/package.json
+      - ofac/src/app/api/ofac/export/__tests__/import-filters.test.ts
+      - ofac/src/app/api/ofac/export/route.ts
+      - ofac/src/app/api/ofac/export/workbook-preview/route.ts
+      - ofac/src/app/api/ofac/imports/route.ts
+      - ofac/src/app/api/ofac/screenings/route.ts
+      - ofac/src/app/api/ofac/search/route.ts
+      - ofac/src/app/api/ofac/v1/imports/route.ts
+      - ofac/src/app/imports/page.tsx
+      - ofac/src/app/screenings/page.tsx
+      - ofac/src/app/search/page.tsx
+      - ofac/src/components/api-key-settings.tsx
+      - ofac/src/components/ofac-app-shell.tsx
+      - ofac/src/components/ofac-session.tsx
+      - ofac/src/components/ofac-settings-page.tsx
+      - ofac/src/components/ofac-user-menu.tsx
+      - ofac/src/components/screening-detail.tsx
+      - ofac/src/components/screening-filter-form.tsx
+      - ofac/src/components/screening-removal.tsx
+      - ofac/src/lib/__tests__/ofac-api-client.test.ts
+      - ofac/src/lib/__tests__/report.test.ts
+      - ofac/src/lib/import-http.ts
+      - ofac/src/lib/import-key-cli.ts
+      - ofac/src/lib/import-service.ts
+      - ofac/src/lib/local-screening-filters.ts
+      - ofac/src/lib/ofac-api-client.ts
+      - ofac/src/lib/ofac-nav.ts
+      - ofac/src/lib/report/excel.ts
+      - ofac/src/lib/report/model.ts
+      - ofac/src/lib/report/pdf.tsx
+      - ofac/staticwebapp.config.json
+      - packages/contracts/src/ofac.ts
+      - packages/db/src/ofac.test.ts
+      - packages/db/src/ofac.ts
+      - scripts/ci-tooling.test.ts
+      - scripts/mac-runner/Dockerfile
+      - scripts/mac-runner/install.sh
+      - scripts/mac-runner/run.sh
+      - scripts/smoke-readiness.test.ts
+      - scripts/typecheck-ci.test.ts
+issues: []
+events: []
+commitMessages:
+  - repo: Myriad-Advisor-Solutions/ohcpwm-apps
+    messages:
+      - "fix(ci): patch transitive Vite to 7.3.8 for the critical audit"
+      - "fix(northstar): recover article chat suggestions (#275)"
+      - "docs: add downloadable admin guide for giving someone access to OHCPWM apps (#278)"
+      - "fix(northstar): make printable briefs and @pdf drafts carry the actual content (#285)"
+      - "feat(ofac): add API client imports and screening review workflows (#284)"
+      - Merge remote-tracking branch 'origin/main' into clees/northstar-custom-topic-pins
+      - "fix(auth): validate Static Web Apps principals in one shared parser"
+      - Merge remote-tracking branch 'origin/main' into fix/swa-principal-parser
+      - "test(ofac): give import API test principals a Static Web Apps userId"
+    commits:
+      - *a5
+      - sha: 883a1b61939496ef734679e8e830532e0390f380
+        message: "fix(northstar): recover article chat suggestions (#275)"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/883a1b61939496ef734679e8e830532e0390f380
+        authoredAt: 2026-12-18T01:42:15Z
+        additions: 91
+        deletions: 21
+        filesChanged: 7
+        files:
+          - docs/northstar-news.md
+          - hub/functions/src/northstar-news-questions.test.ts
+          - hub/functions/src/northstar-news-questions.ts
+          - northstar/components/news-dashboard.dom.test.ts
+          - northstar/components/news-dashboard.fixture.tsx
+          - northstar/components/northstar-dashboard.tsx
+          - northstar/lib/news-api.ts
+      - sha: 9a88ee83bd96361237b45877e833a3befdf5fe67
+        message: "docs: add downloadable admin guide for giving someone access to OHCPWM apps (#278)"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/9a88ee83bd96361237b45877e833a3befdf5fe67
+        authoredAt: 2026-12-18T01:42:15Z
+        additions: 455
+        deletions: 1
+        filesChanged: 5
+        files:
+          - .gitignore
+          - README.md
+          - bun.lock
+          - docs/guides/adding-users-to-ohcpwm-apps.html
+          - docs/guides/adding-users-to-ohcpwm-apps.pdf
+      - sha: 8c759f8cab08dbb4d00bd6904abf31a31ce34ab5
+        message: "fix(northstar): make printable briefs and @pdf drafts carry the actual content (#285)"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/8c759f8cab08dbb4d00bd6904abf31a31ce34ab5
+        authoredAt: 2026-12-18T01:42:16Z
+        additions: 235
+        deletions: 9
+        filesChanged: 11
+        files:
+          - README.md
+          - hub/functions/src/northstar-brief-journeys.test.ts
+          - hub/functions/src/northstar-copilot.test.ts
+          - hub/functions/src/northstar-copilot.ts
+          - hub/functions/src/northstar-microsoft.ts
+          - hub/functions/src/northstar-outputs.test.ts
+          - hub/functions/src/northstar-outputs.ts
+          - hub/functions/src/northstar-scheduled-brief.test.ts
+          - hub/functions/src/northstar-scheduled-brief.ts
+          - northstar/lib/at-commands.test.ts
+          - northstar/lib/at-commands.ts
+      - sha: 508fb4dc12c124532a3aaaa542d071beda4fc463
+        message: "feat(ofac): add API client imports and screening review workflows (#284)"
+        url: https://github.com/Myriad-Advisor-Solutions/ohcpwm-apps/commit/508fb4dc12c124532a3aaaa542d071beda4fc463
+        authoredAt: 2026-12-18T01:42:17Z
+        additions: 3005
+        deletions: 204
+        filesChanged: 49
+        files:
+          - README.md
+          - docs/guides/ofac-api-integration.html
+          - docs/guides/ofac-api-integration.pdf
+          - docs/ofac-inbound-imports.md
+          - docs/ofac-operations.md
+          - docs/swa-group-managed-access.md
+          - ofac/functions/OPERATIONS.md
+          - ofac/functions/src/iframe-auth.test.ts
+          - ofac/functions/src/iframe-auth.ts
+          - ofac/functions/src/import-handlers.ts
+          - ofac/functions/src/imports.test.ts
+          - ofac/functions/src/imports.ts
+          - ofac/functions/src/index.ts
+          - ofac/functions/src/ofac-repository.ts
+          - ofac/functions/src/removal.ts
+          - ofac/package.json
+          - ofac/src/app/api/ofac/export/__tests__/import-filters.test.ts
+          - ofac/src/app/api/ofac/export/route.ts
+          - ofac/src/app/api/ofac/export/workbook-preview/route.ts
+          - ofac/src/app/api/ofac/imports/route.ts
+          - ofac/src/app/api/ofac/screenings/route.ts
+          - ofac/src/app/api/ofac/search/route.ts
+          - ofac/src/app/api/ofac/v1/imports/route.ts
+          - ofac/src/app/imports/page.tsx
+          - ofac/src/app/screenings/page.tsx
+          - ofac/src/app/search/page.tsx
+          - ofac/src/components/api-key-settings.tsx
+          - ofac/src/components/ofac-app-shell.tsx
+          - ofac/src/components/ofac-session.tsx
+          - ofac/src/components/ofac-settings-page.tsx
+          - ofac/src/components/ofac-user-menu.tsx
+          - ofac/src/components/screening-detail.tsx
+          - ofac/src/components/screening-filter-form.tsx
+          - ofac/src/components/screening-removal.tsx
+          - ofac/src/lib/__tests__/ofac-api-client.test.ts
+          - ofac/src/lib/__tests__/report.test.ts
+          - ofac/src/lib/import-http.ts
+          - ofac/src/lib/import-key-cli.ts
+          - ofac/src/lib/import-service.ts
+          - ofac/src/lib/local-screening-filters.ts
+          - ofac/src/lib/ofac-api-client.ts
+          - ofac/src/lib/ofac-nav.ts
+          - ofac/src/lib/report/excel.ts
+          - ofac/src/lib/report/model.ts
+          - ofac/src/lib/report/pdf.tsx
+          - ofac/staticwebapp.config.json
+          - packages/contracts/src/ofac.ts
+          - packages/db/src/ofac.test.ts
+          - packages/db/src/ofac.ts
+      - *a6
+      - *a7
+      - *a8
+      - *a9
+releases: []
+externalContributions: []
+codeReviews: []
+reviewComments: []
+aiReviews:
+  codex:
+    prsReviewed: 0
+    comments: 0
+    reviews: 0
+    fixed: 0
+  cursor:
+    prsReviewed: 0
+    comments: 0
+    reviews: 0
+    fixed: 0
+  prsReviewed: 0
+  comments: 0
+  reviews: 0
+  fixed: 0
+hoursInputs:
+  timestamps:
+    - 2026-12-18T01:30:19Z
+    - 2026-12-18T01:42:15Z
+    - 2026-12-18T01:42:15Z
+    - 2026-12-18T01:42:16Z
+    - 2026-12-18T01:42:17Z
+    - 2026-12-18T01:43:18Z
+    - 2026-12-18T01:44:26Z
+    - 2026-12-18T01:50:34Z
+    - 2026-12-18T01:57:13Z
+    - 2026-12-18T01:44:39Z
+    - 2026-12-18T01:44:26Z
+    - 2026-12-18T01:50:34Z
+    - 2026-12-18T01:57:13Z
+    - 2026-12-18T01:42:21Z
+    - 2026-12-18T01:42:20Z
+    - 2026-12-18T01:42:18Z
+    - 2026-12-18T01:30:19Z
+    - 2026-12-18T01:42:19Z
+  volume:
+    pullRequests:
+      - additions: 1
+        deletions: 1
+        state: merged
+        dailyWork: true
+        filesChanged: 1
+        testFilesChanged: 0
+        commitCount: 1
+      - additions: 4159
+        deletions: 406
+        state: open
+        dailyWork: true
+        filesChanged: 87
+        testFilesChanged: 18
+        commitCount: 1
+      - additions: 3984
+        deletions: 322
+        state: open
+        dailyWork: true
+        filesChanged: 80
+        testFilesChanged: 15
+        commitCount: 3
+      - additions: 0
+        deletions: 0
+        state: merged
+      - additions: 0
+        deletions: 0
+        state: merged
+      - additions: 0
+        deletions: 0
+        state: merged
+    reviewCount: 0
+    reviewCommentCount: 0
+    commitCount: 4
+    commitAdditions: 3786
+    commitDeletions: 235
+    commitStatsCount: 4
+    commitUnits:
+      - additions: 326
+        deletions: 30
+        commitCount: 2
+        hasStats: true
+        filesChanged: 18
+      - additions: 455
+        deletions: 1
+        commitCount: 1
+        hasStats: true
+        filesChanged: 5
+      - additions: 3005
+        deletions: 204
+        commitCount: 1
+        hasStats: true
+        filesChanged: 49
+  options:
+    gapMinutes: 90
+    maxSessionHours: 6
+    minimumHours: 8
+hoursEstimate:
+  version: "2.3"
+  hours: 31.9
+  sessions: 1
+  sessionHours: 0.5
+  volumeHours: 55.5
+  compressedVolumeHours: 31.9
+  gapMinutes: 90
+  maxSessionHours: 6
+  note: "Estimated work delivered (manual engineering effort): a modeled estimate of the time one engineer would need to
+    deliver the same changes without AI assistance, based on PR scope, reviews, and commits. It is not actual hours
+    worked or measured time saved. Very busy days count with diminishing returns."
+stakeholderSummary: ""
